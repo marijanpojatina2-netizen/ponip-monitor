@@ -1,0 +1,16 @@
+{
+  "id": "61430",
+  "score_overall": 6.2,
+  "score_lokacija": 8.5,
+  "score_roi": 6.5,
+  "score_stanje": 1.5,
+  "recommendation": "watch",
+  "reasoning": "Izvrsna lokacija (Pag) je obezvrijeđena time što je predmet prodaje suvlasnički udio 2/4 na čestici 'put' od samo 42 m2, bez samostalne gradive ili uporabne funkcije. Vrijednost je gotovo isključivo spekulativna za vlasnika susjednih parcela kojem bi pristup/konsolidacija bila korisna.",
+  "flags": [
+    "suvlasništvo 2/4 dijela - ograničena samostalna iskoristivost",
+    "provjeriti: svrha čestice i njezina vrijednost za pristup/konsolidaciju susjednih parcela"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "fa7d73bc2fdf",
+  "scored_at": "2026-11-30T17:36:19.763199"
+}

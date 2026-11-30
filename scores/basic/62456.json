@@ -1,0 +1,16 @@
+{
+  "id": "62456",
+  "score_overall": 4.0,
+  "score_lokacija": 4.0,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Riječ je o praznom dvorištu/zemljištu bez objekta u skromnoj lokaciji kraj Krapine, iz stečajne mase, s 25% popusta na prvoj dražbi. Bez infrastrukture i objekta ROI je neizvjestan dok se ne razjasni namjena i mogućnost gradnje.",
+  "flags": [
+    "provjeriti: namjena i mogućnost gradnje na zemljištu bez objekta",
+    "provjeriti: stanje stečajne mase i eventualna dodatna opterećenja"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "840d72f90119",
+  "scored_at": "2026-11-30T17:35:42.540853"
+}

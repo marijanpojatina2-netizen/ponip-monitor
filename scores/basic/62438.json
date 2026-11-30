@@ -1,0 +1,16 @@
+{
+  "id": "62438",
+  "score_overall": 4.0,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.5,
+  "recommendation": "pass",
+  "reasoning": "Ruralna lokacija u Međimurju s ograničenom likvidnošću i tek 20% popusta na prvoj dražbi ne daje atraktivan ROI. Suvlasništvo dvaju ovršenika u različitim omjerima dodatno komplicira stjecanje cijele nekretnine.",
+  "flags": [
+    "provjeriti: suvlasništvo dva ovršenika (3/4 i 1/4 dijela) i mogućnost stjecanja cijele nekretnine",
+    "provjeriti: stanje starijih seoskih objekata"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "d0107e505868",
+  "scored_at": "2026-11-30T17:35:42.540777"
+}

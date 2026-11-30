@@ -1,0 +1,43 @@
+{
+  "id": "61450",
+  "score_overall": 7.9,
+  "score_lokacija": 9.5,
+  "score_roi": 8.0,
+  "score_stanje": 5.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Nekretnina se nalazi u Bolu na Braču, uz plažu Zlatni Rat, jednoj od najtraženijih turističkih mikrolokacija u Hrvatskoj, što nosi visoku bazu vrijednosti i likvidnost. Popust od 40% na drugoj dražbi je privlačan, ali predmet prodaje je samo 2/3 suvlasničkog dijela nekretnine, što značajno komplicira stvarnu iskoristivost i izlaznu strategiju. Stanje objekta nije detaljno opisano (nema podataka o renovaciji, opremljenosti ni trenutnoj namjeni), pa je stanje ocijenjeno neutralno dok se ne provede uvid na terenu. Zbog visoke potencijalne vrijednosti i lokacije, slučaj zaslužuje detaljnu pravnu i tržišnu provjeru prije licitiranja.",
+  "flags": [
+    "provjeriti: kupnja samo 2/3 suvlasničkog dijela nekretnine – preostala 1/3 u vlasništvu treće osobe, moguća potreba za diobenom parnicom ili otkupom udjela",
+    "provjeriti: stanje, opremljenost i godina izgradnje kuće nisu navedeni u opisu dražbe",
+    "provjeriti: je li nekretnina trenutno slobodna ili je u njoj netko nastanjen, s obzirom da je razgledavanje moguće samo na zahtjev"
+  ],
+  "market_estimate": {
+    "eur_min": 650000,
+    "eur_max": 900000,
+    "confidence": "low",
+    "basis": "Procjena temeljena na općem poznavanju tržišta nekretnina u Bolu (Brač) do 2025/2026. Alat za web pretragu nije bio dostupan (nedostatak odobrenja) pa nisu dohvaćeni live oglasi/URL-ovi za usporedbu; raspon je okvirna procjena za CIJELU nekretninu (502 m2 okućnice s kućom od 95 m2) na temelju poznate premium pozicije uz Zlatni Rat, gdje se građevinsko zemljište i kuće u dobroj lokaciji tradicionalno kreću u rasponu od cca 1.200 do 2.500+ EUR/m2 ovisno o udaljenosti od mora i stanju objekta. FINA procjena od 528.666,67 EUR za 2/3 dijela implicira punu vrijednost nekretnine od cca 793.000 EUR, što je u skladu s ovom okvirnom procjenom."
+  },
+  "comparables": [
+    {
+      "opis": "Generička procjena – kamene kuće za renovaciju u Bolu, bliže centru/plaži",
+      "cijena": null,
+      "m2": null,
+      "izvor": "opća tržišna procjena (bez live pretrage)",
+      "url": null
+    }
+  ],
+  "investment_strategy": "Prioritet je riješiti suvlasništvo – ili otkupiti preostalu 1/3 od drugog suvlasnika po razumnoj cijeni, ili pokrenuti sudsku diobu/prodaju cijele nekretnine radi stjecanja punog vlasništva. Nakon osiguranja 100% vlasništva, reno-flip ili pretvaranje u turistički smještaj za kratkoročni najam (blizina Zlatnog Rata) donosi najveći ROI zbog visoke turističke potražnje u Bolu.",
+  "entry_price_eur": 380000,
+  "detailed_risks": [
+    "Nepoznat odnos i spremnost na suradnju s preostalim suvlasnikom (1/3 dijela) – moguća blokada korištenja ili prodaje cijele nekretnine",
+    "Dioba suvlasništva putem suda može trajati godinama i generirati dodatne troškove (vještačenja, pravno zastupanje)",
+    "Nema podataka o stvarnom stanju kuće – mogući skriveni troškovi renovacije",
+    "Razgledavanje samo na zahtjev ograničava mogućnost temeljite provjere prije kupnje",
+    "Niža likvidnost idealnog (suvlasničkog) udjela u odnosu na punu nekretninu – teže ga je dalje prodati bez rješavanja suvlasništva"
+  ],
+  "upside_scenario": "Investitor otkupljuje preostalu 1/3 od suvlasnika uz razumnu nagodbu u roku 6-12 mjeseci, zatim ulaže u renovaciju kuće i okućnice (bazen, uređenje dvorišta) te je stavlja u turistički najam ili prodaje kao cjelovitu nekretninu uz Zlatni Rat – uz visoku turističku potražnju u Bolu realna izlazna vrijednost cijele nekretnine može dosegnuti 900.000 EUR do 1.100.000 EUR u 2-3 godine.",
+  "downside_scenario": "Suvlasnik odbija suradnju, investitor je prinuđen na dugotrajnu i skupu diobenu parnicu, nekretnina ostaje neiskoristiva i teško prodajna godinama, a pravni troškovi i izgubljena vrijednost novca erodiraju ili poništavaju ostvareni popust s dražbe.",
+  "discount_pct": 40.0,
+  "input_hash": "4cb2d2ba1a4b",
+  "scored_at": "2026-11-30T17:38:02.783690"
+}

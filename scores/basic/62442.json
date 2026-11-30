@@ -1,0 +1,13 @@
+{
+  "id": "62442",
+  "score_overall": 4.0,
+  "score_lokacija": 2.5,
+  "score_roi": 5.5,
+  "score_stanje": 3.5,
+  "recommendation": "watch",
+  "reasoning": "Kombinacija podkućnice, voćnjaka i vinograda ukupne površine preko 1 ha u Siraču nudi veću površinu za cijenu, uz 20% popusta na prvoj dražbi. Ruralna lokacija s niskom likvidnošću ograničava brzi ROI, ali veličina zemljišta i raznolikost kultura daju dugoročni potencijal za daljnji razvoj.",
+  "flags": [],
+  "discount_pct": 20.0,
+  "input_hash": "96dfc1b53845",
+  "scored_at": "2026-11-30T17:36:19.763277"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "62446",
+  "score_overall": 3.0,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 1.5,
+  "recommendation": "pass",
+  "reasoning": "Slično prethodnoj nekretnini, riječ je o oranicama u Gornjoj Kovačici kraj Bjelovara u slaboj ruralnoj zoni s malom vrijednošću i ograničenom likvidnošću. Nema objekta niti posebnih prednosti koje bi opravdale aktivno uključivanje u dražbu.",
+  "flags": [
+    "provjeriti: pristupne putove i stvarnu iskoristivost oranica",
+    "provjeriti: eventualna poljoprivredna zakupna prava na čestici"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "9b518c026cc7",
+  "scored_at": "2026-11-30T17:35:42.541425"
+}
