@@ -1,0 +1,15 @@
+{
+  "id": "62484",
+  "score_overall": 3.5,
+  "score_lokacija": 2.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Koritna je mala ruralna lokacija s niskom vrijednošću i tek 20% popustom na prvoj dražbi, što ne nudi atraktivan ROI. Nekretnina je mješavina oranica i male kuće bez naznaka boljeg stanja.",
+  "flags": [
+    "provjeriti: useljenost kuće"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "e09a8e3f5c1b",
+  "scored_at": "2026-12-02T00:13:17.817338"
+}

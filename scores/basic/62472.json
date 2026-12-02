@@ -1,0 +1,15 @@
+{
+  "id": "62472",
+  "score_overall": 4.1,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Brodski Drenovac je slabija slavonska lokacija s ograničenom likvidnošću, a popust od 20% na prvoj dražbi ne kompenzira regionalni rizik. Kuća je standardnog stanja i može poslužiti za lokalni interes.",
+  "flags": [
+    "provjeriti: useljenost kuće"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "1eb634663a0f",
+  "scored_at": "2026-12-02T00:13:17.817525"
+}

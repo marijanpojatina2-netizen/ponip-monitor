@@ -1,0 +1,42 @@
+{
+  "id": "62466",
+  "score_overall": 7.4,
+  "score_lokacija": 8.5,
+  "score_roi": 7.0,
+  "score_stanje": 6.5,
+  "recommendation": "deep_dive",
+  "reasoning": "Mošćenička Draga je tražena lokacija na Opatijskoj rivijeri/Kvarneru; kombinacija kuće (166 m2), velike parcele (1234 m2) i vlastitog bazena na obalnom području je rijetka i vrlo likvidna za daljnju prodaju ili iznajmljivanje. Popust od 25% na prvoj dražbi je solidan, ali opis ne navodi stanje objekta ni blizinu/pogled na more pa je potreban terenski obilazak prije licitacije. Riječ je o stečajnoj prodaji (naznaka 'stečajni upravitelj') što povećava vjerojatnost daljnjih sniženja na eventualnoj drugoj dražbi.",
+  "flags": [
+    "provjeriti: useljenost/posjed nekretnine (kontakt za razgled je stečajni upravitelj, što upućuje na stečajni postupak)",
+    "provjeriti: udaljenost i pogled na more / konfiguracija terena na lokaciji Majčevo",
+    "provjeriti: stanje objekta - opis ne navodi godinu gradnje, razinu uređenosti niti funkcionalnost bazena"
+  ],
+  "market_estimate": {
+    "eur_min": 1600000,
+    "eur_max": 2300000,
+    "confidence": "low",
+    "basis": "WebSearch alat nije bio dostupan u ovoj sesiji, stoga procjena NIJE utemeljena na uživo dohvaćenim oglasima nego na općem poznavanju tržišta Opatijske rivijere/Kvarnera: kuće s bazenom i većom parcelom blizu mora na ovom potezu uobičajeno se prodaju u rasponu cca 1.5-2.5 mil EUR ovisno o udaljenosti od mora i stanju objekta. Sudska procjena od 1.8 mil EUR je unutar očekivanog raspona. Preporuka: prije licitacije ručno provjeriti aktivne oglase na nekretnine.net i njuskalo.hr za Mošćeničku Dragu/Lovran."
+  },
+  "comparables": [
+    {
+      "opis": "Live usporedbe nisu dohvaćene - WebSearch alat nije bio dostupan u ovoj sesiji; potrebno ručno provjeriti nekretnine.net/njuskalo.hr prije ponude",
+      "cijena": null,
+      "m2": null,
+      "izvor": "nedostupno",
+      "url": null
+    }
+  ],
+  "investment_strategy": "Ovisno o rezultatu terenskog obilaska: ako je objekt useljiv i blizu mora - najatraktivnija opcija je premium kratkoročni turistički najam (kuća s bazenom se vrlo dobro iznajmljuje na Kvarneru u sezoni); ako treba renovaciju - reno-flip s fokusom na obnovu bazena i uređenje okućnice prije preprodaje ili izdavanja.",
+  "entry_price_eur": 1550000,
+  "detailed_risks": [
+    "Stečajna prodaja - mogući dodatni teret/sporovi vezani za stečajnu masu",
+    "Nepoznato stanje objekta i bazena - može zahtijevati značajna dodatna ulaganja",
+    "Nepoznata udaljenost od mora/pogled, ključno za turističku vrijednost na ovoj mikrolokaciji",
+    "Jedini dostupan kontakt za razgled je stečajni upravitelj - ograničen pristup za due diligence prije kupnje"
+  ],
+  "upside_scenario": "Nakon brzog uređenja i eventualne manje renovacije, kuća s bazenom na 1234 m2 parcele u Mošćeničkoj Dragi postiže visoku popunjenost u turističkoj sezoni (lipanj-rujan) uz dnevne cijene premium segmenta, ili se preprodaje privatnom kupcu po cijeni blizu/iznad sudske procjene od 1.8 mil EUR u razdoblju od 1-2 godine.",
+  "downside_scenario": "Ako na drugoj dražbi (ako do nje dođe) cijena dodatno padne, a objekt se pokaže lošijeg stanja ili bez pogleda na more, ROI se značajno smanjuje; stečajni teret ili neriješeni pristupni/vlasnički odnosi mogu usporiti preprodaju ili iznajmljivanje.",
+  "discount_pct": 25.0,
+  "input_hash": "a4dcc5bef05a",
+  "scored_at": "2026-12-02T00:15:03.123811"
+}

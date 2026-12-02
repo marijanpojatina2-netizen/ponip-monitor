@@ -1,0 +1,15 @@
+{
+  "id": "62506",
+  "score_overall": 3.1,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Vukovije kod Daruvara je slaba ruralna slavonska lokacija s izrazito niskom vrijednošću i samo poljoprivrednim zemljištem bez objekta. Minimalan popust od 20% na prvoj dražbi ne opravdava ulaganje resursa.",
+  "flags": [
+    "provjeriti: likvidnost tržišta u ruralnom području"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "5a355552d607",
+  "scored_at": "2026-12-02T00:13:17.817762"
+}

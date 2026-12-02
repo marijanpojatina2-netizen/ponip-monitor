@@ -1,0 +1,15 @@
+{
+  "id": "62466",
+  "score_overall": 7.6,
+  "score_lokacija": 8.5,
+  "score_roi": 7.0,
+  "score_stanje": 7.5,
+  "recommendation": "deep_dive",
+  "reasoning": "Mošćenička Draga je tražena lokacija na Kvarneru uz kuću s bazenom na većoj parceli, što je rijedak i likvidan tip nekretnine. Popust od 25% na prvoj dražbi uz premium lokaciju opravdava detaljniju analizu.",
+  "flags": [
+    "provjeriti: useljenost/posjed nekretnine"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "a4dcc5bef05a",
+  "scored_at": "2026-12-02T00:13:17.816868"
+}

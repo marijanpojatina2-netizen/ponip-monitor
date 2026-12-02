@@ -1,0 +1,16 @@
+{
+  "id": "61483",
+  "score_overall": 4.5,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 3.5,
+  "recommendation": "pass",
+  "reasoning": "Marino Selo kod Pakraca je slaba, depopulacijska ruralna lokacija s ograničenom likvidnošću unatoč 40% popustu na drugoj dražbi. Gospodarske zgrade bez stambene namjene smanjuju investicijsku privlačnost.",
+  "flags": [
+    "provjeriti: stanje gospodarskih zgrada",
+    "provjeriti: likvidnost tržišta u ruralnom području"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "8543ed75753d",
+  "scored_at": "2026-12-02T00:13:17.817238"
+}

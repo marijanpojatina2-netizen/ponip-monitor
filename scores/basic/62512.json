@@ -1,0 +1,15 @@
+{
+  "id": "62512",
+  "score_overall": 6.1,
+  "score_lokacija": 8.0,
+  "score_roi": 6.0,
+  "score_stanje": 3.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Zemljište se nalazi u k.o. Poreč, vrhunskoj istarskoj turističkoj zoni, što značajno podiže dugoročni ROI potencijal unatoč tek 20% popusta. Radi se o oranici i pašnjaku bez objekta, pa namjenu i gradivost treba hitno provjeriti.",
+  "flags": [
+    "provjeriti: mogućnost gradnje / namjena zemljišta (oranica i pašnjak)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "de611febd9a2",
+  "scored_at": "2026-12-02T00:13:17.817595"
+}

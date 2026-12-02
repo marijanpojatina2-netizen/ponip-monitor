@@ -1,0 +1,16 @@
+{
+  "id": "62427",
+  "score_overall": 3.7,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Dvije šumske parcele u Malim Bastajima (Bjelovarsko-bilogorska županija), ruralno depopulacijsko područje s niskom likvidnošću i ograničenom razvojnom vrijednošću zemljišta. Popust od tek 20% na prvoj dražbi i niska apsolutna vrijednost (3.000 EUR) ne opravdavaju aktivan angažman investitora.",
+  "flags": [
+    "provjeriti: namjena i mogućnost gradnje/promjene namjene šumskog zemljišta",
+    "provjeriti: pristupni put i infrastrukturna opremljenost parcela"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "c78563c776d1",
+  "scored_at": "2026-12-02T00:13:33.204604"
+}
