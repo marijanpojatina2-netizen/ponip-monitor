@@ -1,0 +1,15 @@
+{
+  "id": "62431",
+  "score_overall": 4.3,
+  "score_lokacija": 5.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.5,
+  "recommendation": "pass",
+  "reasoning": "Livada od 7338 m2 u k.o. Prozorje kraj Dugog Sela, neizgrađeno poljoprivredno zemljište s niskom likvidnošću i malom apsolutnom vrijednošću. Prodaje se samo 1/2 suvlasničkog dijela nekretnine, što komplicira buduće upravljanje i daljnju prodaju cijele parcele.",
+  "flags": [
+    "prodaje se samo 1/2 suvlasničkog dijela nekretnine"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "e97114acca7b",
+  "scored_at": "2026-12-03T05:44:30.773718"
+}

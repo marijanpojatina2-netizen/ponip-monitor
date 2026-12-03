@@ -1,0 +1,15 @@
+{
+  "id": "62528",
+  "score_overall": 6.9,
+  "score_lokacija": 9.0,
+  "score_roi": 6.0,
+  "score_stanje": 5.5,
+  "recommendation": "deep_dive",
+  "reasoning": "Kuća s dvorištem u Vrsaru (Brostolade), vrhunska turistička lokacija istarske obale uz solidan popust od 25% na prvoj dražbi. Opis ne navodi stanje objekta niti useljivost, pa je potreban detaljan due diligence prije ponude.",
+  "flags": [
+    "provjeriti: fizičko stanje i useljivost objekta"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "3b5e9b90dfa7",
+  "scored_at": "2026-12-03T05:44:30.772989"
+}

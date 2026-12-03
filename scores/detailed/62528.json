@@ -1,0 +1,37 @@
+{
+  "id": "62528",
+  "score_overall": 6.9,
+  "score_lokacija": 8.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Vrsar je tražena turistička zona na istarskoj obali s visokom likvidnošću za nekretnine i zemljište, što ovu nekretninu od 617 m2 s kućom čini atraktivnom unatoč cijeni iznad 1,4 mil EUR. Popust od 25% na prvoj dražbi je umjeren (nije ekstreman kao kod kasnijih dražbi), a opis ne daje dovoljno podataka o stanju objekta (kvadratura kuće, godina gradnje, stupanj dovršenosti) niti o točnoj udaljenosti lokacije Brostolade od mora/centra. Radi se o stečajnom postupku (Trgovački sud, stečajni upravitelj) što nosi dodatni pravni rizik oko tereta. Zbog visoke vrijednosti i dobre makrolokacije zaslužuje detaljan due diligence prije odluke o licitaciji.",
+  "flags": [
+    "provjeriti: tereti/hipoteke koji eventualno ne prestaju prodajom u stečajnom postupku",
+    "provjeriti: točna mikrolokacija 'Brostolade' - udaljenost od mora i centra Vrsara",
+    "provjeriti: stvarno stanje i kvadratura kuće (opis ne navodi godinu gradnje niti stupanj dovršenosti)",
+    "provjeriti: je li nekretnina useljena/u posjedu trećih osoba (nije navedeno u opisu, ali nije isključeno)",
+    "provjeriti: aktualne tržišne usporedbe uživo - web pretraga nedostupna u ovoj sesiji, procjena niže temelji se na općem poznavanju tržišta"
+  ],
+  "market_estimate": {
+    "eur_min": 1500000,
+    "eur_max": 2200000,
+    "confidence": "low",
+    "basis": "Procjena temeljena na općem poznavanju tržišta obalne Istre (Vrsar/Funtana/Poreč) gdje građevinsko zemljište i kuće u turističkim zonama postižu cijene reda veličine 1.500-3.500 EUR/m2 ovisno o udaljenosti od mora; live web pretraga oglasa nije bila dostupna u ovoj sesiji pa procjena nije potvrđena konkretnim aktivnim oglasima."
+  },
+  "comparables": [],
+  "investment_strategy": "Reno-flip ili dugoročni rental: ako se due diligence potvrdi dobra mikrolokacija (blizina mora/centra Vrsara) i čisto vlasništvo, kupnja ispod procijenjene vrijednosti, eventualna rekonstrukcija/dovršetak objekta te prodaja stranim kupcima ili iznajmljivanje turistima u sezoni nosi najveći potencijal povrata.",
+  "entry_price_eur": 1350000,
+  "detailed_risks": [
+    "Nedostatak detalja o stanju i kvadraturi kuće u opisu dražbe",
+    "Stečajni postupak - mogući neriješeni tereti ili sporovi vezani uz imovinu dužnika",
+    "Nepoznata točna udaljenost od mora/centra Vrsara (lokacija Brostolade)",
+    "Visoka apsolutna cijena (>1,4 mil EUR) smanjuje krug potencijalnih kupaca i produžuje vrijeme izlaska iz investicije",
+    "Nemogućnost provjere trenutnih tržišnih cijena putem web pretrage u ovoj analizi"
+  ],
+  "upside_scenario": "Ako je lokacija blizu mora/centra Vrsara i pravno stanje čisto, nekretnina uz umjerenu investiciju u renovaciju/dovršetak može dostići vrijednost 2,5-3 mil EUR u 2-3 godine zbog rastuće potražnje za luksuznim nekretninama na istarskoj obali.",
+  "downside_scenario": "Ako se lokacija pokaže udaljenijom od mora, objekt zahtijeva veću rekonstrukciju ili se iz stečaja pojave neriješeni tereti, nekretnina ostaje teško prodajna u visokom cjenovnom segmentu i kapital se zamrzava na dulje razdoblje.",
+  "discount_pct": 25.0,
+  "input_hash": "3b5e9b90dfa7",
+  "scored_at": "2026-12-03T05:49:57.800741"
+}
