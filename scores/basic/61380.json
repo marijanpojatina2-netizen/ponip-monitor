@@ -1,0 +1,16 @@
+{
+  "id": "61380",
+  "score_overall": 4.8,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Mala oranica od samo 582 m2 u istom k.o. Vaška, uz vrlo nisku apsolutnu vrijednost (900 EUR procjena) gdje transakcijski troškovi razmjerno znatno umanjuju ROI. Lokacija i tip nekretnine nisu atraktivni za aktivno investicijsko ulaganje.",
+  "flags": [
+    "provjeriti: pravo prvokupa (poljoprivredno zemljište)",
+    "niska apsolutna vrijednost - visoki relativni transakcijski troškovi"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "376ca9ba0086",
+  "scored_at": "2026-12-04T06:21:27.802129"
+}

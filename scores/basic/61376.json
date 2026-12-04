@@ -1,0 +1,15 @@
+{
+  "id": "61376",
+  "score_overall": 4.8,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 3404 m2 u k.o. Vaška (Virovitičko-podravska), ruralno depopulacijsko područje s niskom likvidnošću tržišta zemljišta. Popust od 40% na druga dražba je solidan, ali apsolutna vrijednost i lokacija ograničavaju investicijski potencijal.",
+  "flags": [
+    "provjeriti: pravo prvokupa (poljoprivredno zemljište)"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "76deaf422775",
+  "scored_at": "2026-12-04T06:21:27.801274"
+}

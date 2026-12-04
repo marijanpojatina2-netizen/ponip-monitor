@@ -1,0 +1,17 @@
+{
+  "id": "61468",
+  "score_overall": 4.5,
+  "score_lokacija": 2.0,
+  "score_roi": 6.5,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Pašnjaci u zaseoku Orlić/Poprekuša kod Knina, duboko ruralno i depopulacijsko područje Dalmatinske zagore s minimalnom likvidnošću. Prodaje se samo 1/2 suvlasničkog dijela što dodatno komplicira iskorištavanje i daljnju prodaju.",
+  "flags": [
+    "prodaje se samo 1/2 suvlasničkog dijela",
+    "provjeriti: pravo prvokupa (poljoprivredno zemljište)",
+    "provjeriti: mogućnost i uvjeti diobe suvlasništva"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "36b2afe35fb9",
+  "scored_at": "2026-12-04T06:21:27.801664"
+}

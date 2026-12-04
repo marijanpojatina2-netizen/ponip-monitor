@@ -1,0 +1,16 @@
+{
+  "id": "62476",
+  "score_overall": 5.3,
+  "score_lokacija": 4.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Stambeno-poslovna zgrada s dvorištem i pomoćnom zgradom u Bjelovaru, prodaje se iz stečajne mase uz 25% popusta na prvoj dražbi. Manji grad ograničava likvidnost, ali veličina nekretnine i cijena po m2 daju umjeren potencijal uz nužnu pravnu i tehničku provjeru.",
+  "flags": [
+    "provjeriti: status stečajnog postupka i eventualna prava trećih",
+    "provjeriti: tehničko stanje objekta"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "d1b787d795e3",
+  "scored_at": "2026-12-04T06:20:41.049399"
+}

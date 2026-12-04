@@ -1,0 +1,15 @@
+{
+  "id": "61396",
+  "score_overall": 4.8,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Šuma od 2730 m2 u k.o. Vaška, isto ruralno područje Virovitičko-podravske županije s ograničenom tržišnom potražnjom za malim šumskim parcelama. Decentan popust od 40% ne kompenzira nisku likvidnost i malu apsolutnu vrijednost.",
+  "flags": [
+    "provjeriti: pravo prvokupa (šumsko zemljište)"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "a4e8a4603a65",
+  "scored_at": "2026-12-04T06:21:27.801922"
+}

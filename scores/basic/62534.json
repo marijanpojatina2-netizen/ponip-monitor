@@ -1,0 +1,15 @@
+{
+  "id": "62534",
+  "score_overall": 5.4,
+  "score_lokacija": 6.0,
+  "score_roi": 5.0,
+  "score_stanje": 5.5,
+  "recommendation": "watch",
+  "reasoning": "Prizemni dvosobni stan od 47,54 m2 na Vukovarskoj u Osijeku, prva dražba uz standardnih 20% popusta. Solidna gradska lokacija i prihvatljiva likvidnost opravdavaju praćenje, ali vrijednost ovisi o provjeri tereta u zemljišnim knjigama.",
+  "flags": [
+    "provjeriti: postojanje tereta/upisanih prava trećih u zk. izvatku"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "71f708c94bb3",
+  "scored_at": "2026-12-04T06:20:41.049115"
+}
