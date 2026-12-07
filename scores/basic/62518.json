@@ -1,0 +1,15 @@
+{
+  "id": "62518",
+  "score_overall": 5.7,
+  "score_lokacija": 7.5,
+  "score_roi": 5.0,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Pašnjak od 8986 m2 u Kukljici na Ugljanu, turistički privlačna lokacija blizu Zadra, ali prva dražba s tek 20% popusta i neizgrađeno zemljište ograničavaju kratkoročni ROI. Ključno je utvrditi mogućnost gradnje.",
+  "flags": [
+    "provjeriti: gradivost/namjena zemljišta (pašnjak)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "fa5977e34c79",
+  "scored_at": "2026-12-07T17:45:42.683296"
+}

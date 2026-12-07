@@ -1,0 +1,15 @@
+{
+  "id": "62575",
+  "score_overall": 5.3,
+  "score_lokacija": 6.0,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Poljoprivredno zemljište (oranice, vinograd, voćnjak) u Gornjem Vrapču, zapadni rub Zagreba - solidna lokacija ali bez stambenog objekta. Prva dražba s tek 20% popustom ne daje snažan ROI poticaj.",
+  "flags": [
+    "provjeriti: namjena i gradivost zemljišta (oranica/vinograd/voćnjak)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "0dd90499560e",
+  "scored_at": "2026-12-07T17:45:42.682669"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "61511",
+  "score_overall": 5.3,
+  "score_lokacija": 3.5,
+  "score_roi": 7.0,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Manja kuća u Kotoribi (Međimurje), rubna ruralna lokacija sa slabijom likvidnošću, uz visok popust od 40% na drugoj dražbi. Niska apsolutna vrijednost smanjuje privlačnost za aktivnu licitaciju.",
+  "flags": [
+    "provjeriti: useljenost/posjed nekretnine"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "397fda5f7b3f",
+  "scored_at": "2026-12-07T17:45:42.683368"
+}

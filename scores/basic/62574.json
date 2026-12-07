@@ -1,0 +1,15 @@
+{
+  "id": "62574",
+  "score_overall": 5.6,
+  "score_lokacija": 4.5,
+  "score_roi": 7.0,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Kuća s gospodarskom zgradom i velikom parcelom (2855 m2) u Kaniži kod Ivanca, ruralna lokacija s ograničenom likvidnošću. Visok popust (40%, druga dražba) djelomično kompenzira slabiju lokaciju.",
+  "flags": [
+    "provjeriti: stanje kuće i gospodarske zgrade"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "903d251d1a79",
+  "scored_at": "2026-12-07T17:45:42.683209"
+}
