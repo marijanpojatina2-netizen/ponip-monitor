@@ -1,0 +1,15 @@
+{
+  "id": "62410",
+  "score_overall": 3.4,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 1.5,
+  "recommendation": "pass",
+  "reasoning": "Nekretnina je formalno zemljišna čestica puta od samo 82 m2 u k.o. Vukovar, bez mogućnosti samostalnog gospodarskog korištenja izvan funkcije pristupnog puta; investicijski potencijal je minimalan unatoč niskoj cijeni.",
+  "flags": [
+    "provjeriti: namjena i mogućnost samostalne uporabe čestice (put) te interes susjednih vlasnika"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "f308e907fc1b",
+  "scored_at": "2026-12-08T17:21:22.827978"
+}

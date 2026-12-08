@@ -1,0 +1,16 @@
+{
+  "id": "62526",
+  "score_overall": 3.9,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Seoska kuća s pomoćnom zgradom i oranicom u Repušnici kraj Kutine nudi nisku ulaznu cijenu, ali periferna ruralna lokacija ograničava likvidnost i potražnju. Stanje objekta nije detaljno opisano što dodatno otvara pitanje potrebnih ulaganja u obnovu.",
+  "flags": [
+    "provjeriti: stanje useljivosti kuće",
+    "provjeriti: useljenost/zakup (nije navedeno u opisu)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "7f2b0899c509",
+  "scored_at": "2026-12-08T17:20:57.734965"
+}

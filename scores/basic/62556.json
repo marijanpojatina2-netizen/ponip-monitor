@@ -1,0 +1,13 @@
+{
+  "id": "62556",
+  "score_overall": 3.1,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Čista oranica u k.o. Vučevci kraj Đakova, ruralno depopulacijsko područje slabe likvidnosti. Popust od 20% na prvoj dražbi ne kompenzira nisku potražnju za poljoprivrednim zemljištem bez objekata.",
+  "flags": [],
+  "discount_pct": 20.0,
+  "input_hash": "90dc7b02f5ab",
+  "scored_at": "2026-12-08T17:20:57.734865"
+}

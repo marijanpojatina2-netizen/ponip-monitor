@@ -1,0 +1,17 @@
+{
+  "id": "60768",
+  "score_overall": 7.1,
+  "score_lokacija": 6.5,
+  "score_roi": 9.0,
+  "score_stanje": 4.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Treća dražba s 75% popusta na građevinsko zemljište u Vodnjanu (Istra) s asfaltiranim pristupom nudi iznimno nisku ulaznu cijenu. Prodaje se samo 1/2 suvlasničkog dijela, što smanjuje likvidnost i upotrebljivost pa zahtijeva detaljnu pravnu provjeru prije licitacije.",
+  "flags": [
+    "prodaje se samo suvlasnički dio (1/2)",
+    "provjeriti: mogućnost gradnje i urbanistički uvjeti",
+    "provjeriti: odnos s ostalim suvlasnikom"
+  ],
+  "discount_pct": 75.0,
+  "input_hash": "d3a59e9bcdb6",
+  "scored_at": "2026-12-08T17:20:57.735115"
+}

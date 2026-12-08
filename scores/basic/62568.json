@@ -1,0 +1,16 @@
+{
+  "id": "62568",
+  "score_overall": 3.7,
+  "score_lokacija": 2.5,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Stambena zgrada s dvorištem i oranicom u Stipanovcima (Đakovo/Našice) izuzetno je jeftina, ali prodaje se samo 13/20 suvlasničkog dijela uz ovrhovoditelja kao postojećeg suvlasnika s 7/20. Ruralna lokacija i podijeljeno vlasništvo znatno ograničavaju iskoristivost i izlaznu likvidnost investicije.",
+  "flags": [
+    "prodaje se samo suvlasnički dio (13/20)",
+    "provjeriti: odnos s preostalim suvlasnikom (ovrhovoditeljem)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "b57ff30732aa",
+  "scored_at": "2026-12-08T17:20:57.735347"
+}

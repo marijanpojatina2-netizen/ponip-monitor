@@ -1,0 +1,16 @@
+{
+  "id": "62566",
+  "score_overall": 4.4,
+  "score_lokacija": 5.0,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Šumsko-livadno zemljište u općini Višnjan (Istra) bez građevinskog potencijala ima ograničenu likvidnost unatoč poželjnoj regiji. Popust od 20% na prvoj dražbi nije dovoljan poticaj za aktivno ulaganje, ali lokacija opravdava praćenje za buduće prilike.",
+  "flags": [
+    "provjeriti: pristupni put i mogućnost gradnje",
+    "provjeriti: urbanistički status zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "f5218c27eef9",
+  "scored_at": "2026-12-08T17:20:57.734641"
+}

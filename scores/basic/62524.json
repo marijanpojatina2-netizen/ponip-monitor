@@ -1,0 +1,16 @@
+{
+  "id": "62524",
+  "score_overall": 3.9,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Slična prilika kao susjedna parcela u Repušnici — kuća, gospodarske zgrade i veća oranica uz Kutinu po sniženoj cijeni. Ruralna lokacija i nepoznato stanje objekta ograničavaju ROI potencijal na kratki rok.",
+  "flags": [
+    "provjeriti: stanje useljivosti kuće",
+    "provjeriti: useljenost/zakup (nije navedeno u opisu)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "2ede0e9b2374",
+  "scored_at": "2026-12-08T17:20:57.735039"
+}
