@@ -1,0 +1,13 @@
+{
+  "id": "62654",
+  "score_overall": 4.1,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Više manjih parcela (oranica, livada, voćnjak) u k.o. Samarica kod Bjelovara, ukupno oko 1 ha poljoprivrednog zemljišta slabe likvidnosti. Popust od 20% na prvoj dražbi je minimalan za rizik ruralnog tržišta.",
+  "flags": [],
+  "discount_pct": 20.0,
+  "input_hash": "3ddbe9e01b21",
+  "scored_at": "2026-12-09T19:21:19.155133"
+}

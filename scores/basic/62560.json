@@ -1,0 +1,15 @@
+{
+  "id": "62560",
+  "score_overall": 5.5,
+  "score_lokacija": 6.5,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Zemljište (livada 2364 m2) u Remetama, traženijem i zelenom dijelu Zagreba, ali bez izgrađenog objekta što ograničava neposrednu iskoristivost. Standardni popust od 20% na prvoj dražbi čini ovo prije svega srednjoročnom zemljišnom investicijom.",
+  "flags": [
+    "provjeriti: namjena zemljišta (gradivo/poljoprivredno)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "99d3a71128ea",
+  "scored_at": "2026-12-09T19:19:09.556175"
+}

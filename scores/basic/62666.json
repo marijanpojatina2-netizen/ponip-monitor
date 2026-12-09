@@ -1,0 +1,16 @@
+{
+  "id": "62666",
+  "score_overall": 4.9,
+  "score_lokacija": 7.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Unatoč nominalno atraktivnoj zagrebačkoj lokaciji, predmet je sitna čestica livade od samo 27 m2 pri čemu se prodaje suvlasnički dio 24/27, što praktički sprječava samostalno raspolaganje ili gradnju. Cijena po m2 je visoka za gotovo neupotrebljivu i teško realizirljivu imovinu.",
+  "flags": [
+    "suvlasništvo - prodaje se dio 24/27 od čestice od 27 m2, otežana samostalna raspodjela",
+    "provjeriti: mogućnost diobe suvlasništva i pristup čestici"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "715112c62fc7",
+  "scored_at": "2026-12-09T19:21:19.155439"
+}

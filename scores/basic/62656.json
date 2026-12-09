@@ -1,0 +1,17 @@
+{
+  "id": "62656",
+  "score_overall": 5.0,
+  "score_lokacija": 6.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.5,
+  "recommendation": "watch",
+  "reasoning": "Zagrebačka k.o. daje dobru lokacijsku vrijednost, ali radi se o suvlasničkom dijelu 83/396 livade (cca 83 m2), što drastično ograničava samostalnu iskoristivost i prodajnost. Prva dražba s 25% popustom je solidna, ali mali fragmentirani udio bez infrastrukture smanjuje realni ROI.",
+  "flags": [
+    "suvlasnički dio (83/396, manjinski udio)",
+    "provjeriti: mogućnost diobe ili zajedničkog korištenja parcele",
+    "provjeriti: namjena/zoniranje zemljišta"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "f4e4408d315a",
+  "scored_at": "2026-12-09T19:20:16.375520"
+}

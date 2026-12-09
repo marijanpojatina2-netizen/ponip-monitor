@@ -1,0 +1,16 @@
+{
+  "id": "62650",
+  "score_overall": 3.3,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Portfelj brojnih poljoprivrednih i šumskih parcela u depopulacijskom području k.o. Samarica uz postojeću kuću s dvorištem daje nešto veću vrijednost od čisto poljoprivrednih licitacija. Likvidnost regije je slaba, a stanje kuće nepoznato, pa je potreban dodatni due diligence prije ozbiljnijeg interesa.",
+  "flags": [
+    "provjeriti: stanje i useljivost kuće (čk.br. 2678/2)",
+    "provjeriti: posjed/korištenje nekretnine od trećih osoba"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "d980b9f389a5",
+  "scored_at": "2026-12-09T19:20:16.375891"
+}

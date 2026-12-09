@@ -1,0 +1,15 @@
+{
+  "id": "62660",
+  "score_overall": 5.4,
+  "score_lokacija": 5.5,
+  "score_roi": 6.5,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Mala livada od 259 m2 u k.o. Grad Zagreb s prodajom suvlasničkog dijela 254/284 ima 25% popust što je iznad prosjeka, ali nejasna namjena i mala površina ograničavaju samostalnu iskoristivost. Investicija ima smisla jedino ako se poveže sa susjednim parcelama ili postoji potvrđena gradivost.",
+  "flags": [
+    "provjeriti: namjena i gradivost malog zemljišta (259 m2)"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "5f3850e7cff9",
+  "scored_at": "2026-12-09T19:19:09.556931"
+}

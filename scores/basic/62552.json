@@ -1,0 +1,16 @@
+{
+  "id": "62552",
+  "score_overall": 3.8,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 3.5,
+  "recommendation": "watch",
+  "reasoning": "Nekretnina uključuje stvarnu kuću s gospodarskom zgradom (200 m2) i dvorištem, uz raznovrstan poljoprivredno-šumski posjed u k.o. Kozarice, što je povoljnije od čisto zemljišnih parcela. Lokacija je ruralna (Kutina/Moslavina) sa slabijom likvidnošću, a stanje kuće i pristupna infrastruktura zahtijevaju provjeru.",
+  "flags": [
+    "provjeriti: stanje i useljivost kuće (kčbr. 1122/2)",
+    "provjeriti: pristupne putove i komunalnu infrastrukturu"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "a337eda42c5f",
+  "scored_at": "2026-12-09T19:20:16.376414"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "62628",
+  "score_overall": 3.1,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica i livada u k.o. Petrička bez građevina, slična profilu ostalih bjelovarskih parcela u ovom setu. ROI potencijal nizak zbog slabe potražnje za samostalnim poljoprivrednim zemljištem u ruralnom području.",
+  "flags": [],
+  "discount_pct": 20.0,
+  "input_hash": "4cf1e0173596",
+  "scored_at": "2026-12-09T19:20:16.376349"
+}

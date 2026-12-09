@@ -1,0 +1,15 @@
+{
+  "id": "62624",
+  "score_overall": 3.5,
+  "score_lokacija": 2.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Poljoprivredno zemljište (livade) u k.o. Petrička kod Bjelovara, ruralno depopulacijsko područje s niskom likvidnošću; prva dražba s tek 20% popusta i vrlo niskom apsolutnom vrijednošću (700 EUR) ne nudi privlačan ROI. Nema podataka o stanju jer se radi o zemljištu bez objekta.",
+  "flags": [
+    "provjeriti: suvlasništvo - prodaje se vlasništvo samo II. ovršenika, moguć suvlasnički udio"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "f25ea34660db",
+  "scored_at": "2026-12-09T19:21:34.265053"
+}
