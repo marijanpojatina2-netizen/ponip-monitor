@@ -1,0 +1,17 @@
+{
+  "id": "62554",
+  "score_overall": 4.0,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.5,
+  "recommendation": "pass",
+  "reasoning": "Kuća na 531 m2 u Vinkovačkom Novom Selu uz samo 20% popusta na prvoj dražbi, u slabijoj slavonskoj regiji. Suvlasništvo s više strana otežava korištenje i preprodaju.",
+  "flags": [
+    "suvlasništvo (ovrhovoditelj 3/18, ovršenici 6/18 i 9/18)",
+    "provjeriti: osoba stanuje u kući",
+    "provjeriti: stanje nekretnine"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "b71f17efaca5",
+  "scored_at": "2026-12-10T21:27:15.811802"
+}

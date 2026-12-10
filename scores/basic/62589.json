@@ -1,0 +1,17 @@
+{
+  "id": "62589",
+  "score_overall": 4.8,
+  "score_lokacija": 4.5,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Kuća od 212 m2 s dvorištem u Čepinu pored Osijeka, uz početni popust od 20%. Solidna veličina za cijenu, ali stanje nije opisano i regija ima slabiju likvidnost.",
+  "flags": [
+    "provjeriti: je li kuća useljena",
+    "provjeriti: stanje kuće",
+    "provjeriti: legalnost gradnje"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "5309ddbca3a0",
+  "scored_at": "2026-12-10T21:27:06.334557"
+}

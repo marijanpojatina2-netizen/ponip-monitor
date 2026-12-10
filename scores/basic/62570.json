@@ -1,0 +1,18 @@
+{
+  "id": "62570",
+  "score_overall": 4.6,
+  "score_lokacija": 4.5,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Suvlasnički dio 1/17 zgrade koji uključuje dvosoban stan od 55,55 m2 na IV. katu u Sisku, uz popust od 20%. Etažno vlasništvo je jasno definirano (stan 14 i drvarnica), ali je Sisak slabije likvidno tržište.",
+  "flags": [
+    "provjeriti: je li stan useljen",
+    "provjeriti: stanje stana",
+    "provjeriti: dugovi prema pričuvi",
+    "provjeriti: ima li zgrada dizalo (IV. kat)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "4a429c68495b",
+  "scored_at": "2026-12-10T21:27:06.334674"
+}

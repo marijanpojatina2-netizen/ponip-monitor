@@ -1,0 +1,18 @@
+{
+  "id": "62175",
+  "score_overall": 5.1,
+  "score_lokacija": 7.0,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Suvlasnički udio 1/8 kuća u Trnju u Zagrebu uz samo 20% popusta na prvoj dražbi. Lokacija je dobra, ali udio od 1/8 nema praktičnu uporabnu vrijednost bez dogovora sa suvlasnicima.",
+  "flags": [
+    "suvlasnički dio 1/8",
+    "provjeriti: osoba stanuje",
+    "provjeriti: pravo prvokupa suvlasnika",
+    "provjeriti: stanje zgrada"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "446e76f17a60",
+  "scored_at": "2026-12-10T21:27:15.812064"
+}

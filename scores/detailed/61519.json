@@ -1,0 +1,44 @@
+{
+  "id": "61519",
+  "score_overall": 4.5,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 3.5,
+  "recommendation": "watch",
+  "reasoning": "Riječ je o staklenicima na 8,5 ha u Lipiku (područje Pakraca, depopulacijsko i slabo likvidno tržište). Popust od 50% na drugoj dražbi je velik, ali je procjena od 2,86 mil. EUR vjerojatno bliža trošku zamjene nego tržišnoj vrijednosti specijalizirane industrijske imovine. Stečajni postupak znači da je stanje objekata i opreme nepoznato, a vjerojatno su dulje neodržavani. Kupac mora imati agro-operativni plan, jer ovo nije klasična nekretnina za preprodaju.",
+  "flags": [
+    "stečajni postupak",
+    "provjeriti: stanje i funkcionalnost staklenika, kotlovnice i opreme",
+    "provjeriti: tereti i založna prava u zk. ul. 1699",
+    "provjeriti: ugovori o zakupu zemljišta ili staklenika",
+    "provjeriti: namjena zemljišta i mogućnost promjene namjene",
+    "provjeriti: PDV na pokretnine (110.625 EUR s PDV-om)",
+    "provjeriti: opskrba plinom i vodom te dozvole za pogon",
+    "provjeriti: okolišne obveze i troškovi uklanjanja ako se pogon ne nastavi",
+    "vrsta u sustavu je označena kao pokretnina, a predmet je pretežno nekretnina"
+  ],
+  "market_estimate": {
+    "eur_min": 600000,
+    "eur_max": 1500000,
+    "confidence": "low",
+    "basis": "Procjena se temelji na općem znanju o tržištu, bez web pretrage. Oranica i zemljište u Pakračko-lipičkom kraju vrijede otprilike 0,5-1,5 EUR/m² (oko 45-70 tis. EUR za 4,5 ha oranice). Staklenici i kotlovnica imaju vrijednost samo ako rade kao pogon ili kao rashodovana oprema. Raspon odražava neizvjesnost i uključuje vrijednost pogona i pripatka."
+  },
+  "comparables": [],
+  "investment_strategy": "Razvoj ili operativni agro-posao: staklenička proizvodnja povrća ili cvijeća, uz iznajmljivanje operateru ili prodaju agro-investitoru. Moguće i djelomično rashodovanje opreme i prodaja zemljišta. Reno-flip za financijskog investitora nije realan zbog tankog tržišta za ovakvu imovinu. Ulazak ima smisla samo uz potvrđenog operatera ili zakupca i uz pregled stanja.",
+  "entry_price_eur": 700000,
+  "detailed_risks": [
+    "Procijenjena vrijednost od 2,86 mil. EUR vjerojatno je precijenjena u odnosu na tržište, pa je stvarni popust manji od 50%",
+    "Vrlo uzak krug kupaca za specijalizirane staklenike u ruralnom području",
+    "Troškovi grijanja (plin) često čine proizvodnju neisplativom, što je vjerojatno razlog stečaja",
+    "Oprema je vjerojatno zastarjela ili devastirana zbog dugog mirovanja",
+    "Jamčevina od 297 tis. EUR veže kapital, a prije dražbe se može obaviti samo ograničen pregled, po dogovoru sa stečajnim upraviteljem",
+    "Moguća ograničenja za poljoprivredno zemljište (pravo prvokupa, namjena) i potreba za dozvolama",
+    "Mogući ekološki i demontažni troškovi (azbest, plastika, ostaci kemikalija)",
+    "Moguće daljnje dražbe uz niže cijene ako ova ne uspije"
+  ],
+  "upside_scenario": "Kupnja na ili ispod 700 tis. EUR, uz pregled koji potvrđuje funkcionalne staklenike i kotlovnicu. Zatim dugoročni zakup operateru ili pokretanje proizvodnje uz poticaje (EU fondovi, ruralni razvoj). Prinos od zakupa 8-10% godišnje ili preprodaja agro-investitoru za 1,2-1,5 mil. EUR u 2-3 godine.",
+  "downside_scenario": "Objekti su devastirani i ne pronađe se operater. Imovina ostaje neproduktivna, uz troškove održavanja, osiguranja i poreza. Moguća je samo prodaja zemljišta i rashodovane opreme za 300-600 tis. EUR, što znači gubitak dijela uloženog kapitala.",
+  "discount_pct": 50.0,
+  "input_hash": "24ef6259a1c4",
+  "scored_at": "2026-12-10T21:27:54.484103"
+}

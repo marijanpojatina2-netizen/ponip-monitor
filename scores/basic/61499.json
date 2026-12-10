@@ -1,0 +1,17 @@
+{
+  "id": "61499",
+  "score_overall": 4.9,
+  "score_lokacija": 4.5,
+  "score_roi": 6.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Suvlasnički udjeli (3/30 u dvije stavke) na poljoprivrednom zemljištu u k.o. Šašinovec uz 40% popusta na drugoj dražbi. Mali udio u zemljištu je teško iskoristiv i nelikvidan.",
+  "flags": [
+    "suvlasnički dio 3/30",
+    "provjeriti: namjena zemljišta i pristup",
+    "provjeriti: pravo prvokupa suvlasnika"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "7612243a9dde",
+  "scored_at": "2026-12-10T21:27:15.811962"
+}

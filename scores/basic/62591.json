@@ -1,0 +1,17 @@
+{
+  "id": "62591",
+  "score_overall": 5.6,
+  "score_lokacija": 7.0,
+  "score_roi": 5.0,
+  "score_stanje": 4.5,
+  "recommendation": "bid",
+  "reasoning": "Mala kuća od 49 m2 u Povljani na otoku Pagu, u turistički tražena području, u cijelosti u vlasništvu ovršenika, uz popust od 20%. Cijena od oko 45 tisuća eura za kuću na Jadranu je atraktivna, a potencijal je u renoviranju i turističkom najmu.",
+  "flags": [
+    "provjeriti: je li kuća useljena",
+    "provjeriti: stanje kuće",
+    "provjeriti: udaljenost od mora"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "1931ed8b0a22",
+  "scored_at": "2026-12-10T21:27:06.334613"
+}

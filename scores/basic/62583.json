@@ -1,0 +1,17 @@
+{
+  "id": "62583",
+  "score_overall": 4.0,
+  "score_lokacija": 4.0,
+  "score_roi": 5.0,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Poljoprivredno zemljište (livada, pašnjak, vrt, oranica) u k.o. Črnica u zaleđu Istre, daleko od obale, uz popust od 20%. Nema građevinskog potencijala u opisu, a likvidnost takvog zemljišta je niska.",
+  "flags": [
+    "provjeriti: namjena zemljišta (građevinsko ili poljoprivredno)",
+    "provjeriti: pristup parcelama",
+    "provjeriti: zakup poljoprivrednog zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "c8c6caabb354",
+  "scored_at": "2026-12-10T21:27:06.334499"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "61545",
+  "score_overall": 5.4,
+  "score_lokacija": 6.0,
+  "score_roi": 6.5,
+  "score_stanje": 2.0,
+  "recommendation": "watch",
+  "reasoning": "Pašnjak od 2246 m2 u Sumartinu na Braču s 40% popusta, ali je riječ o poljoprivrednom zemljištu bez mogućnosti gradnje, pa je izlaz teži. Vrijednost ovisi o prostornom planu i prometu poljoprivrednog zemljišta.",
+  "flags": [
+    "provjeriti: namjena zemljišta u prostornom planu",
+    "provjeriti: pravo prvokupa kod poljoprivrednog zemljišta"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "3d23460dff42",
+  "scored_at": "2026-12-10T21:26:52.471676"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "62674",
+  "score_overall": 4.2,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Zgrada mješovite uporabe od 361 m2 s pomoćnom zgradom u Iloku, na glavnoj ulici. Popust je samo 20% na prvoj dražbi, a lokalno tržište je slabije likvidno.",
+  "flags": [
+    "provjeriti: stanje objekta",
+    "provjeriti: zakup poslovnog prostora",
+    "provjeriti: osoba stanuje"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "eb9d13055535",
+  "scored_at": "2026-12-10T21:26:52.471804"
+}

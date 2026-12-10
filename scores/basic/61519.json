@@ -1,0 +1,17 @@
+{
+  "id": "61519",
+  "score_overall": 4.8,
+  "score_lokacija": 3.0,
+  "score_roi": 6.5,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Isti predmet kao nekretnina (staklenici Lipik s pripadajućom opremom koja se prodaje zajedno), pa vrijede iste ocjene. Pokretnine su tek mali dio vrijednosti i nisu samostalno investicijski zanimljive.",
+  "flags": [
+    "provjeriti: stanje i funkcionalnost staklenika i opreme",
+    "provjeriti: PDV na pokretnine",
+    "duplikat oglasa (isti ID kao nekretnina)"
+  ],
+  "discount_pct": 50.0,
+  "input_hash": "24ef6259a1c4",
+  "scored_at": "2026-12-10T21:26:52.471394"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "60726",
+  "score_overall": 5.8,
+  "score_lokacija": 4.0,
+  "score_roi": 7.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Tri CNC stroja Buffalo iz stečaja uz popust od 75% na trećoj dražbi, što je velik popust, ali je pokretnina s ograničenim tržištem i bez nekretninske vrijednosti. Preprodaja zahtijeva poznavanje industrijskog tržišta, a stanje i funkcionalnost strojeva nisu opisani.",
+  "flags": [
+    "provjeriti: stanje i ispravnost strojeva",
+    "provjeriti: troškovi demontaže i transporta",
+    "provjeriti: likvidnost tržišta za rabljene CNC strojeve"
+  ],
+  "discount_pct": 75.0,
+  "input_hash": "5e8ed2305aec",
+  "scored_at": "2026-12-10T21:27:06.334169"
+}

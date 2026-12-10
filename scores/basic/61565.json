@@ -1,0 +1,17 @@
+{
+  "id": "61565",
+  "score_overall": 4.4,
+  "score_lokacija": 2.0,
+  "score_roi": 6.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Kuća od 92 m2 s dvorištem i oranicom u Čačincima kod Slatine, uz popust od 40% na drugoj dražbi. Popust je dobar, ali je riječ o depopulacijskom području Slavonije s vrlo slabom likvidnošću.",
+  "flags": [
+    "provjeriti: je li kuća useljena",
+    "provjeriti: stanje kuće",
+    "provjeriti: zakup oranice"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "c3b388213911",
+  "scored_at": "2026-12-10T21:27:06.334890"
+}

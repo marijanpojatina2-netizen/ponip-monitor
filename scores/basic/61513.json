@@ -1,0 +1,16 @@
+{
+  "id": "61513",
+  "score_overall": 6.8,
+  "score_lokacija": 7.0,
+  "score_roi": 7.0,
+  "score_stanje": 6.0,
+  "recommendation": "bid",
+  "reasoning": "Trosobni stan od 78 m2 u Splitu s 40% popusta na drugoj dražbi, vrlo likvidno tržište i dobar potencijal najma ili preprodaje. Stanje nije poznato iz opisa.",
+  "flags": [
+    "provjeriti: osoba stanuje u stanu",
+    "provjeriti: stanje stana i zajedničke pričuve"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "c95ed092924f",
+  "scored_at": "2026-12-10T21:26:52.471616"
+}

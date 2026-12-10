@@ -1,0 +1,16 @@
+{
+  "id": "61592",
+  "score_overall": 5.7,
+  "score_lokacija": 5.5,
+  "score_roi": 7.5,
+  "score_stanje": 2.0,
+  "recommendation": "watch",
+  "reasoning": "Pašnjak od 6.373 m2 u k.o. Kolan na otoku Pagu uz 50% popusta na drugoj dražbi, ali je riječ o poljoprivrednom zemljištu bez građevinske namjene. Likvidnost je ograničena, a potencijal ovisi o prostornom planu i izlazu na more.",
+  "flags": [
+    "provjeriti: namjena zemljišta u prostornom planu (poljoprivredno/građevinsko)",
+    "provjeriti: pristup parceli i vlasnički status"
+  ],
+  "discount_pct": 50.0,
+  "input_hash": "1b09639ffd15",
+  "scored_at": "2026-12-10T21:27:15.811500"
+}

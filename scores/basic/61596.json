@@ -1,0 +1,17 @@
+{
+  "id": "61596",
+  "score_overall": 5.1,
+  "score_lokacija": 5.0,
+  "score_roi": 6.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Pašnjak od 18.794 m2 u k.o. Koian na otoku Pagu uz 50% popusta, ali je riječ o poljoprivrednom zemljištu bez gradnje i s vrlo ograničenom likvidnošću. Mali potencijal ostvarenja zarade.",
+  "flags": [
+    "provjeriti: namjena zemljišta u prostornom planu",
+    "provjeriti: pravo prvokupa kod poljoprivrednog zemljišta",
+    "provjeriti: pristup parceli"
+  ],
+  "discount_pct": 50.0,
+  "input_hash": "3b5f17a124be",
+  "scored_at": "2026-12-10T21:26:52.472064"
+}

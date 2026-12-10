@@ -1,0 +1,18 @@
+{
+  "id": "62614",
+  "score_overall": 3.9,
+  "score_lokacija": 2.5,
+  "score_roi": 5.0,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Imanje u selu Luč u Baranji s kućom od 120 m2, dvjema gospodarskim zgradama i velikom parcelom, uz popust od 20%. Ruralna lokacija s niskom likvidnošću i nepoznatim stanjem objekata.",
+  "flags": [
+    "provjeriti: je li kuća useljena",
+    "provjeriti: stanje objekata",
+    "provjeriti: poljoprivredno zemljište u zakupu",
+    "provjeriti: legalnost gospodarskih zgrada"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "1ac646fb5dc7",
+  "scored_at": "2026-12-10T21:27:06.334725"
+}
