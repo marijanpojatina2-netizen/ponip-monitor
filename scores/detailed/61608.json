@@ -1,0 +1,40 @@
+{
+  "id": "61608",
+  "score_overall": 5.4,
+  "score_lokacija": 5.5,
+  "score_roi": 6.5,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Četiri zemljišne čestice ukupno 12.826 m² u k.o. Kupinec, a razgledavanje je u Bratini. To je vjerojatno okolica Zaprešića, u zagrebačkoj aglomeraciji. Početna cijena je oko 36 €/m² uz 40% popusta na procjenu od oko 60 €/m², što je zanimljivo ako je dio čestica građevinsko zemljište. Opis ne navodi namjenu (građevinsko ili poljoprivredno), pristup, komunalnu opremljenost ni građevine. Bez toga se ne može procijeniti stvarna vrijednost, pa preporučujem praćenje i provjeru prostornog plana prije ulaska.",
+  "flags": [
+    "provjeriti: namjena zemljišta prema prostornom planu (građevinsko vs. poljoprivredno)",
+    "provjeriti: pristup česticama i komunalna opremljenost",
+    "provjeriti: teret i upisi u zk. ulošku 3958",
+    "provjeriti: je li tko u posjedu zemljišta (zakup, korištenje)",
+    "provjeriti: moguće poplavno ili zaštićeno područje",
+    "provjeriti: je li adresa razgledavanja Bratina 79 dio predmeta ili samo mjesto sastanka"
+  ],
+  "market_estimate": {
+    "eur_min": 250000,
+    "eur_max": 770000,
+    "confidence": "low",
+    "basis": "Nisam provodio web istraživanje, pa je procjena preuzeta iz sudske vrijednosti i općeg znanja. Poljoprivredno zemljište u okolici Zagreba obično vrijedi 3-8 €/m², što bi dalo ispod 100 tisuća €. Građevinsko zemljište u okolici Zaprešića vrijedi grubo 60-150 €/m². Raspon 250-770 tisuća € pretpostavlja da je znatan dio čestica građevinski, jer sud inače ne bi procijenio 60 €/m². Ako je sve poljoprivredno, stvarna vrijednost je znatno niža od raspona."
+  },
+  "comparables": [],
+  "investment_strategy": "Preprodaja ili parcelacija, samo ako se potvrdi da je zemljište građevinsko ili u zoni izgradnje. Tada se čestice mogu parcelirati i prodavati pojedinačno uz kupnju po cijeni znatno ispod tržišne. Ako je poljoprivredno, dugoročno držanje uz zakup nije atraktivno uz ovu jamčevinu i ulog.",
+  "entry_price_eur": 300000,
+  "detailed_risks": [
+    "Namjena zemljišta nije navedena; ako je poljoprivredno, procjena od 772 tisuće € je daleko iznad tržišta.",
+    "Moguće ograničenje prodaje poljoprivrednog zemljišta (prvokupno pravo, uvjeti za kupca).",
+    "Pristup i infrastruktura nisu poznati; čestice bez pristupa na javnu cestu teško se unovčuju.",
+    "Moguće poplavno područje ili zaštićena zona uz vodotok.",
+    "Nema podataka o upisanim teretima, zakupu ni bespravnom korištenju.",
+    "Jamčevina od 77 tisuća € blokira kapital, a trošak parcelacije i komunalnog doprinosa dodatno smanjuje maržu.",
+    "Likvidnost većih parcela je ograničena; prodaja može potrajati."
+  ],
+  "upside_scenario": "Ako je većina čestica građevinska, parcelacija i prodaja u 2-3 godine mogle bi donijeti 600-800 tisuća € bruto za ulaz od oko 465 tisuća €. Dodatni potencijal je promjena prostornog plana ili priključak infrastrukture.",
+  "downside_scenario": "Ako je zemljište poljoprivredno ili nepristupačno, vrijedi tek 50-100 tisuća €, a kupac trpi gubitak veći od 70% uloga. Ovršenik ili treće osobe mogu osporavati postupak ili posjed, što produžuje blokadu kapitala.",
+  "discount_pct": 40.0,
+  "input_hash": "85367a59cdb5",
+  "scored_at": "2026-12-11T22:33:52.191874"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "62600",
+  "score_overall": 3.2,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.5,
+  "recommendation": "pass",
+  "reasoning": "Seoska nekretnina u Kopačevu (Baranja, slabo naseljeno područje) s dvorištem, zgradom i oranicom od 3.597 m2 uz nisku likvidnost regije. Niska vrijednost od 11.500 EUR i nepoznato stanje zgrade ne daju jasan investicijski razlog.",
+  "flags": [
+    "provjeriti: stanje zgrade i useljenost",
+    "provjeriti: poplavno područje i status zemljišta",
+    "provjeriti: teret i prava trećih"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "cee68c78ae36",
+  "scored_at": "2026-12-11T22:33:14.987235"
+}

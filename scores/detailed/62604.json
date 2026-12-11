@@ -1,0 +1,41 @@
+{
+  "id": "62604",
+  "score_overall": 6.1,
+  "score_lokacija": 6.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.5,
+  "recommendation": "watch",
+  "reasoning": "Samostojeća zgrada s tri velika stana (ukupno oko 417 m² neto s pripatcima) i zemljištem od 718 m² u Matuljima, 10-15 minuta od Opatije i Rijeke. Dobra je lokacija za dugoročno najam i prodaju. Početna cijena od 728.000 € iznosi oko 1.750 €/m² i čini 20% popusta na prvoj dražbi, što je skroman diskont za cijenu ove veličine. Etažni elaborat nije proveden, pa se stanovi ne mogu odmah prodavati odvojeno. Stanje, useljenost i vlasnička struktura nisu poznati. Zato je preporuka praćenje, uz mogući ulazak na drugoj dražbi s nižom početnom cijenom.",
+  "flags": [
+    "nije proveden etažni elaborat (stanovi nisu etažirani, okućnica nije obračunata kao pripadak)",
+    "provjeriti: osoba stanuje",
+    "provjeriti: u zakupu / u najmu",
+    "provjeriti: stvarno stanje zgrade i legalnost izgradnje (uporabna dozvola)",
+    "provjeriti: tereti i prava trećih u zk.ul. 471",
+    "visoka jamčevina i ulog (91.000 €)"
+  ],
+  "market_estimate": {
+    "eur_min": 800000,
+    "eur_max": 1000000,
+    "confidence": "low",
+    "basis": "Procjena iz mojeg znanja o tržištu Matulja/Kvarnera, bez web pretrage u ovom odgovoru. Za ukupno oko 417 m² stambene površine pretpostavljam 1.900-2.400 €/m² za zgradu starije gradnje u Matuljima, uz dodatnu vrijednost zemljišta. Sudska procjena od 910.000 € upada u taj raspon. Preporučujem provjeriti oglase za usporedbu prije licitacije."
+  },
+  "comparables": [],
+  "investment_strategy": "Najbolje je dugoročno iznajmljivanje ili prodaja stanova nakon etažiranja. Tri stana od oko 120 m² mogu se iznajmljivati obiteljima ili menadžerima iz Rijeke i Opatije, uz mogućnost turističkog najma. Najprije treba provesti etažni elaborat i upisati etažno vlasništvo, što je preduvjet za prodaju po stanovima. Reno-flip ima smisla samo ako je stanje loše, a cijena niska. Pozicija investitora je bolja na drugoj dražbi.",
+  "entry_price_eur": 650000,
+  "detailed_risks": [
+    "Etažiranje nije provedeno, pa su dozvole, troškovi i vrijeme potrebni za upis etažnog vlasništva nepoznati",
+    "Moguća useljenost ili najam, uz rizik ovrhe za iseljenje i gubitak mjeseci prihoda",
+    "Nepoznato tehničko stanje zgrade i podruma (samostojeća, tri etaže i podrum), s mogućim većim troškom obnove",
+    "Legalnost gradnje i uporabna dozvola nisu potvrđene u opisu",
+    "Moguće prigovori i žalbe na dražbu, a time i odgoda odnosno kapital vezan u jamčevini",
+    "Veliki ulog (728.000 €) smanjuje likvidnost, a prodaja cijele zgrade jednom kupcu sužava krug kupaca",
+    "Porez na promet nekretnina (3%) i ostali troškovi stjecanja",
+    "Opis je skraćen, pa ostali tereti i prava trećih nisu vidljivi"
+  ],
+  "upside_scenario": "Ako je zgrada useljiva i prazna, kupnja na prvoj ili drugoj dražbi po 650.000-730.000 €, etažiranje i prodaja stanova po 2.200-2.600 €/m² donose oko 900.000-1.050.000 €. To je bruto marža od oko 20-30% u 2-3 godine, uz rast cijena na Kvarneru. Alternativno, najam tri stana uz dobar prinos i kasnija prodaja.",
+  "downside_scenario": "Ako se otkrije useljenost, loše stanje ili problem s legalnošću, troškovi iseljenja, obnove i legalizacije mogu pojesti većinu diskonta. Kapital ostaje vezan u zgradi koja se teško prodaje u komadu. U najgorem slučaju prodaja se odvija na ili ispod ulazne cijene, a gubitak čine troškovi stjecanja, obnove i držanja.",
+  "discount_pct": 20.0,
+  "input_hash": "046a51aaff91",
+  "scored_at": "2026-12-11T22:33:34.028182"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "62597",
+  "score_overall": 3.6,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 6.674 m2 u k.o. Kupinec s popustom od samo 20% i niskom vrijednošću, bez jasnog potencijala promjene namjene. Poljoprivredno zemljište ove vrste ima ograničenu likvidnost i mali povrat.",
+  "flags": [
+    "provjeriti: namjena zemljišta u prostornom planu",
+    "provjeriti: pristup čestici",
+    "provjeriti: zakup poljoprivrednog zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "b4c1e0e460a0",
+  "scored_at": "2026-12-11T22:33:14.987311"
+}

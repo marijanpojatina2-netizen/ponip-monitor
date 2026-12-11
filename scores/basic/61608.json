@@ -1,0 +1,17 @@
+{
+  "id": "61608",
+  "score_overall": 5.3,
+  "score_lokacija": 4.5,
+  "score_roi": 7.0,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Četiri zemljišne čestice ukupno 12.826 m2 u k.o. Kupinec (zagrebačko zaleđe, Samobor-Zaprešić područje) s popustom od 40% na drugoj dražbi. Vrsta zemljišta (građevinsko ili poljoprivredno) nije navedena, što presudno određuje stvarnu vrijednost pa treba provjeriti namjenu prije licitacije.",
+  "flags": [
+    "provjeriti: namjena zemljišta prema prostornom planu (građevinsko/poljoprivredno)",
+    "provjeriti: pristup česticama i komunalna opremljenost",
+    "provjeriti: teret i prava trećih na česticama"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "85367a59cdb5",
+  "scored_at": "2026-12-11T22:33:14.987041"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "62606",
+  "score_overall": 4.9,
+  "score_lokacija": 7.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Mala čestica od 42 m2 koja je dio dvorišta i pristupne ceste uz zgradu na k.č.br. 2086/1, pa je praktično upotrebljiva samo vlasniku te zgrade. Za samostalnog investitora nema vrijednosti, a može biti zanimljiva jedino uz ulazak u susjedni predmet 62604.",
+  "flags": [
+    "provjeriti: služnost prolaza na pristupnoj cesti prema k.č.br. 2085",
+    "provjeriti: neupotrebljivost čestice bez susjedne k.č.br. 2086/1",
+    "provjeriti: teret i prava trećih"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "7d268e29f819",
+  "scored_at": "2026-12-11T22:33:14.987507"
+}

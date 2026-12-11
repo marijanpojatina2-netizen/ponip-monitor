@@ -1,0 +1,18 @@
+{
+  "id": "62593",
+  "score_overall": 4.3,
+  "score_lokacija": 4.5,
+  "score_roi": 5.0,
+  "score_stanje": 2.5,
+  "recommendation": "watch",
+  "reasoning": "Kuća sa zgradom površine 456 m2 u k.o. Kupinec za samo 12.640 EUR, što je vrlo malo pa može biti zanimljivo, ali procjena od 15.800 EUR upućuje na lošu izgradnju ili stanje. Opis ne daje podatke o stanju ni useljenosti, a ista zk.ul. 2908 obuhvaća i čestice drugih predmeta.",
+  "flags": [
+    "provjeriti: stanje objekta (moguće ruševno)",
+    "provjeriti: osoba stanuje u kući",
+    "provjeriti: pravni status i legalnost gradnje",
+    "provjeriti: zajednički zk uložak 2908 s drugom česticom"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "6f60641fe35c",
+  "scored_at": "2026-12-11T22:33:14.987146"
+}
