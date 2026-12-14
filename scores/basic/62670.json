@@ -1,0 +1,16 @@
+{
+  "id": "62670",
+  "score_overall": 3.5,
+  "score_lokacija": 2.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Mala parcela u Batini, ruralnom i depopulacijskom pograničnom području Baranje, uz vrlo slabu likvidnost. Niska cijena ne nadoknađuje ograničenu mogućnost preprodaje.",
+  "flags": [
+    "provjeriti: stanje i useljenost objekta",
+    "provjeriti: poplavno područje (uz Dunav)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "024163349081",
+  "scored_at": "2026-12-14T23:22:50.562579"
+}

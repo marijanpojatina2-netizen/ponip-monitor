@@ -1,0 +1,16 @@
+{
+  "id": "62610",
+  "score_overall": 4.2,
+  "score_lokacija": 3.5,
+  "score_roi": 5.0,
+  "score_stanje": 3.5,
+  "recommendation": "pass",
+  "reasoning": "Stara kuća i gospodarska zgrada na većoj parceli u ruralnom području Dubrave kod Vrbovca, slaba likvidnost i vjerojatno potrebna temeljita obnova. Cijena od 265 tis. EUR djeluje visoko za ruralnu lokaciju uz samo 20% popusta.",
+  "flags": [
+    "provjeriti: stanje i useljenost objekata",
+    "provjeriti: realnost procjene za ruralno područje"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "253bff92c087",
+  "scored_at": "2026-12-14T23:22:50.561998"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "62612",
+  "score_overall": 3.6,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Mala parcela ograde i oranice od 475 m2 u ruralnoj Dubravi kod Vrbovca, vrijednosti tek oko 3 tis. EUR. Mali iznos i slaba utrživost ne opravdavaju trud, osim kao dodatak susjednoj čestici (62610).",
+  "flags": [
+    "provjeriti: pristup parceli",
+    "provjeriti: namjena zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "06490e88a2bc",
+  "scored_at": "2026-12-14T23:22:50.562848"
+}

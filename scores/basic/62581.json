@@ -1,0 +1,17 @@
+{
+  "id": "62581",
+  "score_overall": 4.7,
+  "score_lokacija": 6.0,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Suvlasnički dio 1/2 građevinskog zemljišta od 72 čhv u Zagrebu (Resnik), malo i teško utrživo jer zahtijeva suglasnost ili otkup preostalog suvlasnika. Popust od 20% ne opravdava rizik i ograničenu mogućnost korištenja.",
+  "flags": [
+    "suvlasnički dio 1/2 (pravo prvokupa suvlasnika)",
+    "provjeriti: građevinska dozvola i uvjeti gradnje",
+    "provjeriti: pristup i komunalna opremljenost"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "515c766de5c7",
+  "scored_at": "2026-12-14T23:22:50.562718"
+}

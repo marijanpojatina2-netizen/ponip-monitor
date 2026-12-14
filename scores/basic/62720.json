@@ -1,0 +1,17 @@
+{
+  "id": "62720",
+  "score_overall": 5.0,
+  "score_lokacija": 6.0,
+  "score_roi": 5.5,
+  "score_stanje": 2.0,
+  "recommendation": "watch",
+  "reasoning": "Neizgrađeno poljoprivredno zemljište (voćnjak i pašnjak) od 1154 m2 u blizini Rogoznice i Sevida, uz more, s dugoročnim potencijalom ali bez građevinske namjene. Vrijednost od 151 tis. EUR je visoka za poljoprivredno zemljište, pa je ključna provjera prostornog plana.",
+  "flags": [
+    "provjeriti: namjena zemljišta u prostornom planu (poljoprivredno vs. građevinsko)",
+    "provjeriti: pristup parceli i infrastruktura",
+    "provjeriti: visoka procjena za poljoprivredno zemljište"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "7d58d14362a5",
+  "scored_at": "2026-12-14T23:22:50.562311"
+}

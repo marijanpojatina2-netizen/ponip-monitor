@@ -1,0 +1,17 @@
+{
+  "id": "62532",
+  "score_overall": 4.8,
+  "score_lokacija": 4.5,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Kuća s garažom i pomoćnom zgradom u Ogulinu, manjem gradu s ograničenom likvidnošću. Početna cijena od 153 tis. EUR uz 20% popusta daje skroman ROI, vrijedi pratiti kroz sljedeće dražbe.",
+  "flags": [
+    "provjeriti: useljenost",
+    "provjeriti: stanje objekta",
+    "provjeriti: stambeno-poslovna namjena i zk-uskladba"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "ac9fa0b465d6",
+  "scored_at": "2026-12-14T23:22:50.562144"
+}
