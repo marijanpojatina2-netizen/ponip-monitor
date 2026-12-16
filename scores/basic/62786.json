@@ -1,0 +1,18 @@
+{
+  "id": "62786",
+  "score_overall": 5.8,
+  "score_lokacija": 7.0,
+  "score_roi": 6.5,
+  "score_stanje": 2.0,
+  "recommendation": "watch",
+  "reasoning": "Nedovršena stambena zgrada sa šest jedinica u Rijeci (Drenova/Škurinje) uz popust od 25% na prvoj dražbi, ali uz visok ulazni iznos od 1,37 M EUR i jamčevinu 182 tisuće EUR. Zemljište je upisano kao šuma, a objekt nedovršen, pa su legalizacija, uknjižba i trošak dovršetka veliki rizici.",
+  "flags": [
+    "nedovršena gradnja",
+    "provjeriti: upis zemljišta kao šuma, a ne građevinsko zemljište",
+    "provjeriti: građevinska dozvola i uporabljivost objekta",
+    "provjeriti: trošak dovršetka gradnje"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "78fe2ba84f50",
+  "scored_at": "2026-12-16T01:34:09.123462"
+}

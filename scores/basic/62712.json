@@ -1,0 +1,18 @@
+{
+  "id": "62712",
+  "score_overall": 5.3,
+  "score_lokacija": 6.0,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Prodaje se samo 1/2 suvlasničkog dijela stana od 50 m2 u prizemlju u Zagrebu, a drugi suvlasnik je ovrhovoditelj. Suvlasnički dio teže se unovčuje, popust je 20%, a stanje je nepoznato.",
+  "flags": [
+    "suvlasnički dio 1/2",
+    "provjeriti: useljenost stana",
+    "provjeriti: odnos sa suvlasnikom",
+    "provjeriti: stanje nekretnine"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "c871a34c3779",
+  "scored_at": "2026-12-16T01:34:09.123824"
+}

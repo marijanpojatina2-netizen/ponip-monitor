@@ -1,0 +1,18 @@
+{
+  "id": "62595",
+  "score_overall": 3.4,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 1.5,
+  "recommendation": "pass",
+  "reasoning": "Prodaje se 1/2 šumske čestice od 517 m2 izvan građevinskog područja, neodržavane i na nagibu, a dio čestice je derutni pristupni put kući na susjednoj čestici. Gradnja je isključena, a suvlasništvo i služnost puta ograničavaju korist i likvidnost.",
+  "flags": [
+    "suvlasnički dio 1/2",
+    "izvan građevinskog područja",
+    "provjeriti: služnost puta prema susjednoj kući",
+    "šuma gospodarske namjene bez mogućnosti gradnje"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "33c2a901dbeb",
+  "scored_at": "2026-12-16T01:34:09.124345"
+}

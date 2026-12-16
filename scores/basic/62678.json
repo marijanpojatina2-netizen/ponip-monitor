@@ -1,0 +1,17 @@
+{
+  "id": "62678",
+  "score_overall": 6.2,
+  "score_lokacija": 7.0,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "bid",
+  "reasoning": "Četverosobni stan od 87,7 m2 na prvom katu u Zadru po početnoj cijeni od oko 1.280 EUR/m2, što je povoljno za Zadar. Prodaju vodi javni bilježnik, a popust je 20%, pa je ovo realan kandidat uz provjeru stanja i useljenosti.",
+  "flags": [
+    "provjeriti: useljenost stana",
+    "provjeriti: stanje stana",
+    "provjeriti: točnost adrese i zk upisa"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "2e7fc23d2c34",
+  "scored_at": "2026-12-16T01:34:09.123930"
+}

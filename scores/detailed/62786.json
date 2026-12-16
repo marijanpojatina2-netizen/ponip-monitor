@@ -1,0 +1,42 @@
+{
+  "id": "62786",
+  "score_overall": 4.8,
+  "score_lokacija": 6.0,
+  "score_roi": 5.0,
+  "score_stanje": 2.5,
+  "recommendation": "pass",
+  "reasoning": "Predmet je nedovršena zgrada sa šest stanova (oko 623 m2) na zemljištu od 919 m2 u Rijeci (Drenova/Škurinje). To je stambena periferija s umjerenom potražnjom, a ne prime lokacija. Popust od 25% na prvoj dražbi nije dovoljan za pokrivanje troškova dovršetka, koji su procijenjeno 0,5-0,7 M EUR. Nakon dovršetka bi ukupni ulog (cijena, dovršetak, porezi i troškovi) bio približno jednak ili viši od tržišne vrijednosti gotovih stanova. Stečajna prodaja, razgledavanje samo po dogovoru i nepoznato stanje građevinske dozvole dodatno povećavaju rizik.",
+  "flags": [
+    "nedovršena gradnja",
+    "stečajni postupak",
+    "provjeriti: valjanost građevinske dozvole i legalnost izgrađenog",
+    "provjeriti: etažiranje i mogućnost upisa posebnih dijelova",
+    "provjeriti: statika i stanje konstrukcije nakon prekida gradnje",
+    "provjeriti: tereti i hipoteke u zk.ul. 5308",
+    "provjeriti: razlika u površini (zk šuma 919 m2 / u naravi zgrada) i namjena zemljišta u prostornom planu"
+  ],
+  "market_estimate": {
+    "eur_min": 1100000,
+    "eur_max": 1600000,
+    "confidence": "low",
+    "basis": "Procjena iz vlastitog znanja, bez provjere oglasa uživo. Pretpostavka: oko 500 m2 neto prodajne površine, gotovi novi stanovi u širem dijelu Rijeke oko 3.000-3.800 EUR/m2, što daje 1,5-1,9 M EUR kad bi zgrada bila dovršena. Od toga se oduzimaju troškovi dovršetka i rizik postojećeg stanja. Sadašnja vrijednost nedovršenog objekta procijenjena je na oko 1,1-1,6 M EUR."
+  },
+  "comparables": [],
+  "investment_strategy": "Reno-flip, to jest dovršetak i prodaja ili iznajmljivanje šest jedinica, uz razvoj. Pri početnoj cijeni od 1,37 M EUR marža je tanka ili negativna, jer troškovi dovršetka, PDV/porez i financiranje potiskuju prinos. Ima smisla samo uz bitno nižu cijenu na kasnijoj dražbi i potvrđenu valjanu dozvolu. Alternativa je dugoročno iznajmljivanje u Rijeci, koje je likvidno, ali s niskim prinosom na ukupni ulog.",
+  "entry_price_eur": 800000,
+  "detailed_risks": [
+    "Troškovi dovršetka (oko 800-1.200 EUR/m2) mogu premašiti procjenu ako je konstrukcija oštećena ili je gradnja dugo stajala.",
+    "Dozvola može biti istekla ili nevaljana, pa bi trebalo ishoditi novu ili izmijeniti postojeću, što znači rokove i dodatni trošak.",
+    "Nedovršena zgrada možda nije etažirana, pa se stanovi ne mogu odmah prodavati kao zasebne jedinice.",
+    "Stečajna prodaja znači minimalna jamstva prodavatelja i ograničen uvid (razgledavanje samo po dogovoru).",
+    "Jamčevina od 182.375 EUR vezuje kapital, a prodaja se plaća u cijelosti u kratkom roku.",
+    "Brdovit teren Drenove/Škurinja može imati geotehničke i pristupne probleme.",
+    "Prostorni plan može ograničavati namjenu ili iskoristivost.",
+    "Rizik likvidnosti pri izlasku: šest stanova istodobno na tržištu periferije grada."
+  ],
+  "upside_scenario": "Ako dozvola vrijedi i konstrukcija je zdrava, a zgrada se kupi na kasnijoj dražbi oko 800-900 k EUR, dovršetak uz 0,5 M EUR daje šest stanova. Njihova prodaja po 3.500 EUR/m2 donosi oko 1,75 M EUR u 2-3 godine. To je bruto marža od oko 20-25% prije poreza i financiranja.",
+  "downside_scenario": "Ako se otkrije problem s dozvolom ili statikom, ili troškovi dovršetka dosegnu 1 M EUR, ukupni ulog prelazi 2,3 M EUR, što je više od tržišne vrijednosti gotovih stanova. Posljedica je gubitak ili dugo zamrznut kapital. Jamčevina se gubi ako se odustane nakon pobjede na dražbi.",
+  "discount_pct": 25.0,
+  "input_hash": "78fe2ba84f50",
+  "scored_at": "2026-12-16T01:34:28.700982"
+}
