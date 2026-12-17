@@ -1,0 +1,38 @@
+{
+  "id": "61635",
+  "score_overall": 5.8,
+  "score_lokacija": 5.5,
+  "score_roi": 6.5,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Opis ne navodi adresu, a k.o. Barbati nisam mogao sigurno smjestiti na kartu, pa je lokacija ocijenjena oprezno. Nalazi se vjerojatno u manjem obalnom ili otočnom naselju, što znači ograničenu likvidnost. Popust od 40% na drugoj dražbi daje solidan ROI. Početna cijena od 907.200 EUR za poslovni objekt od 242 m² (oko 3.750 EUR/m² građevine, odnosno oko 1.940 EUR/m² ukupne površine od 467 m²) vrlo je visoka za malo mjesto i traži jasnu namjenu. Stanje i namjena objekta nisu opisani, a suvlasništvo 1/2 je ozbiljna nepoznanica.",
+  "flags": [
+    "provjeriti: tko je vlasnik druge 1/2 (suvlasnik) i je li prodaja cijele nekretnine ili samo udjela",
+    "provjeriti: stvarna lokacija k.o. Barbati i namjena zone",
+    "provjeriti: je li objekt useljen ili u zakupu",
+    "provjeriti: legalnost objekta (uporabna dozvola, ozakonjenje)",
+    "provjeriti: tereti i prava trećih u ZK ulošku 2540"
+  ],
+  "market_estimate": {
+    "eur_min": 700000,
+    "eur_max": 1300000,
+    "confidence": "low",
+    "basis": "Procjena je iz opisa, bez web pretrage, jer nije bilo usporedivih oglasa. Raspon je širok jer su lokacija, stanje i namjena nepoznati. Sudska procjena od 1,512 mil. EUR djeluje optimistično za poslovni objekt u malom mjestu."
+  },
+  "comparables": [],
+  "investment_strategy": "Iznajmljivanje ili preprodaja, ovisno o namjeni. Ako zona dopušta turističku ili ugostiteljsku namjenu, objekt se može prenamijeniti ili dugoročno iznajmiti komercijalnom zakupniku. Prije licitacije treba obaviti detaljan pregled ZK-a, prostornog plana i stanja objekta. Suvlasnički udio od 1/2 treba razjasniti jer bi otežao raspolaganje i izlaz.",
+  "entry_price_eur": 700000,
+  "detailed_risks": [
+    "Suvlasništvo: ako se prodaje samo 1/2 udjela, kupac je vezan uz suvlasnika, a izlaz je težak.",
+    "Visoka početna cijena po m² u odnosu na malo mjesto, uz mali krug kupaca.",
+    "Nepoznato stanje i namjena poslovnog objekta, pa troškovi preuređenja nisu procjenjivi.",
+    "Moguća neusklađenost s dozvolama (uporabna dozvola, ozakonjenje).",
+    "Jamčevina od 151.200 EUR veže znatan kapital, a vrijednost se iz opisa ne može potvrditi.",
+    "Pravo prvokupa ili drugi tereti u ZK-u nisu provjereni."
+  ],
+  "upside_scenario": "Objekt je legalan i u dobrom stanju, a zona dopušta turističku namjenu. Nakon ulaganja u preuređenje iznajmljuje se ili prodaje po 1,2–1,4 mil. EUR, što je 30–45% iznad ulaznog troška.",
+  "downside_scenario": "Utvrdi se da je objekt zapušten ili nelegalan, ili da je prodan samo suvlasnički udio. Zbog uskog kruga kupaca preprodaja traje dulje od 3 godine, a prodajna cijena ostaje blizu ili ispod ulazne, uz trošak preuređenja i gubitak jamčevine ako se odustane.",
+  "discount_pct": 40.0,
+  "input_hash": "65070ea8250a",
+  "scored_at": "2026-12-17T12:11:01.841175"
+}

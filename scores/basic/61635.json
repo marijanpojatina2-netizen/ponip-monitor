@@ -1,0 +1,17 @@
+{
+  "id": "61635",
+  "score_overall": 6.9,
+  "score_lokacija": 8.0,
+  "score_roi": 7.0,
+  "score_stanje": 5.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Poslovni objekt od 242 m2 u Barbatima (otok Rab) u turističkoj zoni, druga dražba s 40% popusta od procjene. Suvlasnički udio 1/2 i nepoznato stanje objekta traže detaljnu provjeru prije licitacije.",
+  "flags": [
+    "provjeriti: je li predmet prodaje cijela nekretnina ili samo suvlasnički dio 1/2",
+    "provjeriti: stanje i namjena poslovnog objekta",
+    "provjeriti: zakup ili korištenje objekta"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "65070ea8250a",
+  "scored_at": "2026-12-17T12:10:38.792524"
+}

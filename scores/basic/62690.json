@@ -1,0 +1,16 @@
+{
+  "id": "62690",
+  "score_overall": 3.3,
+  "score_lokacija": 2.5,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Vinograd od 651 čhv (oko 0,23 ha) u ruralnom području Sokolovca kod Koprivnice, uz mali popust od 20% na prvoj dražbi. Vrijednost je simbolična, a likvidnost zemljišta u toj regiji niska.",
+  "flags": [
+    "provjeriti: pristup parceli i stanje nasada",
+    "provjeriti: opterećenja u zemljišnoj knjizi"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "842ea295b23d",
+  "scored_at": "2026-12-17T12:10:45.290260"
+}

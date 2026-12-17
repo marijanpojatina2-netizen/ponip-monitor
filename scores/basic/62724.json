@@ -1,0 +1,15 @@
+{
+  "id": "62724",
+  "score_overall": 3.1,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 2384 m2 vrijedna oko 2.600 EUR u ruralnom području kod Požege. Zanemariva vrijednost i slaba likvidnost čine je neatraktivnom.",
+  "flags": [
+    "provjeriti: pristup parceli"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "3583fbeea6e6",
+  "scored_at": "2026-12-17T12:10:38.793832"
+}

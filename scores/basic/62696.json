@@ -1,0 +1,16 @@
+{
+  "id": "62696",
+  "score_overall": 3.0,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 1.5,
+  "recommendation": "pass",
+  "reasoning": "Šuma od 1763 m2 u ruralnom području Sokolovca, uz popust od samo 20% na prvoj dražbi. Mala vrijednost i slaba likvidnost čine ulaganje nezanimljivim.",
+  "flags": [
+    "provjeriti: pristup parceli",
+    "provjeriti: opterećenja u zemljišnoj knjizi"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "43eae8d9d752",
+  "scored_at": "2026-12-17T12:10:45.290615"
+}

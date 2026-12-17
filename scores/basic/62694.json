@@ -1,0 +1,17 @@
+{
+  "id": "62694",
+  "score_overall": 3.1,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Kuća s dvorištem od 288 m2 u ruralnom Prnjavoru Lepavinskom, procijenjena na samo 161 EUR, što upućuje na ruševno stanje ili neprimjeren opis. Popust je 20% na prvoj dražbi, a stvarna vrijednost i stanje nisu jasni.",
+  "flags": [
+    "provjeriti: stanje objekta (moguće ruševno)",
+    "provjeriti: upisani teret ili suvlasništvo",
+    "provjeriti: stanuje li netko u kući"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "743261b636c5",
+  "scored_at": "2026-12-17T12:10:45.290892"
+}

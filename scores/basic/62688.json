@@ -1,0 +1,15 @@
+{
+  "id": "62688",
+  "score_overall": 3.0,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 1.5,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 71 čhv (oko 255 m2) u ruralnom području Sokolovca, vrijednosti 146 EUR. Premala je da bi bila korisna ili isplativa.",
+  "flags": [
+    "provjeriti: pristup parceli"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "530a1f07642f",
+  "scored_at": "2026-12-17T12:10:45.291197"
+}

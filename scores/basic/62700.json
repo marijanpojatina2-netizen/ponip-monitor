@@ -1,0 +1,16 @@
+{
+  "id": "62700",
+  "score_overall": 5.1,
+  "score_lokacija": 5.5,
+  "score_roi": 5.0,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Kuća od 134 m2 s pomoćnim objektom na parceli od 767 m2 u Gornjoj Bistri, periferija Zagreba, uz 20% popusta na prvoj dražbi. Stanje nije navedeno, a cijena je pristupačna.",
+  "flags": [
+    "provjeriti: stanje kuće i useljenost",
+    "provjeriti: legalnost gradnje"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "db9b1c3ab930",
+  "scored_at": "2026-12-17T12:10:38.792922"
+}
