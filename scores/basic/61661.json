@@ -1,0 +1,17 @@
+{
+  "id": "61661",
+  "score_overall": 5.5,
+  "score_lokacija": 4.0,
+  "score_roi": 7.0,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Kuća s poslovnim prostorom (197 m2) u Vinkovcima uz 40% popusta na drugoj dražbi i nižu ulaznu cijenu od 97 tis. EUR. Slabija regionalna likvidnost, ali dobar omjer cijene i površine.",
+  "flags": [
+    "provjeriti: osoba stanuje",
+    "provjeriti: zakup poslovnog prostora",
+    "provjeriti: stanje"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "bd5291c533dd",
+  "scored_at": "2026-12-18T11:37:47.607165"
+}

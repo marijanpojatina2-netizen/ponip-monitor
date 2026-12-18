@@ -1,0 +1,17 @@
+{
+  "id": "61563",
+  "score_overall": 7.0,
+  "score_lokacija": 7.5,
+  "score_roi": 7.5,
+  "score_stanje": 5.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Kuća s dvorištem od 250 m2 u Rasopasnom (Dobrinj, otok Krk) uz 40% popusta na drugoj dražbi, u traženoj turističkoj regiji. Stanje nije poznato, ali cijena od 196 tis. EUR ostavlja dobru maržu za adaptaciju i turistički najam.",
+  "flags": [
+    "provjeriti: stanje kuće",
+    "provjeriti: osoba stanuje",
+    "provjeriti: terećenja i građevinska legalnost"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "3952e92ae123",
+  "scored_at": "2026-12-18T11:37:47.606636"
+}

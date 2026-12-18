@@ -1,0 +1,17 @@
+{
+  "id": "60819",
+  "score_overall": 5.4,
+  "score_lokacija": 6.0,
+  "score_roi": 6.5,
+  "score_stanje": 2.0,
+  "recommendation": "watch",
+  "reasoning": "Dvije minijaturne čestice voćnjaka (ukupno 18 m2) u k.o. Remete u Zagrebu, na trećoj dražbi s popustom od 75%. Cijena je simbolična, ali čestice su premale za samostalno korištenje pa im vrijednost ovisi o susjedima i namjeni.",
+  "flags": [
+    "provjeriti: pristup i namjena čestica",
+    "provjeriti: pravo prvokupa susjeda",
+    "stečajni postupak"
+  ],
+  "discount_pct": 75.0,
+  "input_hash": "684b7f7432a1",
+  "scored_at": "2026-12-18T11:38:13.035894"
+}

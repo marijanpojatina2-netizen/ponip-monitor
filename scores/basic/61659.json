@@ -1,0 +1,16 @@
+{
+  "id": "61659",
+  "score_overall": 5.4,
+  "score_lokacija": 4.5,
+  "score_roi": 6.5,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Kuća od 96 m2 na 198 m2 zemljišta u Vinkovcima uz 40% popusta na drugoj dražbi. Slavonsko tržište je manje likvidno, a stanje kuće nije opisano.",
+  "flags": [
+    "provjeriti: useljenost ovršenika",
+    "provjeriti: stanje kuće"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "e415e4dbb196",
+  "scored_at": "2026-12-18T11:37:59.391170"
+}

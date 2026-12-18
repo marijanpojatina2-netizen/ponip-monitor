@@ -1,0 +1,17 @@
+{
+  "id": "61573",
+  "score_overall": 4.6,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Ruralno imanje od 3718 m2 s kućom (86 m2) i dvorišnom zgradom u Bročicama kod Kutine uz 40% popusta na drugoj dražbi. Slaba likvidnost lokacije ograničava izlaz, a cijena je ipak visoka za ruralno područje.",
+  "flags": [
+    "provjeriti: osoba stanuje",
+    "provjeriti: stanje objekata",
+    "slaba likvidnost lokacije"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "dd199cd4a3e0",
+  "scored_at": "2026-12-18T11:37:47.606740"
+}

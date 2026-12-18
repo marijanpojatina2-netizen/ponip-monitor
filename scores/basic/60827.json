@@ -1,0 +1,17 @@
+{
+  "id": "60827",
+  "score_overall": 5.2,
+  "score_lokacija": 5.5,
+  "score_roi": 6.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Suvlasnički dio 20123/25000 čestice od samo 14 m2 u k.o. Remete (Zagreb) vrijedan je 1820 EUR, pa je apsolutni iznos zanemariv, a popust od 75% na trećoj dražbi ne nadoknađuje vrlo ograničenu upotrebljivost. Vjerojatno se radi o parkirnom mjestu ili pomoćnoj površini, a preostali suvlasnici i nepoznata namjena ograničavaju mogućnost preprodaje.",
+  "flags": [
+    "provjeriti: suvlasnički odnosi i preostali suvlasnik (4877/25000)",
+    "provjeriti: stvarna namjena čestice (parking, pristup, zemljište)",
+    "provjeriti: stečajni postupak i terećenja u zemljišnoj knjizi"
+  ],
+  "discount_pct": 75.0,
+  "input_hash": "118fed7721b6",
+  "scored_at": "2026-12-18T11:38:21.177596"
+}

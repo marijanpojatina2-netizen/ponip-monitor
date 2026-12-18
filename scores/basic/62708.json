@@ -1,0 +1,18 @@
+{
+  "id": "62708",
+  "score_overall": 4.7,
+  "score_lokacija": 5.0,
+  "score_roi": 5.0,
+  "score_stanje": 3.5,
+  "recommendation": "watch",
+  "reasoning": "Etažni dio (kat s potkrovljem) u Metkoviću uz 20% popusta na prvoj dražbi, bez podataka o površini i stanju. Suvlasništvo s neodređenim omjerom i nejasan opis otežavaju procjenu.",
+  "flags": [
+    "suvlasnički dio s neodređenim omjerom",
+    "provjeriti: površina i stanje",
+    "provjeriti: osoba stanuje",
+    "provjeriti: terećenja i služnosti (stepenište)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "9d96f6ae1313",
+  "scored_at": "2026-12-18T11:37:47.606528"
+}

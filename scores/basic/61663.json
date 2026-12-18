@@ -1,0 +1,18 @@
+{
+  "id": "61663",
+  "score_overall": 5.3,
+  "score_lokacija": 4.0,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Suvlasnički dio (3252/10000) s poslovnim prostorom u podrumu i prizemlju u Vinkovcima uz 40% popusta na drugoj dražbi. Suvlasništvo s drugim vlasnicima i slaba likvidnost grada ograničavaju potencijal.",
+  "flags": [
+    "suvlasnički dio",
+    "provjeriti: zakup poslovnog prostora",
+    "provjeriti: odnosi sa suvlasnicima",
+    "provjeriti: stanje"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "f8542709a158",
+  "scored_at": "2026-12-18T11:37:47.606833"
+}

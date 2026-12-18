@@ -1,0 +1,40 @@
+{
+  "id": "62742",
+  "score_overall": 5.2,
+  "score_lokacija": 4.5,
+  "score_roi": 6.0,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Riječ je o kompleksu zemljišta i gospodarskih objekata (dvorište, skladište, poslovna zgrada, oko 17.000 m² i više u 5+ zk uložaka) u k.o. Kneginec. To je periferija Varaždina uz prometnu vezu, što daje solidnu logističku i obrtničku upotrebljivost, ali ograničenu likvidnost. Popust od 25% na prvoj dražbi je umjeren, a stanje objekata i stvarna tržišna vrijednost nisu poznati iz opisa. Prije ulaska treba pribaviti procjenu od stečajnog upravitelja i pregledati zk stanje. Treća ili četvrta dražba bi mogla biti zanimljivija.",
+  "flags": [
+    "provjeriti: stanje i legalnost gradnje objekata (uporabne dozvole)",
+    "provjeriti: teret ili hipoteke i službenosti u zk-u",
+    "provjeriti: prostorno-plansku namjenu čestica (dio je oranica i put)",
+    "provjeriti: je li netko u zakupu ili koristi objekte",
+    "provjeriti: moguća kontaminacija ili okolišni teret (bivša proizvodna djelatnost)",
+    "provjeriti: porez (PDV ili porez na promet nekretnina) kod kupnje iz stečaja"
+  ],
+  "market_estimate": {
+    "eur_min": 450000,
+    "eur_max": 700000,
+    "confidence": "low",
+    "basis": "Procjena nije potkrijepljena web pretragom ni konkretnim oglasima. Temelji se na utvrđenoj vrijednosti od 675k EUR, opsegu zemljišta (oko 17.000 m²) i općem poznavanju tržišta komercijalnih nekretnina oko Varaždina. Točna vrijednost ovisi o površini i stanju zgrada, koje opis ne navodi."
+  },
+  "comparables": [],
+  "investment_strategy": "Preprodaja ili iznajmljivanje kao logistički, skladišni ili obrtnički prostor uz Varaždin. Moguća je i parcelacija i razvoj dijela građevinskog zemljišta, ako to dopušta prostorni plan. Prvo treba provjeriti namjenu zemljišta i stanje zgrada. Reno-flip ima smisla samo ako su objekti konstrukcijski ispravni.",
+  "entry_price_eur": 420000,
+  "detailed_risks": [
+    "Nepoznata površina i stanje zgrada, jer opis navodi samo katastarske površine zemljišta.",
+    "Dio čestica su oranica i put, pa možda nisu građevinsko zemljište. To ograničava razvojni potencijal.",
+    "Jamčevina od 67.500 EUR i rok uplate ostaju vezani, a razgledavanje ovisi isključivo o dogovoru sa stečajnim upraviteljem.",
+    "Moguće neriješene legalizacije objekata i neusklađenost katastra i zk-a.",
+    "Mogući okolišni troškovi uklanjanja otpada ili sanacije ako je bila proizvodna djelatnost.",
+    "Ograničena likvidnost komercijalnih nekretnina u ruralnijem dijelu Varaždinske županije, pa preprodaja može potrajati.",
+    "Opis je skraćen i navodi samo dio zk uložaka, pa ukupni obuhvat predmeta nije potpuno poznat."
+  ],
+  "upside_scenario": "Ako su zgrade u dobrom stanju i dopuštaju upotrebu kao skladišta ili logistika, kupnja uz ulaznu cijenu do oko 420-500k EUR i dugoročni zakup ili preprodaja uz Varaždin mogli bi donijeti 600-700k EUR vrijednosti. Uz to bi stizao prinos od zakupa od oko 7-9% godišnje.",
+  "downside_scenario": "Ako se pokažu ograničenja namjene, loše stanje objekata ili okolišni teret, nekretnina ostaje teško utrživa. Vrijednost može pasti ispod 400k EUR, a troškovi sanacije i držanja mogu pojesti marginu. Tada bi preprodaja trajala više godina.",
+  "discount_pct": 25.0,
+  "input_hash": "5286f3af9c08",
+  "scored_at": "2026-12-18T11:38:37.510229"
+}

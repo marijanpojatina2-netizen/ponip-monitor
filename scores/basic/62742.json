@@ -1,0 +1,19 @@
+{
+  "id": "62742",
+  "score_overall": 5.0,
+  "score_lokacija": 4.5,
+  "score_roi": 6.0,
+  "score_stanje": 3.5,
+  "recommendation": "watch",
+  "reasoning": "Veliki industrijski kompleks (gospodarske zgrade, skladišta, dvorišta) u Kneginecu kraj Varaždina uz 25% popusta na prvoj dražbi; visoka jamčevina i specifična namjena sužavaju krug kupaca. Stanje zgrada nije poznato, a vrijednost ovisi o namjeni i likvidnosti poslovnih objekata.",
+  "flags": [
+    "stečajni dužnik",
+    "provjeriti: stanje i useljenost objekata",
+    "provjeriti: zakup/najam poslovnih prostora",
+    "provjeriti: terećenja i prava trećih",
+    "provjeriti: namjena zemljišta i dozvole"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "5286f3af9c08",
+  "scored_at": "2026-12-18T11:37:47.606289"
+}

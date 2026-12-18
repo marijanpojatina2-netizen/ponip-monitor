@@ -1,0 +1,18 @@
+{
+  "id": "61444",
+  "score_overall": 4.2,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Skup sitnih poljoprivrednih čestica (oranice, livade, voda) u k.o. Hlebine, u suvlasničkim dijelovima ½ i 12/30, na drugoj dražbi s popustom od 40%. Vrijednost je vrlo mala, a suvlasništvo i rascjepkanost čine ga praktično neprodajnim.",
+  "flags": [
+    "suvlasnički udjeli (½, 12/30)",
+    "provjeriti: suvlasnici i pravo prvokupa",
+    "provjeriti: poplavno područje (čestice označene kao voda)",
+    "opis je skraćen, provjeriti preostale čestice"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "5bb27dea8e35",
+  "scored_at": "2026-12-18T11:38:13.035358"
+}

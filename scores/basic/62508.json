@@ -1,0 +1,17 @@
+{
+  "id": "62508",
+  "score_overall": 6.0,
+  "score_lokacija": 7.0,
+  "score_roi": 5.5,
+  "score_stanje": 5.5,
+  "recommendation": "watch",
+  "reasoning": "Parkirno mjesto od 9 m2 u podrumu zgrade u Nehajskoj ulici na Trešnjevci u Zagrebu, 25% ispod procjene. Likvidno i jeftino, ali je zarada mala, a ulaz je moguć i bez kupnje stana.",
+  "flags": [
+    "provjeriti: pravo prvokupa ili zajednička prava etažnih vlasnika",
+    "provjeriti: je li mjesto u zakupu ili ga netko koristi",
+    "stečajni postupak"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "0931a9fea706",
+  "scored_at": "2026-12-18T11:38:13.034904"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "62622",
+  "score_overall": 4.2,
+  "score_lokacija": 4.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 379 m2 u k.o. Novaki Oborovski vrijedi samo 682 EUR uz popust od 20% u prvoj dražbi, pa je i apsolutni i relativni potencijal vrlo mali. Mala parcela bez poznate namjene i pristupa teško je upotrebljiva i nelikvidna.",
+  "flags": [
+    "provjeriti: namjena zemljišta prema prostornom planu",
+    "provjeriti: pristup čestici i oblik parcele",
+    "provjeriti: pravo prvokupa poljoprivrednog zemljišta",
+    "provjeriti: zakup ili korištenje oranice"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "ddd7da7eaf04",
+  "scored_at": "2026-12-18T11:38:21.177986"
+}

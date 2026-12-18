@@ -1,0 +1,18 @@
+{
+  "id": "60831",
+  "score_overall": 6.2,
+  "score_lokacija": 7.0,
+  "score_roi": 7.5,
+  "score_stanje": 2.0,
+  "recommendation": "watch",
+  "reasoning": "Četiri čestice dvorišta od 217 m2 u Zagrebu uz 75% popusta na trećoj dražbi, ali je riječ o neizgrađenom zemljištu bez jasne namjene. Vrijednost ovisi o prostornom planu i pristupu, a čestice su vjerojatno uz postojeći objekt.",
+  "flags": [
+    "provjeriti: prostorni plan i građevinska namjena",
+    "provjeriti: pristup i služnosti",
+    "provjeriti: povezanost s drugim objektima stečajnog dužnika",
+    "stečajni postupak"
+  ],
+  "discount_pct": 75.0,
+  "input_hash": "74fa2e32bd47",
+  "scored_at": "2026-12-18T11:37:59.391280"
+}

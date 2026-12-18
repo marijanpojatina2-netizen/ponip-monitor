@@ -1,0 +1,17 @@
+{
+  "id": "62620",
+  "score_overall": 4.6,
+  "score_lokacija": 5.0,
+  "score_roi": 5.0,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 2982 m2 u Novakima Oborovskim kod Dugog Sela s popustom od 20% na prvoj dražbi. Poljoprivredno zemljište bez izgradnje, ograničene likvidnosti i bez jasnog potencijala preprodaje.",
+  "flags": [
+    "provjeriti: je li zemljište u zakupu",
+    "provjeriti: prostorni plan i namjena čestice",
+    "provjeriti: pravo prvokupa poljoprivrednog zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "4c04239186d0",
+  "scored_at": "2026-12-18T11:38:13.035034"
+}

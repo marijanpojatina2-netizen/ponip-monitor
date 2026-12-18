@@ -1,0 +1,17 @@
+{
+  "id": "60823",
+  "score_overall": 5.8,
+  "score_lokacija": 6.5,
+  "score_roi": 7.0,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Dvije čestice voćnjaka od 248 m2 u Remetama (Zagreb) uz 75% popusta na trećoj dražbi. Zemljište je malo i vjerojatno bez građevinske namjene, pa je izlaz upitan.",
+  "flags": [
+    "provjeriti: prostorni plan i građevinska namjena",
+    "provjeriti: pristup parceli",
+    "stečajni postupak"
+  ],
+  "discount_pct": 75.0,
+  "input_hash": "16df3fed63a0",
+  "scored_at": "2026-12-18T11:37:59.392153"
+}

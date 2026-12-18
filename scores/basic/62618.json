@@ -1,0 +1,18 @@
+{
+  "id": "62618",
+  "score_overall": 4.2,
+  "score_lokacija": 4.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 867 m2 u k.o. Novaki Oborovski blizu Dugog Sela, u prvoj dražbi s popustom od samo 20%, nudi ograničen potencijal i malu apsolutnu vrijednost. Poljoprivredno zemljište bez potvrđene građevinske namjene daje slab investicijski case.",
+  "flags": [
+    "provjeriti: namjena zemljišta prema prostornom planu (poljoprivredno vs. građevinsko)",
+    "provjeriti: pristup čestici i terećenja u zk.ul. 1016",
+    "provjeriti: zakup ili korištenje oranice",
+    "provjeriti: pravo prvokupa poljoprivrednog zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "8d35657ba485",
+  "scored_at": "2026-12-18T11:38:21.177833"
+}

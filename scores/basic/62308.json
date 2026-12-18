@@ -1,0 +1,17 @@
+{
+  "id": "62308",
+  "score_overall": 4.0,
+  "score_lokacija": 4.5,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Suvlasnički dio (1083/2231) oranice u Klokočevcu kod Samobora uz 25% popusta. Suvlasništvo na poljoprivrednom zemljištu je teško unovčivo, a građevinski potencijal nije utvrđen.",
+  "flags": [
+    "suvlasnički dio",
+    "provjeriti: predkupno pravo suvlasnika",
+    "provjeriti: namjena zemljišta"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "c73509bb657a",
+  "scored_at": "2026-12-18T11:37:59.391991"
+}

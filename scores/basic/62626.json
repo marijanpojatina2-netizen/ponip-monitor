@@ -1,0 +1,17 @@
+{
+  "id": "62626",
+  "score_overall": 4.8,
+  "score_lokacija": 5.0,
+  "score_roi": 5.0,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Kuća od 83 m2 s dvorištem i oranicom (1469 m2) u Novakima Oborovskim kod Dugog Sela, u zagrebačkoj okolici, uz popust od samo 20% na prvoj dražbi. Stanje kuće nije poznato i vjerojatno treba renovaciju, a niska cijena daje dobar omjer ulaganja i potencijala.",
+  "flags": [
+    "provjeriti: stanje i useljenost kuće",
+    "provjeriti: izvanknjižni korisnici ili osoba stanuje",
+    "provjeriti: opterećenja u zk.ul. 1016"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "84e0231f4be1",
+  "scored_at": "2026-12-18T11:38:13.034670"
+}
