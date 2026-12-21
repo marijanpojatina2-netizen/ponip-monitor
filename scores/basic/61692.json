@@ -1,0 +1,17 @@
+{
+  "id": "61692",
+  "score_overall": 5.0,
+  "score_lokacija": 3.5,
+  "score_roi": 6.5,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Kuća od 466 m2 zemljišta u Vukovaru (Radnička 78), druga dražba s 40% popusta, ali slabija Slavonija i niska likvidnost. Stanje nije opisano pa se pretpostavlja potreba za ulaganjem.",
+  "flags": [
+    "provjeriti: useljenost (ovršenik)",
+    "provjeriti: stanje kuće",
+    "provjeriti: teret u zemljišnoj knjizi"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "d8b9f395b773",
+  "scored_at": "2026-12-21T13:41:16.111674"
+}

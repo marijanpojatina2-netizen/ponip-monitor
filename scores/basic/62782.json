@@ -1,0 +1,17 @@
+{
+  "id": "62782",
+  "score_overall": 4.5,
+  "score_lokacija": 6.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Suvlasnički udio 67/101 u putu od 83 m2 u Zadru, bez samostalne iskoristivosti i s ograničenom likvidnošću. Vrijednost je gotovo isključivo u služnosti pristupa, a ne u prometnoj vrijednosti.",
+  "flags": [
+    "javni put / infrastruktura bez samostalne vrijednosti",
+    "provjeriti: služnosti prolaza ostalih vlasnika",
+    "provjeriti: je li put javno dobro ili nerazvrstana cesta"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "9c2ffe2ddba8",
+  "scored_at": "2026-12-21T13:41:29.447406"
+}

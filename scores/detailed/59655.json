@@ -1,0 +1,40 @@
+{
+  "id": "59655",
+  "score_overall": 5.8,
+  "score_lokacija": 3.5,
+  "score_roi": 8.5,
+  "score_stanje": 3.5,
+  "recommendation": "watch",
+  "reasoning": "Riječ je o industrijskoj zgradi (etaža E-2 od 1.679,86 m², suvlasnički dio 477/1000) u industrijskoj zoni Mala Švarča kod Karlovca. Lokacija je sekundarna, s ograničenom likvidnošću industrijskih nekretnina. Četvrta dražba s početnom cijenom od 1 EUR daje formalni popust od 100% u odnosu na procjenu od 1,43 M EUR. Stvarna tržišna vrijednost vjerojatno je znatno niža od procjene. Jamčevina od 143.000 EUR bitno ograničava krug kupaca, a udio u suvlasništvu i nepoznato stanje objekta traže detaljnu provjeru prije licitiranja.",
+  "flags": [
+    "suvlasnički dio (477/1000) – drugi suvlasnik",
+    "provjeriti: stvarno stanje i energetska/ekološka opterećenja industrijskog objekta",
+    "provjeriti: postoje li najmoprimci ili korisnici prostora",
+    "provjeriti: služnosti, pravo prvokupa suvlasnika i teret u zk. ulošku 1863",
+    "provjeriti: usklađenost etažiranja i građevinske dozvole",
+    "visoka jamčevina (143.000 EUR) pri početnoj cijeni od 1 EUR"
+  ],
+  "market_estimate": {
+    "eur_min": 250000,
+    "eur_max": 600000,
+    "confidence": "low",
+    "basis": "Procjena nije potkrijepljena pretragom oglasa. Temelji se na okvirnoj cijeni starijih industrijskih i skladišnih prostora u širem području Karlovca (oko 150–350 EUR/m²) primijenjenoj na 1.680 m² uz diskont za suvlasništvo i zastarjelost objekta. Službena procjena od 1,43 M EUR vjerojatno je preoptimistična."
+  },
+  "comparables": [],
+  "investment_strategy": "Iznajmljivanje kao radionički, skladišni ili logistički prostor, uz moguću preprodaju drugom suvlasniku. Ima smisla samo ako se objekt dobije po vrlo niskoj cijeni, jer je tržište industrijskih nekretnina u Karlovcu plitko, a suvlasnički udio otežava samostalno upravljanje i izlaz. Prije ulaska treba dogovoriti odnos s drugim suvlasnikom, koji je prirodni kupac ili partner.",
+  "entry_price_eur": 150000,
+  "detailed_risks": [
+    "Suvlasnički udio od 47,7% ograničava upravljanje, a drugi suvlasnik može imati pravo prvokupa ili blokirati odluke.",
+    "Cijena od 1 EUR pri jamčevini od 143.000 EUR znači da se licitira na višu cijenu, a stvarnu postignutu cijenu nije moguće predvidjeti.",
+    "Objekt je vjerojatno zastario, a troškovi uklanjanja opreme, sanacije i održavanja mogu biti značajni.",
+    "Industrijski objekti u okolici Karlovca imaju nisku likvidnost i dugo se prodaju.",
+    "Moguća ekološka opterećenja jer su u prostoru radionice, trafostanica i kompresor.",
+    "Ostatak opisa je skraćen, pa nisu poznati svi dijelovi etaže, teret i korisnici prostora.",
+    "Pravna i fizička podjela prostora među suvlasnicima mora biti jasna, jer zajednički dijelovi i infrastruktura mogu stvarati sporove o troškovima."
+  ],
+  "upside_scenario": "Zgrada se dobije po cijeni od 100–200 tisuća EUR, dogovori se s drugim suvlasnikom o zajedničkom upravljanju ili otkupu udjela. Prostor se iznajmljuje obrtnicima ili logistici po 2–4 EUR/m², što daje 40–80 tisuća EUR godišnje. Udio se unutar 2–3 godine prodaje za 400–600 tisuća EUR.",
+  "downside_scenario": "Objekt je u lošem stanju, a drugi suvlasnik nije zainteresiran za suradnju ni otkup. Prostor se teško iznajmljuje, troškovi održavanja i poreza premašuju prihode, a udio u suvlasništvu praktički se ne može preprodati. Kapital ostaje vezan godinama, a potencijalno se gubi i jamčevina ako se odustane nakon dobivene dražbe.",
+  "discount_pct": 100.0,
+  "input_hash": "155cb3dcc4e6",
+  "scored_at": "2026-12-21T13:41:48.905060"
+}

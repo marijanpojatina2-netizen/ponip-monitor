@@ -1,0 +1,17 @@
+{
+  "id": "62770",
+  "score_overall": 6.0,
+  "score_lokacija": 6.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Mali poslovni prostor PP-8 od 32,62 m2 u Zadru, 25% popusta na prvoj dražbi. Mala površina i slabija likvidnost poslovnih prostora ograničavaju potencijal.",
+  "flags": [
+    "provjeriti: zakup poslovnog prostora",
+    "provjeriti: stanje prostora",
+    "provjeriti: pričuva i dugovi zgrade"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "333813d73589",
+  "scored_at": "2026-12-21T13:41:16.111568"
+}

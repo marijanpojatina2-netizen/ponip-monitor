@@ -1,0 +1,16 @@
+{
+  "id": "62734",
+  "score_overall": 5.2,
+  "score_lokacija": 6.5,
+  "score_roi": 4.5,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Spremište od 7,99 m2 u podrumu zgrade u Zadru, s udjelom 3/100 i 25% popusta na prvoj dražbi. Mala površina i uzak krug kupaca ograničavaju ROI.",
+  "flags": [
+    "provjeriti: pravo prvokupa ostalih suvlasnika",
+    "provjeriti: pričuva i dugovi zgrade"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "fa58efec1234",
+  "scored_at": "2026-12-21T13:41:29.447010"
+}

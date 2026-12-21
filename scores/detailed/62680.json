@@ -1,0 +1,38 @@
+{
+  "id": "62680",
+  "score_overall": 6.8,
+  "score_lokacija": 9.0,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "bid",
+  "reasoning": "Kuća s dvorištem u Banjolu na otoku Rabu, što je tražena turistička lokacija s likvidnim tržištem. Prva dražba daje popust od 20% na utvrđenu vrijednost od 500.000 EUR. Opis ne kaže ništa o stanju, etažnosti ni useljenosti, pa su ocjene stanja i ROI-ja procjene. Sud je u Crikvenici, ali zk. odjel Rab i k.o. Banjol potvrđuju da je nekretnina na Rabu.",
+  "flags": [
+    "provjeriti: stanje i etažnost kuće (opis ne navodi)",
+    "provjeriti: useljenost / stanuje li netko u kući",
+    "provjeriti: tereti i prava trećih u zk. izvatku",
+    "provjeriti: građevinska dozvola i uporabna dozvola (legalnost objekta)",
+    "provjeriti: je li kuća ucrtana u katastru i odgovara li stvarnom stanju (zk.ul. promijenjen iz 1238 u 4269)"
+  ],
+  "market_estimate": {
+    "eur_min": 450000,
+    "eur_max": 650000,
+    "confidence": "low",
+    "basis": "Procjena iz poznatih cijena kuća na Rabu, orijentacijski 3.500–5.500 EUR/m² stambene površine, uz pretpostavku 100–150 m² stambene površine. Web pretraga nije provedena, a prava bruto površina i stanje nisu poznati. Utvrđena vrijednost sudskog vještaka (500.000 EUR) uklapa se u taj raspon."
+  },
+  "comparables": [],
+  "investment_strategy": "Preprodaja ili turistički najam. Nakon pregleda treba procijeniti je li potrebna sanacija. Ako je kuća useljiva ili treba samo manje zahvate, preprodaja po tržišnoj cijeni ili sezonski najam (Rab ima snažnu ljetnu potražnju) daje dobar prinos. Ako treba temeljitu obnovu, razmotriti reno-flip.",
+  "entry_price_eur": 400000,
+  "detailed_risks": [
+    "Opis ne navodi stanje, broj etaža ni stambenu površinu, a 98 m² je samo tlocrtna površina kuće.",
+    "Moguća useljenost ili zakup: iseljenje na Rabu može trajati dugo.",
+    "Nepoznata legalnost gradnje i uporabna dozvola, što je čest problem u obalnom području.",
+    "Mogući tereti ili založna prava u zk. izvatku. Ne vidi se ni jesu li zk. ulošci i k.č. uskladeni s katastrom.",
+    "Kupac snosi porez na promet (3%) i troškove, a trošak preuzimanja kuće može biti viši od očekivanog.",
+    "Jamčevina od 50.000 EUR gubi se ako se ne uplati ostatak cijene u roku."
+  ],
+  "upside_scenario": "Kuća je u dobrom stanju i bez stanara. Nakon manjih ulaganja (do 50.000 EUR) prodaje se za 550.000–650.000 EUR ili ide u turistički najam uz bruto prinos od oko 5–7% godišnje. Ukupna dobit na ulaganje je 20–35% u 2–3 godine.",
+  "downside_scenario": "Kuća je u lošem stanju, u njoj netko stanuje ili ima pravnih nedostataka u legalizaciji. Iseljenje i legalizacija traju godinama i blokiraju kapital. Prodaja je moguća tek uz dodatni popust, pa je dobit minimalna ili negativna. Ako se pregled ne obavi prije dražbe, rizik je u jamčevini i u neplaniranim troškovima.",
+  "discount_pct": 20.0,
+  "input_hash": "25a782a6f21e",
+  "scored_at": "2026-12-21T13:42:05.665530"
+}

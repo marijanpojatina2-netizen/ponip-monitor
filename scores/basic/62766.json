@@ -1,0 +1,16 @@
+{
+  "id": "62766",
+  "score_overall": 4.7,
+  "score_lokacija": 6.5,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Mala parcela pašnjaka od 105 m2 u Zadru uz ulicu, vjerojatno bez građevinske uporabe, uz skroman popust od 25% na prvoj dražbi. Ograničena upotrebljivost i likvidnost, pa slab investicijski case.",
+  "flags": [
+    "provjeriti: građevinski status i namjena zemljišta (pašnjak)",
+    "provjeriti: pristup i moguće služnosti"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "448198146a68",
+  "scored_at": "2026-12-21T13:41:29.446332"
+}

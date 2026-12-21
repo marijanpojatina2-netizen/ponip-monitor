@@ -1,0 +1,16 @@
+{
+  "id": "62714",
+  "score_overall": 5.9,
+  "score_lokacija": 6.5,
+  "score_roi": 5.0,
+  "score_stanje": 7.0,
+  "recommendation": "bid",
+  "reasoning": "Stan od 71,49 m2 u prizemlju u Valmadi u Puli, izvan ZOP-a, s PVC stolarijom, dvije terase i parkingom; 20% popusta na prvoj dražbi. Pula je likvidno tržište, a stan je u dobrom standardnom stanju.",
+  "flags": [
+    "provjeriti: useljenost i najam",
+    "provjeriti: pričuva i dugovi zgrade"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "123f765e6c78",
+  "scored_at": "2026-12-21T13:41:16.111203"
+}

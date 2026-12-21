@@ -1,0 +1,19 @@
+{
+  "id": "59655",
+  "score_overall": 5.9,
+  "score_lokacija": 3.5,
+  "score_roi": 9.0,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Industrijska zgrada (477/1000 suvlasnički dio) u Maloj Švarči kod Karlovca, četvrta dražba s početnom cijenom 1 EUR i 100% popustom, ali ruralna lokacija sa slabom likvidnošću i vjerojatno zastarjelim industrijskim pogonom. Jamčevina od 143.000 EUR je velika prepreka, a suvlasnički udio i stanje zahtijevaju detaljnu provjeru.",
+  "flags": [
+    "suvlasnički dio (477/1000)",
+    "provjeriti: stanje i opterećenja industrijskog objekta",
+    "provjeriti: ekološko opterećenje industrijskog pogona",
+    "provjeriti: stvarna tržišna vrijednost i likvidnost",
+    "visoka jamčevina"
+  ],
+  "discount_pct": 100.0,
+  "input_hash": "155cb3dcc4e6",
+  "scored_at": "2026-12-21T13:41:16.110824"
+}

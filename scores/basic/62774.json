@@ -1,0 +1,17 @@
+{
+  "id": "62774",
+  "score_overall": 6.0,
+  "score_lokacija": 6.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Poslovni prostor 63,31 m2 u Zadru, 25% popusta na prvoj dražbi; stanje nije opisano, a poslovni prostori imaju slabiju likvidnost od stanova. Suvlasnički udio 79/10000 u zgradi s garažom i dvorištem.",
+  "flags": [
+    "provjeriti: zakup poslovnog prostora",
+    "provjeriti: stanje prostora",
+    "provjeriti: pričuva i dugovi zgrade"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "598a448217cd",
+  "scored_at": "2026-12-21T13:41:16.111299"
+}

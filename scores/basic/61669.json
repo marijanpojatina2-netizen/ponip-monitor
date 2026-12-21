@@ -1,0 +1,17 @@
+{
+  "id": "61669",
+  "score_overall": 4.4,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Udio 1/12 oranice i zemljišta pod zgradom u Gezincima, uz 40% popusta na drugoj dražbi, ali s vrlo malim vrijednosnim iznosom. Mali suvlasnički udio i slaba regija čine ga neupotrebljivim za investitora.",
+  "flags": [
+    "suvlasnički udio 1/12",
+    "provjeriti: useljenost i stanje zgrade",
+    "provjeriti: pravo prvokupa ostalih suvlasnika"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "d60014f07e08",
+  "scored_at": "2026-12-21T13:41:29.447583"
+}

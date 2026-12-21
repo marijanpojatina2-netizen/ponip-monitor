@@ -1,0 +1,16 @@
+{
+  "id": "62750",
+  "score_overall": 5.2,
+  "score_lokacija": 6.5,
+  "score_roi": 4.5,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Spremište od 8,46 m2 u podrumu zgrade u Zadru, s udjelom 3/100 i 25% popusta na prvoj dražbi. Cijena od oko 7.400 EUR za spremište je visoka, a tržište je uzak.",
+  "flags": [
+    "provjeriti: pravo prvokupa ostalih suvlasnika",
+    "provjeriti: pričuva i dugovi zgrade"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "a3c582298589",
+  "scored_at": "2026-12-21T13:41:29.446910"
+}
