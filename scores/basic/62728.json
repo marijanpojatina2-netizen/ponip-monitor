@@ -1,0 +1,17 @@
+{
+  "id": "62728",
+  "score_overall": 4.6,
+  "score_lokacija": 4.5,
+  "score_roi": 5.0,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Kuća s dvorištem i oranicom u Delnicama može biti zanimljiva kao vikendica u Gorskom kotaru, ali tržište je plitko, a opis ne govori ništa o stanju objekta. Pratiti i razmotriti nakon očevida, po mogućnosti na nižoj cijeni u idućoj dražbi.",
+  "flags": [
+    "provjeriti: stanje i legalnost kuće",
+    "provjeriti: useljenost kuće",
+    "provjeriti: namjena oranice"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "3985bbcaefb7",
+  "scored_at": "2026-12-22T12:58:16.681663"
+}

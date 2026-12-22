@@ -1,0 +1,18 @@
+{
+  "id": "62892",
+  "score_overall": 3.3,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Riječ je o maloj oranici od 2.352 m2 kraj Molvi, s niskim prinosom i ograničenim krugom kupaca, uglavnom susjednih poljoprivrednika. Unatoč popustu od 25% i malom ulogu, apsolutna zarada ne opravdava troškove i vrijeme.",
+  "flags": [
+    "niska likvidnost",
+    "provjeriti: zakup ili posjed trećih osoba",
+    "provjeriti: pravo prvokupa poljoprivrednog zemljišta",
+    "provjeriti: pristup čestici"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "10de1bd7478c",
+  "scored_at": "2026-12-22T12:58:16.682111"
+}
