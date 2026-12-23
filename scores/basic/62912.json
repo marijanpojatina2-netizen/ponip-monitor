@@ -1,0 +1,17 @@
+{
+  "id": "62912",
+  "score_overall": 5.5,
+  "score_lokacija": 3.5,
+  "score_roi": 7.5,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Kuća s dvije pomoćne zgrade u Tenji na drugoj dražbi ima popust od 40% i nisku početnu cijenu od 39.737 EUR. Slabija likvidnost slavonskog tržišta i nepoznato stanje objekata ograničavaju potencijal, pa odluka ovisi o terenskom pregledu.",
+  "flags": [
+    "provjeriti: useljenost i posjed",
+    "provjeriti: stanje objekata i moguća oštećenja",
+    "provjeriti: legalnost pomoćnih zgrada"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "697f9934e559",
+  "scored_at": "2026-12-23T12:37:23.508759"
+}

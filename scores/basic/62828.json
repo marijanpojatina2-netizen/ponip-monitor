@@ -1,0 +1,17 @@
+{
+  "id": "62828",
+  "score_overall": 4.0,
+  "score_lokacija": 2.0,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Prodaje se samo 1/2 oranice u Jagodnjaku (idealni dio od oko 2.117 m², oko 0,76 EUR/m²), u depopulacijskom području sa slabom likvidnošću. Niska cijena ne nadoknađuje ograničenja suvlasništva pri korištenju i daljnjoj prodaji.",
+  "flags": [
+    "suvlasništvo 1/2",
+    "provjeriti: tko je drugi suvlasnik i ima li pravo prvokupa",
+    "provjeriti: koristi li netko zemljište (zakup ili posjed)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "f3dfb0e653e8",
+  "scored_at": "2026-12-23T12:37:36.491253"
+}

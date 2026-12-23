@@ -1,0 +1,18 @@
+{
+  "id": "62878",
+  "score_overall": 7.0,
+  "score_lokacija": 8.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.5,
+  "recommendation": "bid",
+  "reasoning": "Poslovni prostor od 29,15 m2 u prizemlju u Gružu nalazi se u traženoj i likvidnoj dubrovačkoj zoni s potencijalom za najam. Početna cijena od 99.000 EUR (oko 3.400 EUR/m2) uz popust od 25% čini ga realnim kandidatom, pod uvjetom da pregled potvrdi stanje i slobodan posjed.",
+  "flags": [
+    "provjeriti: zakup i posjed",
+    "provjeriti: stanje prostora",
+    "provjeriti: PDV i porezni tretman kupnje",
+    "provjeriti: pričuva i dugovanja"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "4df2e322cf28",
+  "scored_at": "2026-12-23T12:37:23.508503"
+}

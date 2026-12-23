@@ -1,0 +1,18 @@
+{
+  "id": "62834",
+  "score_overall": 4.1,
+  "score_lokacija": 3.0,
+  "score_roi": 5.5,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Oranica od 12.636 m2 u Peklenici ima nisku početnu cijenu od oko 1,09 EUR/m2, ali ograničen potencijal rasta vrijednosti. Zanimljiva je ponajprije poljoprivredniku ili uz okrupnjavanje sa susjednom č.br. 1528 (ID 62826), uz prethodno rješavanje pitanja nelegalne zgrade.",
+  "flags": [
+    "nelegalna građevina na čestici",
+    "provjeriti: trošak uklanjanja ili legalizacije zgrade",
+    "provjeriti: zakup i korištenje zemljišta",
+    "provjeriti: pravo prvokupa i ograničenja stjecanja poljoprivrednog zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "7c2432238b66",
+  "scored_at": "2026-12-23T12:37:23.509502"
+}

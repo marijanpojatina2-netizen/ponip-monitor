@@ -1,0 +1,18 @@
+{
+  "id": "62822",
+  "score_overall": 6.6,
+  "score_lokacija": 7.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Kuće i zgrada s dvorištem u Pazinskoj na Trešnjevci likvidna su zagrebačka lokacija s mogućim potencijalom za obnovu ili novu gradnju. Početna cijena od 500.800 EUR traži provjeru stvarne korisne površine, stanja i urbanističkih uvjeta prije licitiranja.",
+  "flags": [
+    "provjeriti: useljenost i posjed",
+    "provjeriti: stanje i stvarna korisna površina",
+    "provjeriti: urbanistički uvjeti i legalnost",
+    "provjeriti: opseg vlasničkog udjela koji se prodaje"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "2e8b2e825a41",
+  "scored_at": "2026-12-23T12:37:23.508350"
+}

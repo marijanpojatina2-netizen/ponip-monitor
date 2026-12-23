@@ -1,0 +1,41 @@
+{
+  "id": "62808",
+  "score_overall": 4.9,
+  "score_lokacija": 4.0,
+  "score_roi": 5.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Parcela od 1.676 m² sa stambenom i dvije poslovne zgrade u Filipovićima (k.o. Komin, Sveti Ivan Zelina) daje prostor za kombinirano stanovanje i obrt, ali je to ruralna mikrolokacija s uskim krugom kupaca. Početna cijena od 618.400 EUR po mojoj je gruboj procjeni na gornjoj granici ili iznad tržišne vrijednosti, pa popust od 20% na prvoj dražbi ne daje sigurnosnu marginu. Stanje, legalnost i useljenost nisu poznati iz opisa, a tržišno istraživanje nije provedeno jer web pretraga nije bila dopuštena.",
+  "flags": [
+    "provjeriti: useljenost i posjed",
+    "provjeriti: zakup ili najam poslovnih zgrada",
+    "provjeriti: legalnost i uporabne dozvole svih triju zgrada",
+    "provjeriti: tereti i prava koja ne prestaju prodajom",
+    "provjeriti: stanje objekata",
+    "visoka ulazna cijena uz slabu likvidnost"
+  ],
+  "market_estimate": {
+    "eur_min": 350000,
+    "eur_max": 600000,
+    "confidence": "low",
+    "basis": "Gruba stručna procjena bez provjerenih usporednih oglasa i trendova, jer web pretraga nije bila dopuštena. Temelji se samo na opisu, ruralnoj lokaciji i veličini kompleksa. Površina stambene zgrade od 356 m² po svemu sudeći je tlocrtna (zbroj zgrada i dvorišta daje točno 1.676 m²), pa stvarna korisna površina nije poznata i može bitno promijeniti procjenu."
+  },
+  "comparables": [],
+  "investment_strategy": "Ne ulaziti na prvoj dražbi; pratiti eventualnu drugu. Najsmisleniji scenarij je kupnja za vlastito poslovanje ili najam kombinacije stana i poslovnog prostora (obrt, skladište, radionica), uz prethodnu potvrdu potražnje i ostvarivih najamnina. Brza preprodaja i reno-flip nisu preporučljivi zbog visokog uloženog kapitala i očekivano sporog izlaska.",
+  "entry_price_eur": 400000,
+  "detailed_risks": [
+    "Tržišna vrijednost nije provjerena usporednim oglasima ni ostvarenim cijenama. Prije odluke treba pregledati aktivne oglase i podatke o realiziranim transakcijama (eNekretnine) za područje Zeline.",
+    "Korisna i bruto razvijena površina, broj etaža i godina gradnje nisu navedeni.",
+    "Neusklađenost katastra, zemljišne knjige i stvarnog stanja ili nelegalizirani dijelovi mogu otežati financiranje, korištenje i preprodaju.",
+    "Useljenost je nepoznata; eventualno iseljenje može trajati i stvarati dodatne troškove.",
+    "Poslovne zgrade mogu imati namjenski specifičnu opremu ili ostatke prethodne djelatnosti, uz moguć trošak uklanjanja ili sanacije.",
+    "Kupaca za ruralni kompleks ove cjenovne razine malo je, pa prodaja može potrajati godinama.",
+    "Uz cijenu treba računati porez na promet nekretnina od 3% (ili provjeriti primjenu PDV-a), troškove obnove i držanja.",
+    "Jamčevina od 77.300 EUR veže kapital, a u slučaju neplaćanja kupovnine nakon dobivene dražbe može biti izgubljena za namirenje troškova i razlike u cijeni."
+  ],
+  "upside_scenario": "Ako se na razgledavanju 11. siječnja 2027. pokaže da su zgrade legalne, očuvane i useljive, a korisna površina znatno veća od 356 m², kupnja oko 400.000 EUR mogla bi kroz 2-3 godine dati prodajnu vrijednost od 500.000 do 600.000 EUR ili prihod od kombiniranog najma. To je pretpostavka, a ne potvrđena tržišna projekcija.",
+  "downside_scenario": "Kupnja po 618.400 EUR ili više, uz potrebnu obnovu i neriješenu dokumentaciju, mogla bi završiti dugim držanjem i prodajom ispod uloženog, primjerice za 350.000 do 450.000 EUR. Ako se ne licitira ili se dražba ne dobije, nema izravnog gubitka osim troška provjera. Ako prva dražba ne uspije, na drugoj se može očekivati niža početna cijena (oko 60% vrijednosti, približno 463.800 EUR, što treba provjeriti u pozivu na dražbu).",
+  "discount_pct": 20.0,
+  "input_hash": "f9cef243bcfb",
+  "scored_at": "2026-12-23T12:38:06.121961"
+}

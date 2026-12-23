@@ -1,0 +1,18 @@
+{
+  "id": "62798",
+  "score_overall": 3.9,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Riječ je o 3.081 m2 šume u Blaževdolu s početnom cijenom od oko 13 EUR/m2, što je visoko za šumsko zemljište. Bez potvrđene građevinske namjene investicijski case je slab.",
+  "flags": [
+    "šumsko zemljište ograničene namjene",
+    "provjeriti: prostorno-planska namjena",
+    "provjeriti: pristupni put",
+    "provjeriti: realnost procjene"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "15267141d232",
+  "scored_at": "2026-12-23T12:37:23.509015"
+}

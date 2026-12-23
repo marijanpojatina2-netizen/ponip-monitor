@@ -1,0 +1,18 @@
+{
+  "id": "62808",
+  "score_overall": 4.9,
+  "score_lokacija": 4.0,
+  "score_roi": 5.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Veliki kompleks sa stambenom i dvije poslovne zgrade u Kominu kod Svetog Ivana Zeline nudi mogućnost kombinirane namjene, ali je početna cijena od 618.400 EUR visoka za slabije likvidnu ruralnu lokaciju. Bez podataka o stanju, legalnosti i prihodu popust od 20% na prvoj dražbi ne daje dovoljnu sigurnosnu marginu.",
+  "flags": [
+    "provjeriti: useljenost i posjed",
+    "provjeriti: legalnost i uporabne dozvole zgrada",
+    "provjeriti: stanje objekata",
+    "visoka ulazna cijena uz slabu likvidnost"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "f9cef243bcfb",
+  "scored_at": "2026-12-23T12:37:23.508043"
+}

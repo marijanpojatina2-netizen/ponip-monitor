@@ -1,0 +1,18 @@
+{
+  "id": "62820",
+  "score_overall": 5.2,
+  "score_lokacija": 3.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.5,
+  "recommendation": "watch",
+  "reasoning": "Čestica od 679 m² u selu, s oko 80% površine u zoni građenja, najzanimljivija je iz međimurske skupine uz početnu cijenu od oko 4 EUR/m². Mala širina čestice i II. kategorija građevinskog dijela mogu ograničiti gradnju i suziti krug kupaca.",
+  "flags": [
+    "mala širina čestice",
+    "dio čestice izvan zone građenja",
+    "provjeriti: mogućnost gradnje prema prostornom planu",
+    "provjeriti: pristup i komunalni priključci"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "f136a7068d13",
+  "scored_at": "2026-12-23T12:37:36.490872"
+}

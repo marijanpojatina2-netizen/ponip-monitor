@@ -1,0 +1,17 @@
+{
+  "id": "62826",
+  "score_overall": 3.9,
+  "score_lokacija": 3.0,
+  "score_roi": 5.0,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Manja oranica od 5.540 m2 u Peklenici ima nizak apsolutni ulog, ali i skroman prinos te slabu likvidnost. Ima smisla uglavnom kao dopuna susjednoj č.br. 1529 (ID 62834) ili za lokalnog poljoprivrednika.",
+  "flags": [
+    "provjeriti: zakup i korištenje zemljišta",
+    "provjeriti: pristupni put",
+    "provjeriti: pravo prvokupa i ograničenja stjecanja poljoprivrednog zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "3778715e505e",
+  "scored_at": "2026-12-23T12:37:23.509683"
+}

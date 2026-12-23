@@ -1,0 +1,42 @@
+{
+  "id": "62822",
+  "score_overall": 6.0,
+  "score_lokacija": 7.5,
+  "score_roi": 5.5,
+  "score_stanje": 4.5,
+  "recommendation": "watch",
+  "reasoning": "Trešnjevka je likvidna zagrebačka lokacija, no parcela od 269 m² sa 158 m² pod zgradama ograničava razvojni potencijal, a opis ne navodi korisnu površinu, katnost, godinu gradnje ni stanje. Popust od 20% na prvoj dražbi ne ostavlja dovoljnu sigurnosnu marginu za te nepoznanice i moguću temeljitu obnovu. Preporuka je otići na razgledavanje 11.1.2027. i licitirati samo ako izmjera, stanje i posjed opravdaju cijenu. Tržište nije provjereno uživo jer web pretraga i dohvat stranica nisu bili dopušteni, pa je procjena vrijednosti okvirna.",
+  "flags": [
+    "provjeriti: osoba stanuje",
+    "provjeriti: u zakupu / u najmu",
+    "provjeriti: prava koja ne prestaju prodajom",
+    "provjeriti: sporno vlasništvo i opseg udjela koji se prodaje",
+    "provjeriti: legalnost svih zgrada i uporabna dozvola",
+    "provjeriti: stanje konstrukcije i stvarna korisna površina",
+    "provjeriti: urbanistički uvjeti za rekonstrukciju ili novu gradnju"
+  ],
+  "market_estimate": {
+    "eur_min": 420000,
+    "eur_max": 620000,
+    "confidence": "low",
+    "basis": "Gruba stručna procjena bez live podataka i bez usporedivih oglasa. Pretpostavke: 150-250 m² korisne površine po 2.000-3.000 EUR/m², ovisno o stanju i katnosti, uz parcelu od 269 m². Korisna površina nije poznata, a 158 m² iz opisa je površina pod kućama i zgradom. Sudski utvrđena vrijednost od 626.000 EUR nalazi se na gornjem rubu raspona."
+  },
+  "comparables": [],
+  "investment_strategy": "Reno-flip ili obnova za najam u više jedinica, samo ako su jedinice legalne i slobodne od korisnika. Preprodaja bez ulaganja nije uvjerljiva uz ulaz od najmanje 500.800 EUR. Rušenje i novogradnju ne treba uračunavati u cijenu dok se ne provjere GUP, koeficijenti izgrađenosti, udaljenosti od međa i mogućnost parkiranja.",
+  "entry_price_eur": 440000,
+  "detailed_risks": [
+    "Nepoznata korisna površina: izračun po m² i isplativost ne mogu se potvrditi bez vještačkog elaborata iz spisa",
+    "Obnova starije kuće može tražiti okvirno 700-1.200 EUR/m², odnosno 105.000-300.000 EUR za 150-250 m²",
+    "Useljenost nije navedena: iseljenje korisnika može trajati mjesecima i stvoriti dodatne troškove",
+    "Više zgrada na adresi (31 i 31/1) otvara pitanje legalnosti, etažiranja i zasebnih korisnika",
+    "Mala i gusto izgrađena parcela može ograničiti dogradnju, novu gradnju i parkiranje",
+    "Teret i prava trećih treba provjeriti u zk.ul. 14658 i u zaključku o prodaji",
+    "Uz cijenu treba planirati porez na promet nekretnina od 3%, troškove uknjižbe i financiranje",
+    "Jamčevina je 62.600 EUR, a u slučaju odustajanja nakon uspješne ponude može biti izgubljena"
+  ],
+  "upside_scenario": "Ako su zgrade legalne, prazne i konstrukcijski zdrave, s oko 220-250 m² korisne površine, kupnja blizu početne cijene i obnova od 150.000-200.000 EUR mogle bi za 2-3 godine dati vrijednost od oko 750.000-850.000 EUR. To je scenarij bez tržišne potvrde, a zarada prije poreza i transakcijskih troškova ovisi o postignutoj cijeni na dražbi.",
+  "downside_scenario": "Ako prva dražba ne prođe, na sljedećoj se može očekivati niža početna cijena, što treba provjeriti u zaključku o prodaji. Ako se kupi, a pokaže se da je površina mala, objekti dotrajali ili zauzeti, ukupni trošak može premašiti tržišnu vrijednost uz dugu blokadu kapitala.",
+  "discount_pct": 20.0,
+  "input_hash": "2e8b2e825a41",
+  "scored_at": "2026-12-23T12:38:35.637216"
+}

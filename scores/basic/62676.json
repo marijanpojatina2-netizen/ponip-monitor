@@ -1,0 +1,18 @@
+{
+  "id": "62676",
+  "score_overall": 3.9,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Prodaje se samo 3/4 suvlasničkog udjela na oranici od 755 m2 u Petrinji, što otežava korištenje i daljnju prodaju. Početna cijena od oko 70 EUR po m2 idealnog udjela djeluje visoko ako zemljište nije građevinsko.",
+  "flags": [
+    "suvlasnički udio 3/4",
+    "provjeriti: građevinska namjena",
+    "provjeriti: realnost procjene",
+    "provjeriti: korištenje od strane suvlasnika ili trećih osoba"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "f51a8b92f5d8",
+  "scored_at": "2026-12-23T12:37:23.509269"
+}
