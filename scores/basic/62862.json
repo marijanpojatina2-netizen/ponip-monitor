@@ -1,0 +1,18 @@
+{
+  "id": "62862",
+  "score_overall": 3.9,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Čestica je samo dio vinogradarsko-voćarske cjeline od 5809 m2 u Virju, a opis ne otkriva što se nalazi upravo na njoj. Samostalno ima slabu upotrebljivost i likvidnost pa je zanimljiva jedino uz kupnju ostalih dijelova.",
+  "flags": [
+    "dio veće cjeline, čestice se vode zasebno",
+    "provjeriti: nalazi li se klijet na ovoj čestici",
+    "provjeriti: samostalan pristup čestici s poljskog puta",
+    "provjeriti: dražbe ostalih čestica cjeline, uključujući 7816/2"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "0b05f73945a3",
+  "scored_at": "2026-12-24T13:00:52.033201"
+}

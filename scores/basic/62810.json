@@ -1,0 +1,17 @@
+{
+  "id": "62810",
+  "score_overall": 3.7,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Prodaje se samo 1/2 oranice u Sibokovcu, što uz ruralnu lokaciju bitno smanjuje likvidnost i mogućnost samostalnog raspolaganja. Cijena od oko 0,91 EUR/m2 idealnog dijela uz popust od 20% nije osobito privlačna.",
+  "flags": [
+    "suvlasnički udio 1/2",
+    "provjeriti: tko koristi zemljište i postoji li zakup",
+    "provjeriti: pristup parceli"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "03c7954979f2",
+  "scored_at": "2026-12-24T13:00:35.656643"
+}

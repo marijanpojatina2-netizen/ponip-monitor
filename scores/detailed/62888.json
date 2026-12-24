@@ -1,0 +1,41 @@
+{
+  "id": "62888",
+  "score_overall": 5.3,
+  "score_lokacija": 4.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Poslovna zgrada u Gubaševu kod Zaboka s ukupno oko 18.000 m² zemljišta (4.992 m² uz zgradu i oko 13.007 m² livada) može biti zanimljiva proizvodnom ili logističkom korisniku, ali popust od 25% na prvoj dražbi ne pokriva nepoznanice. Opis ne navodi površinu ni stanje zgrade ni namjenu livada, pa je ocjena stanja 5 samo neutralna pretpostavka. Web pretraga nije bila dopuštena, stoga tržišna procjena nije potkrijepljena aktualnim oglasima i usporedivim cijenama. Pratiti i ponovno procijeniti nakon uvida u elaborat, prostorni plan i obilaska, osobito ako dražba padne na nižu početnu cijenu.",
+  "flags": [
+    "provjeriti: stanje, površina i uporabna dozvola poslovne zgrade",
+    "provjeriti: namjena livada u prostornom planu",
+    "provjeriti: useljenost i zakup",
+    "provjeriti: tereti i prava koja ne prestaju prodajom",
+    "provjeriti: pristupni put i komunalni priključci",
+    "provjeriti: ekološko opterećenje lokacije",
+    "provjeriti: PDV ili porez na promet nekretnina"
+  ],
+  "market_estimate": {
+    "eur_min": 550000,
+    "eur_max": 1100000,
+    "confidence": "low",
+    "basis": "Gruba stručna pretpostavka, bez web istraživanja (alat za pretragu nije bio dopušten) i bez poznate površine zgrade. Okvirno: zgrada s dvorištem oko 500.000-850.000 EUR, livade (oko 13.007 m²) oko 50.000-250.000 EUR, ovisno o namjeni. Utvrđena vrijednost od 1.400.000 EUR nije neovisno provjerena."
+  },
+  "comparables": [],
+  "investment_strategy": "Kupnja samo uz unaprijed poznatog krajnjeg korisnika ili zakupca (proizvodnja, skladište, obrt). Alternativa je razvoj ili parcelacija, ali samo ako prostorni plan potvrdi gospodarsku ili građevinsku namjenu livada. Brza preprodaja se ne preporučuje zbog očekivano uskog kruga kupaca.",
+  "entry_price_eur": 700000,
+  "detailed_risks": [
+    "Nepoznata površina, konstrukcija, stanje i legalnost poslovne zgrade, pa se cijena po m² ne može izračunati",
+    "Livade mogu biti izvan građevinskog područja, što bi im znatno smanjilo vrijednost",
+    "Slaba likvidnost većih poslovnih objekata na ruralnoj lokaciji i moguće dugo razdoblje do prodaje ili zakupa",
+    "Mogući visoki troškovi sanacije krova, instalacija i priključaka ako objekt dulje nije korišten",
+    "Moguće ekološko opterećenje ili zbrinjavanje otpada iz prijašnje djelatnosti",
+    "Porezni tretman (PDV ili porez na promet) može bitno promijeniti ukupni trošak stjecanja",
+    "Visoka jamčevina od 140.000 EUR veže kapital tijekom postupka"
+  ],
+  "upside_scenario": "Ilustrativno, uz kupnju oko 700.000 EUR, potvrđenu gospodarsku namjenu većeg dijela zemljišta i upotrebljivu zgradu, dugoročni zakup ili prodaja krajnjem korisniku mogli bi kroz 2-3 godine dati vrijednost od oko 1,0-1,2 mil. EUR.",
+  "downside_scenario": "Ako se ne nađe korisnik, a livade ostanu poljoprivredne, vrijednost pri izlazu mogla bi pasti na 450.000-600.000 EUR uz troškove čuvanja, održavanja i sanacije. Ako se ne licitira na prvoj dražbi, nema izravnog gubitka i može se čekati niža početna cijena na sljedećoj.",
+  "discount_pct": 25.0,
+  "input_hash": "548f62786113",
+  "scored_at": "2026-12-24T13:01:15.597302"
+}

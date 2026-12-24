@@ -1,0 +1,17 @@
+{
+  "id": "62794",
+  "score_overall": 3.6,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Udio 11/12 u oranici od 7.273 m2 u ruralnoj Sapni uz popust od 20% ne nudi dovoljnu sigurnosnu marginu za investitora. Smisao ima eventualno zajednička kupnja s kčbr. 561 iz istog zk. uloška radi okrupnjavanja.",
+  "flags": [
+    "suvlasnički udio 11/12",
+    "provjeriti: tko koristi zemljište i postoji li zakup",
+    "provjeriti: pristup i stvarna obradivost (toponim Krčevina)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "d72275b9788e",
+  "scored_at": "2026-12-24T13:00:35.657119"
+}

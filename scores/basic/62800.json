@@ -1,0 +1,17 @@
+{
+  "id": "62800",
+  "score_overall": 3.9,
+  "score_lokacija": 2.0,
+  "score_roi": 5.0,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Livada od 5.751 m2 u ovršenikovu vlasništvu ima nizak ulaz od 3.053 EUR, ali vrlo skroman prinos i slabu likvidnost. Opis ne daje podatke o pristupu, stanju ni namjeni koji bi opravdali aktivan ulazak.",
+  "flags": [
+    "provjeriti: tko koristi zemljište i postoji li zakup",
+    "provjeriti: pristup parceli i zaraslost",
+    "provjeriti: prostorno-planska namjena"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "82f73d76ea7a",
+  "scored_at": "2026-12-24T13:00:35.657248"
+}

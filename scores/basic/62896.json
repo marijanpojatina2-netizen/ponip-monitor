@@ -1,0 +1,17 @@
+{
+  "id": "62896",
+  "score_overall": 4.1,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Kuća s okućnicom i oranicom od 1224 m2 u Belišću ima početnu cijenu od 176.800 EUR, što se za to tržište čini visokim unatoč popustu od 20%. Opis ne navodi kvadraturu ni stanje kuće, a slaba likvidnost ograničava izlaz iz investicije.",
+  "flags": [
+    "provjeriti: useljenost",
+    "provjeriti: stanje i kvadratura kuće",
+    "provjeriti: funkcionalna povezanost sa susjednom č. 1422 (ID 62898)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "26ada9e0ad9d",
+  "scored_at": "2026-12-24T13:00:15.901541"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "62872",
+  "score_overall": 3.9,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Najmanje vrijedna čestica iz ove skupine ima zanemariv samostalni potencijal i vrlo ograničen krug kupaca. Kupnja se može opravdati samo okrupnjavanjem cijele površine.",
+  "flags": [
+    "dio veće cjeline, čestice se vode zasebno",
+    "provjeriti: površina i kultura same čestice",
+    "provjeriti: samostalan pristup čestici s poljskog puta",
+    "provjeriti: dražbe ostalih čestica cjeline, uključujući 7816/2"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "d42aa8dc9768",
+  "scored_at": "2026-12-24T13:00:52.033671"
+}

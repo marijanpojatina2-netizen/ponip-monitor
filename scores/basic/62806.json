@@ -1,0 +1,17 @@
+{
+  "id": "62806",
+  "score_overall": 3.6,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Udio 5/6 u livadi od 7.947 m2 cjenovno je nizak, ali ne daje potpuno vlasništvo, a tržište za takvo zemljište je plitko. Zanimljivo je uglavnom suvlasniku ili lokalnom poljoprivredniku.",
+  "flags": [
+    "suvlasnički udio 5/6",
+    "provjeriti: tko koristi zemljište i postoji li zakup",
+    "provjeriti: pristup parceli i zaraslost"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "e19f6581ca62",
+  "scored_at": "2026-12-24T13:00:35.656832"
+}

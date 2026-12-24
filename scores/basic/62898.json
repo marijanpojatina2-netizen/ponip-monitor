@@ -1,0 +1,17 @@
+{
+  "id": "62898",
+  "score_overall": 4.1,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Kuća s okućnicom od 1056 m2 u Belišću uz početnih 124.000 EUR i popust od samo 20% ne ostavlja jasnu maržu na slabom lokalnom tržištu. Kupnja bi eventualno imala smisla u paketu sa susjednom nekretninom na broju 25, ali tek nakon očevida i znatnijeg pada cijene.",
+  "flags": [
+    "provjeriti: useljenost",
+    "provjeriti: stanje i kvadratura kuće",
+    "provjeriti: funkcionalna povezanost sa susjednom č. 1423 (ID 62896)"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "5c6c8c090d8d",
+  "scored_at": "2026-12-24T13:00:15.901709"
+}

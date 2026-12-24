@@ -1,0 +1,16 @@
+{
+  "id": "62816",
+  "score_overall": 3.9,
+  "score_lokacija": 2.5,
+  "score_roi": 5.0,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Voćnjak od 471 čhv (oko 1694 m2) u Šibokovcu nalazi se u ruralnom dijelu Požeštine sa slabom potražnjom. Opis ne govori ništa o stanju nasada ni pristupu, a popust od 20% ne nadoknađuje slabu likvidnost.",
+  "flags": [
+    "provjeriti: stanje voćnjaka i zaraslost",
+    "provjeriti: pristupni put do čestice"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "6142e3e27312",
+  "scored_at": "2026-12-24T13:00:52.032926"
+}

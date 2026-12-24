@@ -1,0 +1,18 @@
+{
+  "id": "62664",
+  "score_overall": 5.8,
+  "score_lokacija": 6.5,
+  "score_roi": 6.0,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Pašnjak od 1.306 m2 u Presiki kod Labina po oko 5,19 EUR/m2 zanimljiv je zbog istarske lokacije i djelomičnog položaja u građevinskom području. Većina parcele je izvan te zone i nema izravan pristup javnoj površini, pa prije licitacije treba utvrditi može li se išta graditi.",
+  "flags": [
+    "nema izravan pristup javnoj prometnoj površini",
+    "većim dijelom izvan građevinskog područja",
+    "provjeriti: površina i oblik građevinskog dijela te mogućnost gradnje",
+    "provjeriti: mogućnost osnivanja služnosti puta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "14b0a2d7cd63",
+  "scored_at": "2026-12-24T13:00:35.656336"
+}

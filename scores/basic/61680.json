@@ -1,0 +1,19 @@
+{
+  "id": "61680",
+  "score_overall": 5.0,
+  "score_lokacija": 3.0,
+  "score_roi": 7.0,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Veliki kompleks od oko 3,4 ha sa 6 kuća i 7 zgrada u Donjem Miholjcu uz popust od 40% nudi nisku cijenu po kvadratu, ali je likvidnost u toj regiji slaba. Bez očevida nije moguće procijeniti stanje objekata, troškove sanacije ni stvarnu iskoristivost, pa ulazak ima smisla samo uz konkretan plan korištenja.",
+  "flags": [
+    "provjeriti: useljenost kuća",
+    "provjeriti: stanje i legalnost objekata",
+    "provjeriti: trafostanica i prava služnosti",
+    "provjeriti: javno korištenje površine opisane kao Ulica Majur",
+    "provjeriti: ekološko opterećenje lokacije"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "fae6a9e3b863",
+  "scored_at": "2026-12-24T13:00:15.901337"
+}

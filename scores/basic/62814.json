@@ -1,0 +1,17 @@
+{
+  "id": "62814",
+  "score_overall": 4.0,
+  "score_lokacija": 2.5,
+  "score_roi": 5.0,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Mala oranica od 344 čhv (oko 1237 m2) u Šibokovcu ima nisku apsolutnu cijenu, ali i vrlo ograničenu tržišnu vrijednost i likvidnost. Troškovi postupka i prijenosa lako mogu pojesti eventualnu dobit, osim kod okrupnjavanja sa susjednim zemljištem.",
+  "flags": [
+    "provjeriti: obrađuje li se zemljište ili je zaraslo",
+    "provjeriti: pristupni put do čestice",
+    "provjeriti: postojeći zakup ili korištenje zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "f57664a8a792",
+  "scored_at": "2026-12-24T13:00:52.033058"
+}

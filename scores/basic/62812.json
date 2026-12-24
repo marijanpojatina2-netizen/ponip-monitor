@@ -1,0 +1,18 @@
+{
+  "id": "62812",
+  "score_overall": 3.5,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Prodaje se suvlasnički udio od oko 89,5% na 3,4 ha oranice i pašnjaka u Sibokovcu, što je ruralno područje slabe potražnje. Nizak ulog ne nadoknađuje ograničen potencijal rasta vrijednosti i komplikacije suvlasništva.",
+  "flags": [
+    "suvlasnički udio",
+    "provjeriti: pravo prvokupa i odnosi sa suvlasnicima",
+    "provjeriti: pristupni put",
+    "provjeriti: zakup ili korištenje zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "dedd472fe7c2",
+  "scored_at": "2026-12-24T13:00:15.902056"
+}

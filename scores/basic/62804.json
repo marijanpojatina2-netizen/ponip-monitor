@@ -1,0 +1,18 @@
+{
+  "id": "62804",
+  "score_overall": 3.5,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica i šuma od 21.910 m2 u k.o. Sapna ima nisku početnu cijenu od oko 0,71 EUR/m2, ali je riječ o ruralnoj lokaciji s vrlo slabom likvidnošću. Investicijski je zanimljivo jedino lokalnom poljoprivredniku ili vlasniku susjednih parcela.",
+  "flags": [
+    "provjeriti: pristupni put",
+    "provjeriti: omjer i stanje oranice i šume",
+    "provjeriti: zakup ili korištenje zemljišta",
+    "provjeriti: minski sumnjivo područje"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "82b497e47eff",
+  "scored_at": "2026-12-24T13:00:15.902213"
+}

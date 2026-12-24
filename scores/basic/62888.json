@@ -1,0 +1,19 @@
+{
+  "id": "62888",
+  "score_overall": 5.3,
+  "score_lokacija": 4.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Poslovna zgrada s oko 1,8 ha pripadajućeg i okolnog zemljišta u Gubaševu kod Zaboka ima razvojni potencijal, ali početna cijena od 1,05 mil. EUR uz popust od 25% na prvoj dražbi traži jasnog krajnjeg korisnika. Opis ne govori ništa o stanju i površini same zgrade ni o namjeni livada, pa je prije ulaska nužno pribaviti elaborat procjene i prostorni plan.",
+  "flags": [
+    "provjeriti: stanje i korisnost poslovne zgrade",
+    "provjeriti: namjena livada u prostornom planu",
+    "provjeriti: useljenost i zakup",
+    "provjeriti: tereti u zemljišnim knjigama",
+    "provjeriti: PDV ili porez na promet nekretnina"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "548f62786113",
+  "scored_at": "2026-12-24T13:00:15.900838"
+}

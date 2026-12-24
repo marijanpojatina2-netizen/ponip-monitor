@@ -1,0 +1,41 @@
+{
+  "id": "62923",
+  "score_overall": 5.2,
+  "score_lokacija": 5.0,
+  "score_roi": 5.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Poslovna zgrada u Zaboku (424 m² prema katastarskoj površini zgrade, na čestici od 2.298 m²) može odgovarati lokalnom obrtu, trgovini ili manjem skladištu, a veliko dvorište daje dodatnu upotrebnu vrijednost. Popust od 20% na prvoj dražbi ne ostavlja veliku rezervu, jer opis ne govori ništa o stanju, katnosti ni korištenju zgrade, pa je ocjena stanja 5 samo neutralna pretpostavka. Ista nekretnina (zk.ul. 4430, ista utvrđena vrijednost) već je analizirana u rujnu 2026. pod ID 61257, pa treba provjeriti zašto je ponovno na prvoj dražbi. Web pretraga nije bila dopuštena, stoga tržišna procjena nije potkrijepljena aktualnim oglasima ni usporedivim cijenama.",
+  "flags": [
+    "provjeriti: razlog ponovnog oglašavanja na prvoj dražbi (ranije ID 61257) i ishod tog postupka",
+    "provjeriti: stanje, ukupna korisna površina i katnost zgrade",
+    "provjeriti: uporabna dozvola i legalnost objekta",
+    "provjeriti: useljenost i zakup",
+    "provjeriti: tereti i prava koja ne prestaju prodajom",
+    "provjeriti: namjena čestice u prostornom planu",
+    "provjeriti: PDV ili porez na promet nekretnina"
+  ],
+  "market_estimate": {
+    "eur_min": 400000,
+    "eur_max": 600000,
+    "confidence": "low",
+    "basis": "Gruba stručna pretpostavka bez web istraživanja, jer alat za pretragu nije bio dopušten. Oslanja se na sudsku utvrđenu vrijednost (535.420 EUR), koja nije neovisno provjerena, i na očekivano slabiju likvidnost poslovnih objekata u manjem gradu. Stvarna korisna površina nije poznata, pa pouzdana usporedba po m² nije moguća."
+  },
+  "comparables": [],
+  "investment_strategy": "Iznajmljivanje ili prodaja krajnjem korisniku (obrt, servis, trgovina, skladište), po mogućnosti s unaprijed poznatim zakupcem. Reno-flip dolazi u obzir samo ako obilazak potvrdi zdravu konstrukciju i ograničen opseg radova. Mogućnost dogradnje ili drugog razvoja na dvorištu treba prije provjeriti u prostornom planu.",
+  "entry_price_eur": 360000,
+  "detailed_risks": [
+    "Nepoznato stanje zgrade: eventualna sanacija krova, instalacija ili konstrukcije može poništiti popust od 20%",
+    "Površina od 424 m² je površina zgrade u katastru i ne pokazuje koliko ima korisnog prostora",
+    "Ponovljeni oglas za istu nekretninu može upućivati na obustavu, neuspjelu prodaju ili postupovnu smetnju; razlog nije poznat",
+    "Uzak krug kupaca i zakupaca za poslovne objekte u Zaboku može produljiti razdoblje do prodaje ili najma",
+    "Neprovjereni tereti, zakup i posjed mogu odgoditi ili ograničiti korištenje nakon kupnje",
+    "Porezni tretman (PDV ili porez na promet) može promijeniti ukupni trošak stjecanja",
+    "Jamčevina od 53.542 EUR veže kapital tijekom postupka"
+  ],
+  "upside_scenario": "Ilustrativno, uz kupnju oko 360.000 EUR na nekoj od sljedećih dražbi, umjerena ulaganja i pouzdanog zakupca, objekt bi kroz 2-3 godine mogao vrijediti oko 500.000-600.000 EUR i donositi prihod od najma.",
+  "downside_scenario": "Ako zgrada traži veću sanaciju ili se ne nađe korisnik, vrijednost pri izlazu mogla bi biti ispod početne cijene od 428.336 EUR, uz troškove držanja i održavanja. Ako se na ovoj dražbi ne licitira, nema izravnog gubitka i može se čekati niža početna cijena, uz rizik da nekretninu kupi netko drugi.",
+  "discount_pct": 20.0,
+  "input_hash": "a2896e3fb511",
+  "scored_at": "2026-12-24T13:01:45.470724"
+}

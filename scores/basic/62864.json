@@ -1,0 +1,18 @@
+{
+  "id": "62864",
+  "score_overall": 4.5,
+  "score_lokacija": 3.0,
+  "score_roi": 5.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Poljoprivredna parcela u Virju s nasadom oraha najvrjedniji je dio cjeline od 5809 m2, ali uz popust od samo 20% i slabu likvidnost ruralne Podravine potencijal je skroman. Ima smisla jedino ako se povoljno mogu kupiti i ostale povezane čestice.",
+  "flags": [
+    "dio veće cjeline, čestice se vode zasebno",
+    "provjeriti: dražbe ostalih čestica cjeline, uključujući 7816/2",
+    "provjeriti: samostalan pristup čestici s poljskog puta",
+    "provjeriti: površina same čestice i stanje nasada oraha"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "802f3b849d1b",
+  "scored_at": "2026-12-24T13:00:52.032545"
+}

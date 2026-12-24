@@ -1,0 +1,18 @@
+{
+  "id": "62860",
+  "score_overall": 3.9,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Vrlo mala vrijednost upućuje na mali ili manje kvalitetan dio veće cjeline, djelomično obrasle šumom i korovom. Kao samostalna investicija nema smisla zbog troškova postupka i slabe preprodajne mogućnosti.",
+  "flags": [
+    "dio veće cjeline, čestice se vode zasebno",
+    "provjeriti: površina i kultura same čestice",
+    "provjeriti: samostalan pristup čestici s poljskog puta",
+    "provjeriti: dražbe ostalih čestica cjeline, uključujući 7816/2"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "10fed0eeb571",
+  "scored_at": "2026-12-24T13:00:52.033341"
+}

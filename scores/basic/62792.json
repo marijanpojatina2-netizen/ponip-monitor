@@ -1,0 +1,17 @@
+{
+  "id": "62792",
+  "score_overall": 3.7,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Udio 11/12 u oranici od 7.642 m2 po oko 0,50 EUR/m2 ima ograničen apsolutni i tržišni potencijal. Može se razmotriti samo u paketu s drugim česticama u k.o. Sapna, osobito s kčbr. 381 iz istog zk. uloška.",
+  "flags": [
+    "suvlasnički udio 11/12",
+    "provjeriti: tko koristi zemljište i postoji li zakup",
+    "provjeriti: pristup parceli"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "35a107085ddb",
+  "scored_at": "2026-12-24T13:00:35.656976"
+}

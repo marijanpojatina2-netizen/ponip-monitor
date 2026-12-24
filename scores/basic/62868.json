@@ -1,0 +1,17 @@
+{
+  "id": "62868",
+  "score_overall": 4.1,
+  "score_lokacija": 3.0,
+  "score_roi": 5.0,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Ruralni vinograd, voćnjak i šumska vegetacija kod Virja uz početnih 7.823 EUR i standardni popust od 20% nude slab i slabo likvidan investicijski case. Dio nasada nema ekonomsku vrijednost, a iz opisa nije jasno obuhvaća li prodaja svih 5.809 m2 ili samo pojedine čestice.",
+  "flags": [
+    "stari vinograd u krčenju i dijelom zarasla parcela",
+    "provjeriti: koje su kčbr. i koja površina predmet prodaje",
+    "provjeriti: pravni status prilaza s poljskog puta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "2042a61475c8",
+  "scored_at": "2026-12-24T13:00:35.655928"
+}
