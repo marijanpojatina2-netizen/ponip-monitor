@@ -1,0 +1,18 @@
+{
+  "id": "62850",
+  "score_overall": 3.8,
+  "score_lokacija": 4.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.0,
+  "recommendation": "pass",
+  "reasoning": "Prodaje se polovica sedam oraničnih čestica u Paukovcu bez ikakvih objekata, uz popust od samo 20% na prvoj dražbi. Suvlasnički udio bitno smanjuje likvidnost, a procjena se čini visokom ako zemljište nije u građevinskoj zoni.",
+  "flags": [
+    "suvlasnički udio 1/2",
+    "provjeriti: namjena zemljišta u prostornom planu",
+    "provjeriti: pristupni put i komunalije",
+    "provjeriti: zakup ili korištenje zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "985610194094",
+  "scored_at": "2026-12-25T12:34:21.267508"
+}

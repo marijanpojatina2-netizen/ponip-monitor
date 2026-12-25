@@ -1,0 +1,17 @@
+{
+  "id": "60949",
+  "score_overall": 4.1,
+  "score_lokacija": 2.0,
+  "score_roi": 6.5,
+  "score_stanje": 2.5,
+  "recommendation": "pass",
+  "reasoning": "Popust od 50% i niska početna cijena (oko 0,32 EUR/m²) izgledaju privlačno, ali šuma u općini Hrvatska Dubica nalazi se u depopulacijskom području s vrlo slabom potražnjom. Nadležnost suda u Pazinu ne znači istarsku lokaciju, pa je potencijal preprodaje minimalan.",
+  "flags": [
+    "provjeriti: minski sumnjivo područje",
+    "provjeriti: pristupni put",
+    "provjeriti: drvna masa i vrijednost sastojine"
+  ],
+  "discount_pct": 50.0,
+  "input_hash": "ef72ff1a7c62",
+  "scored_at": "2026-12-25T12:34:38.429453"
+}

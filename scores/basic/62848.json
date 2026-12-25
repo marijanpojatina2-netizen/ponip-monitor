@@ -1,0 +1,17 @@
+{
+  "id": "62848",
+  "score_overall": 3.9,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Udio od 4/32 odgovara tek oko 128 m² idealnog dijela livade, što je praktički neupotrebljivo za samostalnu investiciju. Početna cijena od oko 17 EUR/m² i popust od 20% ne opravdavaju ulazak.",
+  "flags": [
+    "mali suvlasnički udio 4/32",
+    "provjeriti: namjena prema prostornom planu",
+    "provjeriti: pristupni put"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "e86b6b34b6ac",
+  "scored_at": "2026-12-25T12:34:38.429869"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "61829",
+  "score_overall": 7.6,
+  "score_lokacija": 8.0,
+  "score_roi": 8.5,
+  "score_stanje": 5.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Velik višeetažni poslovni prostor (preko 800 m2) u Ilici uz 50% popusta daje vrlo nisku početnu cijenu po m2, ispod 1.000 EUR. Potencijal za prenamjenu ili najam je velik, ali opis je skraćen, a stanje zgrade i mogući troškovi obnove nisu poznati.",
+  "flags": [
+    "provjeriti: postojeći najmovi i korisnici prostora",
+    "provjeriti: statika i potresna oštećenja",
+    "provjeriti: konzervatorska zaštita",
+    "provjeriti: mogućnost prenamjene",
+    "provjeriti: PDV/porezni tretman poslovnog prostora"
+  ],
+  "discount_pct": 50.0,
+  "input_hash": "54dd3a7d1898",
+  "scored_at": "2026-12-25T12:34:02.838000"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "62844",
+  "score_overall": 4.2,
+  "score_lokacija": 4.0,
+  "score_roi": 5.0,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Idealni udio od oko 597 m² livade u Paukovcu teško je samostalno koristiti ili preprodati, a popust na prvoj dražbi je skroman. Ima smisla eventualno za postojećeg suvlasnika ili susjeda, ne za investitora.",
+  "flags": [
+    "suvlasnički udio 2388/9388",
+    "provjeriti: namjena prema prostornom planu",
+    "provjeriti: pristupni put"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "487392d9aa73",
+  "scored_at": "2026-12-25T12:34:38.428882"
+}

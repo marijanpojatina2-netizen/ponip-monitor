@@ -1,0 +1,17 @@
+{
+  "id": "62854",
+  "score_overall": 3.9,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Polovica šume od 7297 m² (oko 3650 m² idealnog dijela) ima nisku likvidnost i mali prinos od gospodarenja. Početna cijena od oko 2,7 EUR/m² uz popust od 20% ne daje dovoljnu sigurnosnu marginu.",
+  "flags": [
+    "suvlasnički udio 4/8",
+    "provjeriti: drvna masa i vrijednost sastojine",
+    "provjeriti: pristupni put"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "a446a2656856",
+  "scored_at": "2026-12-25T12:34:38.429002"
+}

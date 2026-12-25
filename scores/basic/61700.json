@@ -1,0 +1,17 @@
+{
+  "id": "61700",
+  "score_overall": 5.7,
+  "score_lokacija": 5.0,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Kuća s dvorištem u Pribislavcu uz Čakovec uz 40% popusta ima umjeren potencijal za stambeni najam ili preprodaju. Opis ne navodi kvadraturu ni stanje kuće, pa se isplativost bez očevida i procjembenog elaborata ne može potvrditi.",
+  "flags": [
+    "provjeriti: stanje i kvadratura kuće",
+    "provjeriti: useljenost i posjed",
+    "provjeriti: legalnost objekta"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "731228d3a3ab",
+  "scored_at": "2026-12-25T12:34:02.838976"
+}

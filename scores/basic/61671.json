@@ -1,0 +1,16 @@
+{
+  "id": "61671",
+  "score_overall": 5.7,
+  "score_lokacija": 4.5,
+  "score_roi": 7.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Kuća s dvorištem u Daruvaru uz popust od 40% nudi solidan ulaz, no likvidnost manjeg grada je ograničena. Opis ne navodi kvadraturu kuće, godinu gradnje ni stanje, pa bez očevida nema osnove za aktivnu licitaciju.",
+  "flags": [
+    "provjeriti: stanje i kvadratura kuće",
+    "provjeriti: useljenost"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "812666fefe88",
+  "scored_at": "2026-12-25T12:34:21.267017"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "61553",
+  "score_overall": 4.5,
+  "score_lokacija": 3.0,
+  "score_roi": 6.5,
+  "score_stanje": 2.5,
+  "recommendation": "pass",
+  "reasoning": "Mala šumska čestica od 1798 m² u Druškovcu uz popust od 40% ima nizak apsolutni ulog, ali i vrlo ograničen rast vrijednosti i likvidnost. Zanimljiva je prvenstveno susjednim vlasnicima šume.",
+  "flags": [
+    "provjeriti: pristupni put",
+    "provjeriti: drvna masa i vrijednost sastojine"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "a6bed4f5169d",
+  "scored_at": "2026-12-25T12:34:38.429648"
+}

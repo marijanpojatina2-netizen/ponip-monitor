@@ -1,0 +1,17 @@
+{
+  "id": "62840",
+  "score_overall": 4.9,
+  "score_lokacija": 6.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Prodaje se samo polovica male kuće s okućnicom u Klari, što bitno ograničava korištenje, financiranje i preprodaju. Uz 20% popusta na prvoj dražbi cijena od 105.200 EUR ne kompenzira rizik suvlasništva.",
+  "flags": [
+    "suvlasnički udio 1/2",
+    "provjeriti: tko koristi nekretninu",
+    "provjeriti: stanje i legalnost objekata"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "1d75f42bbf48",
+  "scored_at": "2026-12-25T12:34:02.839156"
+}

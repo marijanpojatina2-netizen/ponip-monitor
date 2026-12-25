@@ -1,0 +1,18 @@
+{
+  "id": "62884",
+  "score_overall": 5.7,
+  "score_lokacija": 7.5,
+  "score_roi": 5.5,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Obalna lokacija u Drveniku daje ovoj polovici poljoprivredne parcele (oko 382 m² idealnog dijela) znatno bolji potencijal od kontinentalnih zemljišta. Vrijedi pratiti, ali isplativost presudno ovisi o građevinskoj namjeni, položaju parcele i odnosu sa suvlasnicima.",
+  "flags": [
+    "suvlasnički udio 2/4",
+    "provjeriti: namjena prema prostornom planu",
+    "provjeriti: točna mikrolokacija i udaljenost od mora",
+    "provjeriti: pristupni put"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "5f18f478418a",
+  "scored_at": "2026-12-25T12:34:38.429102"
+}

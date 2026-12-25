@@ -1,0 +1,17 @@
+{
+  "id": "62856",
+  "score_overall": 4.2,
+  "score_lokacija": 4.0,
+  "score_roi": 5.0,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Polovica oranice i šume u Paukovcu (ukupno oko 678 m² idealnog dijela) uz popust od samo 20% nudi slabu likvidnost i ograničen potencijal. Po početnoj cijeni od oko 19 EUR/m² idealnog dijela ulaz nije atraktivan bez dokazane građevinske namjene.",
+  "flags": [
+    "suvlasnički udio 4/8",
+    "provjeriti: namjena prema prostornom planu",
+    "provjeriti: pristupni put"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "20814221f5a9",
+  "scored_at": "2026-12-25T12:34:38.428610"
+}

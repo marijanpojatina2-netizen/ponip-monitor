@@ -1,0 +1,17 @@
+{
+  "id": "62846",
+  "score_overall": 3.9,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Idealnih oko 510 m² šume u Paukovcu po oko 17 EUR/m² djeluje skupo za šumsko zemljište. Uz popust od samo 20% i slabu likvidnost investicijski case je slab.",
+  "flags": [
+    "suvlasnički udio 4/8",
+    "provjeriti: namjena prema prostornom planu",
+    "provjeriti: pristupni put"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "6945c2764231",
+  "scored_at": "2026-12-25T12:34:38.429362"
+}

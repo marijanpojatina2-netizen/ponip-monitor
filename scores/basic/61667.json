@@ -1,0 +1,17 @@
+{
+  "id": "61667",
+  "score_overall": 4.6,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Riječ je o polovici kuće s dvorištem i pašnjakom u Rezovcu kraj Virovitice, na tržištu s minimalnom potražnjom. Niska apsolutna cijena ne opravdava rizik suvlasništva i otežanu preprodaju.",
+  "flags": [
+    "suvlasnički udio 1/2",
+    "provjeriti: stanje kuće",
+    "provjeriti: useljenost"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "fc950e534e31",
+  "scored_at": "2026-12-25T12:34:21.267885"
+}

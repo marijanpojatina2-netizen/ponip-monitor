@@ -1,0 +1,17 @@
+{
+  "id": "62842",
+  "score_overall": 4.2,
+  "score_lokacija": 4.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Prodaje se mali suvlasnički udio od 337/1931 (oko 17%) na kući i zemljištu u Paukovcu, što investitoru ne daje samostalno raspolaganje ni korištenje. Uz popust od samo 20% na prvoj dražbi investicijski slučaj je vrlo slab.",
+  "flags": [
+    "suvlasnički udio 337/1931",
+    "provjeriti: tko koristi kuću",
+    "provjeriti: stanje kuće i gospodarske zgrade"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "0cc8fabdd168",
+  "scored_at": "2026-12-25T12:34:21.268069"
+}

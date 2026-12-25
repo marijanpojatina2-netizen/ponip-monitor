@@ -1,17 +1,19 @@
 {
   "id": "62790",
-  "score_overall": 5.7,
+  "score_overall": 6.4,
   "score_lokacija": 7.0,
-  "score_roi": 5.0,
+  "score_roi": 6.5,
   "score_stanje": 5.0,
-  "recommendation": "pass",
-  "reasoning": "Opis upućuje na to da se prodaje samo 1/6 etaže trosobnog stana u Splitu, što objašnjava nisku procjenu od 18.702 EUR. Takav udio ne daje samostalan posjed i teško se preprodaje, pa ima smisla samo investitoru koji može otkupiti ostale udjele.",
+  "recommendation": "watch",
+  "reasoning": "Trosoban stan od 78,60 m2 s lođom i drvarnicom u Splitu likvidna je imovina, ali utvrđena vrijednost od oko 238 EUR/m2 i suvlasnički udio 1/16 upućuju na to da se možda ne prodaje cijeli stan, a popust od 20% na prvoj dražbi je skroman. Stanje i korištenje stana nisu opisani, pa prije licitacije treba provjeriti zemljišne knjige, predmet prodaje i posjed.",
   "flags": [
-    "prodaje se suvlasnički udio 1/6",
+    "provjeriti: prodaje li se cijeli stan ili samo suvlasnički dio (1/16, neodređeni omjer)",
+    "provjeriti: neuobičajeno niska utvrđena vrijednost",
     "provjeriti: osoba stanuje",
-    "provjeriti: odnosi sa suvlasnicima i mogućnost otkupa udjela"
+    "provjeriti: stanje stana",
+    "provjeriti: tereti i prava u zemljišnim knjigama"
   ],
   "discount_pct": 20.0,
-  "input_hash": "58312c7e0156",
-  "scored_at": "2026-12-22T12:58:16.681970"
+  "input_hash": "b5abf158dd8f",
+  "scored_at": "2026-12-25T12:34:42.338956"
 }

@@ -1,0 +1,44 @@
+{
+  "id": "61829",
+  "score_overall": 7.2,
+  "score_lokacija": 7.5,
+  "score_roi": 8.0,
+  "score_stanje": 5.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Višeetažni poslovni prostor u Ilici 116 nudi se za 790.000 EUR, 50% ispod utvrđene vrijednosti, što je najviše oko 963 EUR/m² na 820,51 m² navedenih za prizemlje, prvi i drugi kat, a treći kat dodatno spušta tu cijenu. Opis govori o etažnom vlasništvu E-1 s povezanim suvlasničkim udjelom 8087/10000, pa to vjerojatno nije goli idealni dio, kako je pretpostavila ranija analiza dražbe 61828, no to treba potvrditi u zk. izvatku. Stanje, korisnici i tereti nisu poznati, a ocjena stanja je radna pretpostavka. Web pretraga i dohvat oglasa nisu bili dopušteni, pa tržišna procjena nema usporedivih oglasa i nije podloga za ponudu bez ručne provjere.",
+  "flags": [
+    "provjeriti: postoji li zakup ili najam i tko koristi prostor",
+    "provjeriti: tereti i prava koja ne prestaju prodajom",
+    "provjeriti: potresna oštećenja i statika zgrade",
+    "provjeriti: stanje prostora, instalacija, krova i pročelja",
+    "provjeriti: konzervatorska zaštita",
+    "provjeriti: ukupna površina uključujući treći kat (opis je odrezan)",
+    "provjeriti: opseg etaže E-1 i odnosi s vlasnicima preostalog dijela zgrade",
+    "provjeriti: PDV ili porez na promet nekretnina",
+    "provjeriti: ishod i status povezane dražbe 61828"
+  ],
+  "market_estimate": {
+    "eur_min": 1100000,
+    "eur_max": 1800000,
+    "confidence": "low",
+    "basis": "Gruba stručna procjena bez provjerenih oglasa i transakcija. Pretpostavlja oko 1.000-1.200 m² (treći kat nije poznat) i oko 1.100-1.500 EUR/m² za stariji poslovni prostor pretežno na katovima, kojem trebaju ulaganja. Utvrđena vrijednost je 1.580.000 EUR. Prije ponude nužno je provjeriti prodajne cijene i najamnine za Ilicu i okolicu."
+  },
+  "comparables": [],
+  "investment_strategy": "Primarno reno-flip ili obnova pa iznajmljivanje po etažama (uredi, ordinacije, edukacija, usluge), uz lokal u prizemlju. Podjela na manje jedinice mogla bi poboljšati likvidnost, ali ovisi o dozvolama, etažiranju i konzervatorskim uvjetima. Prenamjenu u stanove ne računati u cijenu dok se ne potvrdi da je moguća.",
+  "entry_price_eur": 950000,
+  "detailed_risks": [
+    "Površina trećeg kata i ukupna površina nisu vidljive, pa je cijena po m² nepotpuna",
+    "Stanje nije opisano; obnova od okvirno 400-900 EUR/m² (nepotvrđena pretpostavka) mogla bi iznositi 0,4-1,1 mil. EUR",
+    "Moguća potresna oštećenja i konzervatorski uvjeti mogu povećati trošak i produljiti radove",
+    "Status korištenja nije poznat; postojeći korisnici mogu odgoditi preuzimanje ili ograničiti prihod",
+    "Velik uredski prostor na katovima ima uži krug kupaca i najmoprimaca te može dulje stajati prazan",
+    "Ostatak zgrade nije predmet prodaje, pa odluke o zajedničkim dijelovima mogu zahtijevati suglasnost drugih vlasnika",
+    "Jamčevina od 158.000 EUR traži osiguranu likvidnost i financiranje ostatka kupovnine u roku",
+    "Porezni tretman može bitno promijeniti ukupni trošak stjecanja"
+  ],
+  "upside_scenario": "Kupnja do oko 950.000 EUR, obnova u fazama i najam većine prostora u 2-3 godine. Uz ilustrativnih 1.000 m² i 8-10 EUR/m² mjesečno bruto prihod bio bi oko 96.000-120.000 EUR godišnje, a vrijednost obnovljenog prostora mogla bi doseći 1,8-2,3 mil. EUR. Površina, najamnine i vrijednost su nepotvrđene pretpostavke.",
+  "downside_scenario": "Ako se ne kupi na dražbi, nema gubitka osim troškova provjere, uz povrat jamčevine prema pravilima dražbe. Ako se kupi, a pokažu se veća oštećenja ili slaba potražnja, ukupno ulaganje može prijeći 1,8 mil. EUR uz dugu praznoću i prodaju s gubitkom.",
+  "discount_pct": 50.0,
+  "input_hash": "54dd3a7d1898",
+  "scored_at": "2026-12-25T12:35:23.399390"
+}

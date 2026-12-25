@@ -1,0 +1,17 @@
+{
+  "id": "61653",
+  "score_overall": 5.2,
+  "score_lokacija": 3.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Kuća, gospodarski objekt i 2.057 m2 zemljišta u Bedekovčini nude prostor, ali je početnih 210.834 EUR visoko za slabo likvidno zagorsko tržište. Popust od 40% ne jamči isplativost jer procjena djeluje ambiciozno, a o stanju objekata nema podataka.",
+  "flags": [
+    "provjeriti: realnost procijenjene vrijednosti",
+    "provjeriti: stanje i legalnost objekata",
+    "provjeriti: useljenost i posjed"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "b867276c15fe",
+  "scored_at": "2026-12-25T12:34:02.838461"
+}

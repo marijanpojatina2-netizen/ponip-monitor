@@ -1,0 +1,17 @@
+{
+  "id": "61698",
+  "score_overall": 4.2,
+  "score_lokacija": 2.0,
+  "score_roi": 6.5,
+  "score_stanje": 3.0,
+  "recommendation": "pass",
+  "reasoning": "Veliko zemljište i dvorišna zgrada u Mrzoviću nalaze se na ruralnom, depopulacijskom i slabo likvidnom tržištu. Početnih 104.400 EUR teško je opravdati bez dokazane gospodarske namjene i upotrebljivosti zgrade.",
+  "flags": [
+    "slaba likvidnost",
+    "provjeriti: stanje i legalnost dvorišne zgrade",
+    "provjeriti: namjena i pristup zemljištu"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "020e45b26f76",
+  "scored_at": "2026-12-25T12:34:02.838827"
+}

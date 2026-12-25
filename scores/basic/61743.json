@@ -1,0 +1,16 @@
+{
+  "id": "61743",
+  "score_overall": 4.8,
+  "score_lokacija": 2.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Kuća s pomoćnim zgradama i dvorištem u Kuševcu kraj Đakova nalazi se na ruralnom slavonskom tržištu s vrlo slabom potražnjom. Popust od 40% ne kompenzira nisku likvidnost i vjerojatne troškove uređenja.",
+  "flags": [
+    "provjeriti: stanje kuće i pomoćnih zgrada",
+    "provjeriti: useljenost"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "1a47b0e11a01",
+  "scored_at": "2026-12-25T12:34:21.267687"
+}
