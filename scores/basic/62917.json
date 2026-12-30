@@ -1,0 +1,20 @@
+{
+  "id": "62917",
+  "score_overall": 5.4,
+  "score_lokacija": 6.0,
+  "score_roi": 6.0,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Kaštel Kambelovac je likvidna obalna periferija Splita, no popust od 20% na prvoj dražbi nije osobit, a roh bau traži dodatno ulaganje. Opis je proturječan (tri stana po 78,41 m2 uz navod o jednom trosobnom stanu), pa prije ikakve ponude treba utvrditi što se točno prodaje.",
+  "flags": [
+    "roh bau izvedba",
+    "provjeriti: točan predmet prodaje (jedan stan ili stanovi 4, 5 i 6)",
+    "provjeriti: opseg nedovršenosti (roh bau za stan 6 ili za sve stanove)",
+    "provjeriti: useljenost (adresa jednog suvlasnika podudara se s adresom nekretnine)",
+    "provjeriti: suvlasnički udjeli i etažiranje",
+    "provjeriti: građevinska i uporabna dozvola"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "158f0c10306e",
+  "scored_at": "2026-12-30T13:00:28.219058"
+}

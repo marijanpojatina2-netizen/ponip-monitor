@@ -1,0 +1,43 @@
+{
+  "id": "62917",
+  "score_overall": 5.8,
+  "score_lokacija": 6.5,
+  "score_roi": 6.0,
+  "score_stanje": 4.0,
+  "recommendation": "watch",
+  "reasoning": "Web pretraživanje i dohvat stranica nisu bili dopušteni, pa tržišna procjena nije provjerena na aktualnim oglasima, nema usporedivih nekretnina i treba je uzeti samo kao okvirnu. Ako se prodaju sva tri stana (ukupno 235,23 m2), utvrđena vrijednost je oko 3.030 EUR/m2, a početna cijena oko 2.425 EUR/m2; ako je riječ samo o jednom stanu od 78,41 m2, cijena je potpuno neprihvatljiva. Kaštel Kambelovac je obalna periferija Splita, no popust od 20% na prvoj dražbi ostavlja malo prostora uz nedovršen dio i nejasan predmet prodaje. Pratiti i ne licitirati dok se iz zaključka o prodaji, zemljišne knjige i očevidom ne utvrdi što se točno prodaje.",
+  "flags": [
+    "roh bau izvedba",
+    "provjeriti: točan predmet prodaje (jedan stan ili stanovi 4, 5 i 6)",
+    "provjeriti: osoba stanuje (adresa suvlasnika Domagoja Stamaća gotovo se podudara s adresom nekretnine)",
+    "provjeriti: opseg nedovršenosti (samo stan 6 ili i ostali stanovi)",
+    "provjeriti: suvlasnički udjeli i etažiranje",
+    "provjeriti: građevinska i uporabna dozvola",
+    "provjeriti: tereti i prava koja ne prestaju prodajom",
+    "provjeriti: porezni tretman prodaje (PDV ili porez na promet, suvlasnik je d.o.o.)"
+  ],
+  "market_estimate": {
+    "eur_min": 590000,
+    "eur_max": 780000,
+    "confidence": "low",
+    "basis": "Gruba stručna pretpostavka od oko 2.500-3.300 EUR/m2 za 235,23 m2 (sva tri stana), uz diskont za roh bau i neizvjesnost. Nije potvrđena oglasima ni ostvarenim transakcijama jer web istraživanje nije bilo dostupno. Ne vrijedi ako se prodaje samo jedan stan."
+  },
+  "comparables": [],
+  "investment_strategy": "Reno-flip: dovršiti roh bau, srediti etažiranje i dozvole te stanove prodati pojedinačno. Alternativa je zadržati ih za dugoročni ili turistički najam, ali tek nakon provjere useljivosti, uvjeta za kategorizaciju i stvarnih cijena najma u mikrolokaciji. Strategija ima smisla samo ako se stječu sva tri stana u cijelosti.",
+  "entry_price_eur": 530000,
+  "detailed_risks": [
+    "Opis je proturječan: navodi tri stana po 78,41 m2, a zatim jedan trosoban stan na prvom katu.",
+    "Najveća atraktivna cijena od 530.000 EUR niža je od početne cijene od 570.400 EUR, pa na prvoj dražbi deal pod ovim pretpostavkama nije atraktivan.",
+    "Moguće je da u nekretnini netko živi, što može odgoditi preuzimanje posjeda i povećati troškove.",
+    "Trošak dovršetka roh bau stana grubo se može pretpostaviti na 40.000-65.000 EUR po stanu; više ako su nedovršeni i ostali stanovi ili zajednički dijelovi.",
+    "Neriješene dozvole ili etažiranje mogu onemogućiti kreditiranje kupaca i pojedinačnu preprodaju.",
+    "Razgledavanje nije navedeno, pa stanje kuće, instalacija, krova, pristupa i parkinga nije poznato.",
+    "Jamčevina od 71.300 EUR veže kapital, a u slučaju neplaćanja kupovnine može biti izgubljena.",
+    "Tržišna procjena nije potkrijepljena aktualnim oglasima; prije ponude pribaviti 3-5 usporedivih ponuda i podatke o ostvarenim cijenama."
+  ],
+  "upside_scenario": "Ako se za oko 570.000 EUR stječu sva tri stana bez useljenika i pravnih zapreka, nakon dovršetka i sređivanja papira mogli bi se u 2-3 godine pojedinačno prodati za ukupno oko 750.000-850.000 EUR. To pretpostavlja stabilno ili blago rastuće tržište, što ovdje nije provjereno.",
+  "downside_scenario": "Ako se pokaže da su potrebni veći radovi, iseljenje ili dugotrajno sređivanje vlasništva i dozvola, ukupni trošak može doseći ili premašiti tržišnu vrijednost uz kapital vezan 2-3 godine. Ako se ne licitira ili dražba ne uspije, pratiti iduću dražbu, gdje bi niža početna cijena mogla učiniti ulaz opravdanim.",
+  "discount_pct": 20.0,
+  "input_hash": "158f0c10306e",
+  "scored_at": "2026-12-30T13:01:10.102264"
+}

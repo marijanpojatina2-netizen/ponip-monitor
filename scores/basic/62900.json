@@ -1,0 +1,19 @@
+{
+  "id": "62900",
+  "score_overall": 7.1,
+  "score_lokacija": 8.0,
+  "score_roi": 7.0,
+  "score_stanje": 6.0,
+  "recommendation": "bid",
+  "reasoning": "Apartman u Grohotama na Šolti (48,81 m2 stambeno, uz terasu, spremu i vrt) uz početnu cijenu od oko 2.110 EUR po stambenom m2 i 25% popusta solidan je manji turistički ulog. Likvidnost Šolte slabija je od Brača i Hvara, a stanje objekta treba potvrditi očevidom.",
+  "flags": [
+    "provjeriti: useljenost ili najam",
+    "provjeriti: stvarno stanje apartmana",
+    "provjeriti: uporabna dozvola",
+    "provjeriti: udaljenost od mora i pristup",
+    "provjeriti: porezni tretman prodaje (PDV ili porez na promet)"
+  ],
+  "discount_pct": 25.0,
+  "input_hash": "39b7ba26379b",
+  "scored_at": "2026-12-30T13:00:28.219456"
+}
