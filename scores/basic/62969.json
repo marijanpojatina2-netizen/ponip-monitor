@@ -1,0 +1,18 @@
+{
+  "id": "62969",
+  "score_overall": 3.5,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 5774 m2 u Baranjskom Petrovom Selu nalazi se u ruralnom, depopulacijskom kraju, a apsolutna zarada je i uz 20% popusta zanemariva u odnosu na troškove i trud. Ima smisla jedino lokalnom poljoprivredniku ili kupcu koji okrupnjava susjedne čestice.",
+  "flags": [
+    "niska likvidnost",
+    "provjeriti: zakup ili korištenje zemljišta od trećih osoba",
+    "provjeriti: pravo prvokupa poljoprivrednog zemljišta",
+    "provjeriti: pristupni put i obrađenost"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "4bafa8e7cbf5",
+  "scored_at": "2026-12-31T13:40:06.503260"
+}

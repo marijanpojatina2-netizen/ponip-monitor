@@ -1,0 +1,18 @@
+{
+  "id": "62921",
+  "score_overall": 6.6,
+  "score_lokacija": 7.0,
+  "score_roi": 7.0,
+  "score_stanje": 5.0,
+  "recommendation": "bid",
+  "reasoning": "Stan od 61,80 m2 na Sigetju 12 tražena je veličina za najam i preprodaju, uz početnu cijenu od oko 2.045 EUR/m2. Stan na osmom katu vjerojatno traži ulaganje, a zbog upisa u knjigu položenih ugovora i neodređenog suvlasničkog omjera nužna je zemljišnoknjižna provjera.",
+  "flags": [
+    "neodređen suvlasnički omjer",
+    "provjeriti: uknjižba i usklađenost knjige položenih ugovora sa zemljišnom knjigom",
+    "provjeriti: useljenost stana",
+    "provjeriti: stanje stana i ispravnost dizala"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "3a0dd6a52f86",
+  "scored_at": "2026-12-31T13:40:06.503114"
+}

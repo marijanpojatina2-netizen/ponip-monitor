@@ -1,0 +1,18 @@
+{
+  "id": "62971",
+  "score_overall": 3.5,
+  "score_lokacija": 2.0,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Oranica od 5755 m2 u Baranjskom Petrovom Selu mala je i slabo likvidna investicija s ograničenim potencijalom rasta vrijednosti. Po broju čestice mogla bi graničiti s k.č. 576 (ID 62969), no i zajedničkih približno 1,15 ha zanimljivo je uglavnom lokalnim poljoprivrednicima.",
+  "flags": [
+    "niska likvidnost",
+    "provjeriti: zakup ili korištenje zemljišta od trećih osoba",
+    "provjeriti: pravo prvokupa poljoprivrednog zemljišta",
+    "provjeriti: pristupni put i obrađenost"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "838f4a482767",
+  "scored_at": "2026-12-31T13:40:06.503438"
+}

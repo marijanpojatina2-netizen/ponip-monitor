@@ -1,0 +1,41 @@
+{
+  "id": "63008",
+  "score_overall": 5.2,
+  "score_lokacija": 5.0,
+  "score_roi": 5.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Poslovna zgrada u Zaboku na parceli od 2298 m² ima upotrebljivu lokaciju s dobrom vezom prema Zagrebu, ali popust od 20% na prvoj dražbi ne ostavlja dovoljnu sigurnosnu marginu za poslovni prostor u manjem gradu. Podatak od 424 m² u opisu je površina zgrade na katastarskoj čestici, a ne korisna površina, pa bez procjembenog elaborata (katnost, stanje, namjena) vrijednost nije moguće pouzdano provjeriti. Tržišno istraživanje nije provedeno jer pristup web pretrazi i dohvatu stranica nije bio odobren: procjena je gruba i stručna, bez usporednih oglasa i provjerenih trendova za 2025.–2026.",
+  "flags": [
+    "provjeriti: korisna površina i katnost zgrade",
+    "provjeriti: stanje zgrade",
+    "provjeriti: zakup i korisnici prostora",
+    "provjeriti: legalnost i uporabna dozvola",
+    "provjeriti: tereti i prava koja ne prestaju prodajom",
+    "provjeriti: porezni tretman (PDV ili porez na promet nekretnina)",
+    "provjeriti: namjena prema prostornom planu"
+  ],
+  "market_estimate": {
+    "eur_min": 320000,
+    "eur_max": 540000,
+    "confidence": "low",
+    "basis": "Okvirna procjena iz općeg poznavanja tržišta, bez web istraživanja i usporednih oglasa. Pretpostavlja parcelu od 2298 m² i zgradu s tlocrtom od 424 m² u prosječnom stanju. Ako zgrada ima više korisnih etaža ili je nedavno obnovljena, raspon može biti znatno pogrešan. Utvrđena vrijednost od 535.421 EUR nalazi se pri gornjem rubu raspona."
+  },
+  "comparables": [],
+  "investment_strategy": "Iznajmljivanje ili kupnja za poznatog korisnika (trgovina, servis, uredi, lakša djelatnost), uz dvorište kao prednost za parking i manipulaciju. Preprodaja bez dodane vrijednosti nije uvjerljiva uz ovaj popust. Ulazak ima smisla tek uz potvrđenog najmoprimca ili kupca i neto prinos od najmanje 8–9% na ukupno uloženo, uključujući porez i sanaciju.",
+  "entry_price_eur": 340000,
+  "detailed_risks": [
+    "Korisna površina nije poznata: 424 m² je površina zgrade na čestici i ne smije se koristiti za izračun cijene po m² bez elaborata.",
+    "Stanje krova, fasade, instalacija i grijanja nije opisano, pa trošak sanacije može poništiti popust.",
+    "Moguć je postojeći zakup ili korištenje prostora, što može odgoditi posjed i ograničiti najam po tržišnim uvjetima.",
+    "Usklađenost stvarnog stanja s katastrom i zemljišnom knjigom te uporabna dozvola nisu potvrđene.",
+    "Krug kupaca i najmoprimaca za poslovnu zgradu u Zaboku je uzak, pa prodaja ili popunjavanje mogu trajati dugo.",
+    "PDV ili porez na promet te troškovi prijenosa mogu promijeniti stvarnu ulaznu cijenu.",
+    "Jamčevina od 53.542 EUR veže kapital, a uvjete povrata i rok uplate kupovnine treba provjeriti u zaključku o prodaji."
+  ],
+  "upside_scenario": "Ako je zgrada useljiva, ima više korisne površine od tlocrtne i kupi se blizu 340.000–430.000 EUR, stabilan najmoprimac mogao bi u 2–3 godine omogućiti prinos od oko 8–10% i prodaju kao prihodujuće nekretnine za približno 500.000–600.000 EUR. To je hipotetski scenarij koji nije potvrđen tržišnim podacima.",
+  "downside_scenario": "Ako zgrada traži temeljitu obnovu ili ostane bez najmoprimca, kapital ostaje blokiran uz troškove održavanja, a prodaja bi mogla tražiti cijenu od 300.000 EUR ili nižu. Ako se prva dražba preskoči ili ne uspije, treba pratiti sljedeću s nižom početnom cijenom.",
+  "discount_pct": 20.0,
+  "input_hash": "a2896e3fb511",
+  "scored_at": "2026-12-31T13:40:33.187630"
+}
