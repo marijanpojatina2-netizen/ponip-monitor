@@ -1,0 +1,17 @@
+{
+  "id": "62949",
+  "score_overall": 4.5,
+  "score_lokacija": 3.0,
+  "score_roi": 5.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Najmanja čestica u paketu (2953 m2) s početnom cijenom oko 0,47 EUR/m2, pa je samostalno slabije isplativa i teže utrživa. Ima smisla uglavnom kao dopuna susjednim parcelama, osobito ako graniči s čkbr. 2014 ili drugim obližnjim česticama.",
+  "flags": [
+    "provjeriti: susjednost s ostalim česticama na dražbi",
+    "provjeriti: posjed i eventualni zakup",
+    "provjeriti: pristupni put"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "df2df0dfa8af",
+  "scored_at": "2027-01-01T13:56:15.587819"
+}

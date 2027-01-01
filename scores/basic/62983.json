@@ -1,0 +1,17 @@
+{
+  "id": "62983",
+  "score_overall": 4.1,
+  "score_lokacija": 3.5,
+  "score_roi": 5.0,
+  "score_stanje": 3.0,
+  "recommendation": "watch",
+  "reasoning": "Kuća s dvorištem i oranicom na ukupno 1.507 m² u Gudovcu kreće s niskih 9.322 EUR, pa je apsolutni rizik ulaganja malen. Niska procijenjena vrijednost upućuje na vrlo loš ili bezvrijedan objekt, zbog čega je prije licitacije nužan obilazak.",
+  "flags": [
+    "provjeriti: stanje kuće (moguće ruševna)",
+    "provjeriti: osoba stanuje",
+    "provjeriti: legalnost objekta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "4fa3c19bddaa",
+  "scored_at": "2027-01-01T13:55:38.848090"
+}

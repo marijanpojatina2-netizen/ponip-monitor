@@ -1,0 +1,16 @@
+{
+  "id": "62925",
+  "score_overall": 4.9,
+  "score_lokacija": 3.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Oranica od 6398 m2 u Gudovcu uz početnu cijenu od oko 0,45 EUR/m2 predstavlja pristupačnu i jednostavnu poljoprivrednu česticu. Povrat je skroman i ovisi o zakupu ili prodaji lokalnim poljoprivrednicima, pa ima smisla prvenstveno u paketu s ostalim parcelama.",
+  "flags": [
+    "provjeriti: zakup ili posjed trećih osoba",
+    "provjeriti: pristup parceli s puta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "42013200362f",
+  "scored_at": "2027-01-01T13:55:59.385458"
+}

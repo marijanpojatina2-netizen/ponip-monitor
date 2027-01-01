@@ -1,0 +1,17 @@
+{
+  "id": "62981",
+  "score_overall": 4.9,
+  "score_lokacija": 3.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Veća cjelina od 8805 m2 (oranica i livada) u Gudovcu po početnoj cijeni od oko 0,46 EUR/m2, uz popust od 20% na prvoj dražbi. Zanimljivo za okrupnjavanje ili zakup, no livadni dio smanjuje neposrednu iskoristivost, a veći popust moguć je tek na kasnijoj dražbi.",
+  "flags": [
+    "provjeriti: zakup ili posjed trećih osoba",
+    "provjeriti: pristup parceli s puta",
+    "provjeriti: stanje i udio livade u parceli"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "000678cfa069",
+  "scored_at": "2027-01-01T13:55:59.385251"
+}

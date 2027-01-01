@@ -1,0 +1,18 @@
+{
+  "id": "62935",
+  "score_overall": 4.9,
+  "score_lokacija": 3.5,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Dvije čestice oranice ukupne površine 6725 m2 imaju najnižu početnu cijenu po kvadratu u skupini (oko 0,35 EUR/m2) uz mali ulog. Potencijal je ipak ograničen ruralnom lokacijom i popustom od 20%, a vrijednost raste ako su čestice susjedne i obradive kao cjelina.",
+  "flags": [
+    "provjeriti: jesu li čestice međusobno spojene",
+    "provjeriti: razlog niže procijenjene vrijednosti po m2",
+    "provjeriti: zakup ili posjed trećih osoba",
+    "provjeriti: pristup parcelama s puta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "daf5fea5c215",
+  "scored_at": "2027-01-01T13:55:59.385703"
+}

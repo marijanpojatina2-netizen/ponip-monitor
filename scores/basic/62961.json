@@ -1,0 +1,17 @@
+{
+  "id": "62961",
+  "score_overall": 3.6,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.5,
+  "recommendation": "pass",
+  "reasoning": "Čestica je kanal od 852 m2 s vrlo ograničenom mogućnošću korištenja i preprodaje. Može imati smisla jedino kupcu susjedne livade 2019/1, i to nakon provjere režima održavanja.",
+  "flags": [
+    "kanal - ograničena namjena",
+    "provjeriti: status vodnog dobra i obveze održavanja",
+    "provjeriti: služnosti odvodnje"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "8e78e4c5c510",
+  "scored_at": "2027-01-01T13:56:31.666713"
+}

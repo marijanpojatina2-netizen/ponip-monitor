@@ -1,0 +1,17 @@
+{
+  "id": "62953",
+  "score_overall": 4.2,
+  "score_lokacija": 3.5,
+  "score_roi": 4.5,
+  "score_stanje": 5.0,
+  "recommendation": "pass",
+  "reasoning": "Riječ je o oko 8.260 m² oranica u Gudovcu kod Bjelovara po približno 1,41 EUR/m², uz skroman popust od 20% na prvoj dražbi. Ulog je mali, ali prinos od poljoprivrednog zemljišta i prostor za rast vrijednosti su ograničeni, pa investicijski case nije dovoljno jak.",
+  "flags": [
+    "provjeriti: u zakupu / u najmu",
+    "provjeriti: pravo prvokupa i ograničenja za poljoprivredno zemljište",
+    "provjeriti: pristupni put i spojivost čestica"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "7c4f681629ee",
+  "scored_at": "2027-01-01T13:55:38.847796"
+}

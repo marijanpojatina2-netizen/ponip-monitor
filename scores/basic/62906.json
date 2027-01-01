@@ -1,0 +1,18 @@
+{
+  "id": "62906",
+  "score_overall": 4.4,
+  "score_lokacija": 3.5,
+  "score_roi": 5.5,
+  "score_stanje": 3.5,
+  "recommendation": "watch",
+  "reasoning": "Za 20.000 EUR dobiva se oko 4.800 m² zemljišta s malom kućom i pomoćnim zgradama u k.o. Okić, što je nizak ulog uz mogući vikendaški potencijal. Stanje objekata i građevinski status parcela nisu poznati, a formulacija o suvlasništvu traži provjeru što se točno prodaje.",
+  "flags": [
+    "provjeriti: prodaje li se cijela nekretnina ili samo suvlasnički udio",
+    "provjeriti: osoba stanuje",
+    "provjeriti: stanje i legalnost objekata",
+    "provjeriti: građevinska ili poljoprivredna namjena"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "e133fa8a09ab",
+  "scored_at": "2027-01-01T13:55:38.847716"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "62945",
+  "score_overall": 4.6,
+  "score_lokacija": 3.5,
+  "score_roi": 5.5,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Livada od 6672 m2 u Gudovcu ima nisku početnu cijenu (oko 0,46 EUR/m2), ali je manje tražena i slabijeg prinosa od oranice. Uz popust od svega 20% na prvoj dražbi nema izraženog investicijskog potencijala, osim kao dopuna susjednim parcelama.",
+  "flags": [
+    "provjeriti: zapuštenost i obraslost livade",
+    "provjeriti: pristup parceli s puta",
+    "provjeriti: zakup ili posjed trećih osoba"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "91823397da14",
+  "scored_at": "2027-01-01T13:55:59.385400"
+}

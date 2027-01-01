@@ -1,0 +1,18 @@
+{
+  "id": "62915",
+  "score_overall": 6.7,
+  "score_lokacija": 8.5,
+  "score_roi": 6.5,
+  "score_stanje": 4.0,
+  "recommendation": "deep_dive",
+  "reasoning": "Kuća u Primoštenu s dvoetažnim stanom i zasebnim stanom na drugom katu ima jak turistički potencijal, ali je zapuštena i traži adaptaciju. Popust od 20% na prvoj dražbi je umjeren, pa isplativost ovisi o mikrolokaciji, troškovima obnove i legalnosti svih etaža.",
+  "flags": [
+    "provjeriti: legalnost svih etaža i vanjskih stubišta",
+    "provjeriti: osoba stanuje",
+    "provjeriti: troškovi adaptacije i konzervatorski uvjeti",
+    "provjeriti: parkiranje i pristup"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "383ae5b2e92d",
+  "scored_at": "2027-01-01T13:55:38.847343"
+}

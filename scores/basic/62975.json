@@ -1,0 +1,18 @@
+{
+  "id": "62975",
+  "score_overall": 4.8,
+  "score_lokacija": 3.0,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Oranica od 1252 čhv (oko 4503 m2) u ruralnoj zoni kraj Bjelovara, početna cijena oko 0,45 EUR/m2. Popust od 20% je standardan za prvu dražbu, pa ima smisla samo uz povoljnu licitaciju ili spajanje sa susjednim parcelama.",
+  "flags": [
+    "provjeriti: točna katastarska općina (u opisu piše \"Gudovavc\")",
+    "provjeriti: površina u katastru naspram zemljišne knjige",
+    "provjeriti: posjed i eventualni zakup",
+    "provjeriti: pristupni put"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "238cc2545212",
+  "scored_at": "2027-01-01T13:56:15.587456"
+}

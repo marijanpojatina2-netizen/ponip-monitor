@@ -1,0 +1,18 @@
+{
+  "id": "61821",
+  "score_overall": 4.4,
+  "score_lokacija": 2.0,
+  "score_roi": 6.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Ruralno gospodarstvo u Ždali uz mađarsku granicu ima veliku okućnicu i više objekata, ali vrlo slabu potražnju i ograničen izlazni potencijal. Popust od 40% ne kompenzira rizik dugog držanja ni vjerojatna ulaganja u stare gospodarske zgrade.",
+  "flags": [
+    "niska likvidnost lokacije",
+    "provjeriti: obuhvaća li prodaja sve suvlasničke udjele (opis je skraćen)",
+    "provjeriti: stanje kuće i štala",
+    "provjeriti: osoba stanuje"
+  ],
+  "discount_pct": 40.0,
+  "input_hash": "6227fe55373b",
+  "scored_at": "2027-01-01T13:55:38.847522"
+}

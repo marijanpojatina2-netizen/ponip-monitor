@@ -1,0 +1,17 @@
+{
+  "id": "62947",
+  "score_overall": 4.6,
+  "score_lokacija": 3.5,
+  "score_roi": 5.5,
+  "score_stanje": 4.5,
+  "recommendation": "pass",
+  "reasoning": "Livada od 6161 m2 (Rašće) u Gudovcu ima nisku apsolutnu cijenu, ali ograničenu likvidnost i skroman prinos. Popust od 20% na prvoj dražbi ne daje dovoljnu marginu za samostalan ulazak.",
+  "flags": [
+    "provjeriti: vlažnost terena i rizik plavljenja",
+    "provjeriti: pristup parceli s puta",
+    "provjeriti: zakup ili posjed trećih osoba"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "3e37251e0e34",
+  "scored_at": "2027-01-01T13:55:59.385517"
+}

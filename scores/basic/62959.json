@@ -1,0 +1,18 @@
+{
+  "id": "62959",
+  "score_overall": 4.5,
+  "score_lokacija": 3.0,
+  "score_roi": 5.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Livada od 2870 m2 u Gudovcu kraj Bjelovara po početnoj cijeni od oko 0,44 EUR/m2 mali je ulog, ali uz popust od 20% na prvoj dražbi i slabu likvidnost zemljišta zarada je ograničena. Vrijedi je pratiti zajedno sa susjednom česticom 2019/2 (kanal) i eventualno drugim parcelama radi okrupnjavanja.",
+  "flags": [
+    "provjeriti: prostorno-plansku namjenu",
+    "provjeriti: pristupni put",
+    "provjeriti: zakup ili faktično korištenje zemljišta",
+    "provjeriti: odvodnju i odnos prema kanalu na čkbr. 2019/2"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "813887fad301",
+  "scored_at": "2027-01-01T13:56:31.666092"
+}

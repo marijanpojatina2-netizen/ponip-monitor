@@ -1,0 +1,17 @@
+{
+  "id": "62951",
+  "score_overall": 4.3,
+  "score_lokacija": 3.0,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Livada od 2011 m2 po oko 0,48 EUR/m2 mali je i nisko rizičan ulog, ali bez izraženog potencijala rasta vrijednosti. Zanimljiva je prvenstveno kao dio paketa susjednih parcela, ako se susjedstvo potvrdi.",
+  "flags": [
+    "provjeriti: prostorno-plansku namjenu",
+    "provjeriti: pristupni put",
+    "provjeriti: zakup ili faktično korištenje zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "5c8c407077a9",
+  "scored_at": "2027-01-01T13:56:31.666495"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "62939",
+  "score_overall": 4.3,
+  "score_lokacija": 3.0,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Livada od 563 čhv (oko 2025 m2) nudi se po približno 0,47 EUR/m2, uz skroman apsolutni potencijal zarade. Stara oznaka čestice i mjera u četvornim hvatima upućuju na potrebu usklađivanja zemljišne knjige i katastra prije licitacije.",
+  "flags": [
+    "provjeriti: usklađenost zemljišne knjige i katastra",
+    "provjeriti: prostorno-plansku namjenu",
+    "provjeriti: pristupni put",
+    "provjeriti: zakup ili faktično korištenje zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "79c03447d3cc",
+  "scored_at": "2027-01-01T13:56:31.666438"
+}

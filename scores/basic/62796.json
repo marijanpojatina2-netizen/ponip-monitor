@@ -1,0 +1,18 @@
+{
+  "id": "62796",
+  "score_overall": 3.7,
+  "score_lokacija": 2.5,
+  "score_roi": 4.5,
+  "score_stanje": 4.0,
+  "recommendation": "pass",
+  "reasoning": "Livada od 4.398 m² u k.o. Novska po približno 2,33 EUR/m² nema u opisu nikakav razvojni potencijal. Popust od 20% i slaba likvidnost ne opravdavaju angažman investitora.",
+  "flags": [
+    "niska likvidnost",
+    "provjeriti: namjena zemljišta prema prostornom planu",
+    "provjeriti: pristupni put",
+    "provjeriti: poplavno područje i minska sigurnost"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "e951d96e01a7",
+  "scored_at": "2027-01-01T13:55:38.847912"
+}

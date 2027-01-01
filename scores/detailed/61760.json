@@ -1,0 +1,41 @@
+{
+  "id": "61760",
+  "score_overall": 5.8,
+  "score_lokacija": 5.5,
+  "score_roi": 6.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Riječ je o kući s gospodarskim zgradama i ukupno oko 3.370 m² zemljišta u Čakovcu (368 čhv ≈ 1.324 m² i 569 čhv oranice ≈ 2.047 m²), a popust je s 20% na prvoj dražbi (ID 61759) narastao na 40%. Popust od sudske procjene nije nužno popust od tržišne cijene: po mojoj gruboj procjeni početnih 460.800 EUR moglo bi biti blizu pune vrijednosti, osim ako je zemljište u cijelosti gradivo na dobroj poziciji. Opis ne navodi adresu, kvadraturu, starost ni stanje objekata, pa je ocjena stanja samo neutralna pretpostavka. Web pretraga nije bila odobrena, zato nema usporedivih oglasa ni provjerenih cijena po m², a procjenu treba potvrditi prije bilo kakve ponude.",
+  "flags": [
+    "provjeriti: osoba stanuje",
+    "provjeriti: u zakupu / u najmu",
+    "provjeriti: prava koja ne prestaju prodajom",
+    "provjeriti: stanje, kvadratura i legalnost objekata",
+    "provjeriti: namjena i gradivost oranice prema prostornom planu",
+    "provjeriti: realnost sudske procjene i likvidnost",
+    "provjeriti: razlog neuspjeha prve dražbe"
+  ],
+  "market_estimate": {
+    "eur_min": 300000,
+    "eur_max": 600000,
+    "confidence": "low",
+    "basis": "Gruba stručna pretpostavka bez tržišnih podataka, jer web pretraga nije bila odobrena: zemljište oko 3.370 m² uz pretpostavljenih 50-100 EUR/m² (cca 170.000-340.000 EUR) i objekti nepoznate kvadrature i stanja (cca 130.000-260.000 EUR). Ranija analiza iste nekretnine (ID 61759), također bez web pretrage, navodila je 500.000-700.000 EUR; taj raspon nije potvrđen oglasima, a ovdje je procjena opreznija."
+  },
+  "comparables": [],
+  "investment_strategy": "Primarno razvoj: isplati se samo ako prostorni plan dopušta parcelaciju i gradnju na većem dijelu zemljišta, uz prodaju parcela ili gradnju više stambenih jedinica. Reno-flip same kuće i najam teško opravdavaju ulog od 460.800 EUR i više uz troškove obnove. Prije uplate jamčevine od 76.800 EUR treba pribaviti procjembeni elaborat, zk izvadak s teretnim listom i lokacijsku informaciju te obići nekretninu.",
+  "entry_price_eur": 400000,
+  "detailed_risks": [
+    "Nepoznati su kvadratura, godina gradnje i stanje kuće i gospodarskih zgrada, pa se trošak obnove ili rušenja ne može procijeniti",
+    "Čkbr. 228/1/2/A/1/71/2 vodi se kao oranica; ako nije u građevinskom području, vrijedi znatno manje od građevinskog zemljišta",
+    "Moguća useljenost kuće, što može značiti dugotrajno i skupo iseljenje",
+    "Tereti, služnosti ili prava koja ne prestaju prodajom nisu vidljivi iz opisa",
+    "Visok apsolutni iznos za tržište Čakovca sužava krug kupaca i može produljiti izlaz iz investicije",
+    "Neuspjeh prve dražbe može upućivati na previsoku procjenu, iako razlog nije poznat",
+    "Razgledavanje samo po dogovoru sa sutkinjom i uz ovršitelja ograničava mogućnost temeljitog pregleda"
+  ],
+  "upside_scenario": "Ako je cijelo zemljište gradivo, kuća upotrebljiva i bez tereta, parcelacijom i prodajom parcela ili gradnjom manjeg stambenog projekta u roku 2-3 godine mogla bi se ostvariti ukupna vrijednost od približno 600.000 EUR ili više, uz dodatna ulaganja. Taj scenarij nije potvrđen tržišnim podacima.",
+  "downside_scenario": "Ako se kupi po početnoj cijeni, a oranica nije gradiva i objekti su za temeljitu obnovu, stvarna vrijednost mogla bi biti oko 300.000 EUR, uz blokiran kapital i sporu prodaju. Ako investitor ne licitira, ne gubi ništa i može pratiti eventualnu daljnju prodaju po nižoj cijeni.",
+  "discount_pct": 40.0,
+  "input_hash": "c170a5abd8c2",
+  "scored_at": "2027-01-01T13:57:00.382491"
+}

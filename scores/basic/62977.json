@@ -1,0 +1,17 @@
+{
+  "id": "62977",
+  "score_overall": 3.6,
+  "score_lokacija": 3.0,
+  "score_roi": 4.5,
+  "score_stanje": 2.5,
+  "recommendation": "pass",
+  "reasoning": "Put od 97 m2 nema samostalnu investicijsku vrijednost, a troškovi postupka i prijenosa vjerojatno premašuju cijenu od 42,47 EUR. Relevantan je samo kupcu kojem osigurava pristup vlastitoj parceli.",
+  "flags": [
+    "put - ograničena namjena",
+    "zanemariva vrijednost u odnosu na troškove stjecanja",
+    "provjeriti: služnost prolaza i javno korištenje puta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "28610d09bc98",
+  "scored_at": "2027-01-01T13:56:31.666856"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "62965",
+  "score_overall": 4.7,
+  "score_lokacija": 3.5,
+  "score_roi": 5.5,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Mala parcela od 1507 m2 (voćnjak i oranica) ima znatno višu početnu cijenu po kvadratu (oko 1,79 EUR/m2) od ostalih čestica u Gudovcu, što može upućivati na bolji položaj uz naselje. Isplativa je samo ako prostorni plan potvrdi građevinski ili mješoviti potencijal.",
+  "flags": [
+    "provjeriti: namjena u prostornom planu",
+    "provjeriti: razlog više procijenjene vrijednosti po m2",
+    "provjeriti: pristup parceli s puta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "a91b22bb2a8b",
+  "scored_at": "2027-01-01T13:55:59.385571"
+}

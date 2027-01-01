@@ -1,0 +1,18 @@
+{
+  "id": "62933",
+  "score_overall": 4.3,
+  "score_lokacija": 3.0,
+  "score_roi": 5.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Oranica od 1593 m2 po oko 0,47 EUR/m2 premala je za samostalnu isplativu obradu, a fiksni troškovi stjecanja znatno opterećuju povrat. Pratiti samo u kombinaciji s okolnim česticama.",
+  "flags": [
+    "mala parcela",
+    "provjeriti: prostorno-plansku namjenu",
+    "provjeriti: pristupni put",
+    "provjeriti: zakup ili faktično korištenje zemljišta"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "1901b148b205",
+  "scored_at": "2027-01-01T13:56:31.666557"
+}

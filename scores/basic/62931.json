@@ -1,0 +1,17 @@
+{
+  "id": "62931",
+  "score_overall": 4.8,
+  "score_lokacija": 3.0,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Oranica od 4122 m2 u Gudovcu s početnom cijenom oko 0,46 EUR/m2, uz skroman ulog i ograničenu likvidnost poljoprivrednog zemljišta. Zanimljiva je prvenstveno lokalnom poljoprivredniku ili investitoru koji skuplja više čestica.",
+  "flags": [
+    "provjeriti: posjed i eventualni zakup",
+    "provjeriti: pristupni put",
+    "provjeriti: kultura i zapuštenost zemljišta na terenu"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "9991c766dd15",
+  "scored_at": "2027-01-01T13:56:15.587531"
+}

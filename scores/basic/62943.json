@@ -1,0 +1,18 @@
+{
+  "id": "62943",
+  "score_overall": 4.8,
+  "score_lokacija": 3.0,
+  "score_roi": 6.0,
+  "score_stanje": 5.0,
+  "recommendation": "watch",
+  "reasoning": "Najveća čestica u paketu (5197 m2) u Gudovcu kraj Bjelovara, početna cijena oko 0,45 EUR/m2 uz standardnih 20% popusta na prvoj dražbi. Mali apsolutni ulog i zanimljiva je za okrupnjavanje sa susjednim česticama, ali sama nema velik potencijal zarade.",
+  "flags": [
+    "provjeriti: posjed i eventualni zakup",
+    "provjeriti: pristupni put",
+    "provjeriti: namjena u prostornom planu",
+    "provjeriti: pravo prvokupa i ograničenja za poljoprivredno zemljište"
+  ],
+  "discount_pct": 20.0,
+  "input_hash": "7ec26be2d421",
+  "scored_at": "2027-01-01T13:56:15.587242"
+}
